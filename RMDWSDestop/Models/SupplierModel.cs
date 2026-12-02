@@ -1,0 +1,25 @@
+﻿
+using System.ComponentModel;
+using System;
+
+namespace RMDWSDesktop.Models
+{
+    internal class SupplierModel
+    {                
+        public string supplierCode { get; set; }
+        public string supplierName { get; set; }
+
+        public string contactPerson { get; set; }
+
+        public string contactNo { get; set; }
+
+        public string address { get; set; }
+
+        public bool isActive { get; set; }
+        public DateTime createdOn { get; set; }
+        public string createdBy { get; set; }
+        public DateTime updatedOn { get; set; }
+        public string updatedBy { get; set; }
+
+    }
+}

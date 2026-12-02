@@ -1,0 +1,30 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="RMDWSDesktop.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="DBConnStr" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">Server=THINKPAD\SQL2022;Database=RMDWS;User Id=msa;Password=admin118; TrustServerCertificate=True;</Value>
+    </Setting>
+    <Setting Name="LPRAPIServerIP" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">localhost</Value>
+    </Setting>
+    <Setting Name="LPRDisplayCOMSetting" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">COM5,9600</Value>
+    </Setting>
+    <Setting Name="BarrierGateCOMSetting" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">COM4,9600</Value>
+    </Setting>
+    <Setting Name="TrafficLightCOMSetting" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">COM3,9600</Value>
+    </Setting>
+    <Setting Name="BarrierGateRelay" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">R4MPR</Value>
+    </Setting>
+    <Setting Name="IsAllowedManualInputWeight" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">1</Value>
+    </Setting>
+    <Setting Name="WeigherCOMSetting" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">COM8,2400</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
