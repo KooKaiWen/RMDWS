@@ -472,6 +472,7 @@
     <Compile Include="Models\TicketAmendModel.cs" />
     <Compile Include="Models\UserModel.cs" />
     <Compile Include="Models\WeightTicketModel.cs" />
+    <Compile Include="Models\DeliveryOrderReportModel.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Reports\PurchaseWeightTicket.cs">
