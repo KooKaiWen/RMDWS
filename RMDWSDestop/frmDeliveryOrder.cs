@@ -200,5 +200,20 @@ namespace RMDWSDesktop
         {
 
         }
+
+        private void cbxMonth_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void cbxStatus_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblCriterionCaption01_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

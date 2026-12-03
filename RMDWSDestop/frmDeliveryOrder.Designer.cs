@@ -792,6 +792,7 @@
             this.lblCriterionCaption01.Size = new System.Drawing.Size(53, 20);
             this.lblCriterionCaption01.TabIndex = 0;
             this.lblCriterionCaption01.Text = "Year :";
+            this.lblCriterionCaption01.Click += new System.EventHandler(this.lblCriterionCaption01_Click);
             // 
             // cbxYear
             // 
@@ -828,6 +829,7 @@
             this.cbxStatus.Size = new System.Drawing.Size(174, 28);
             this.cbxStatus.TabIndex = 58;
             this.cbxStatus.Visible = false;
+            this.cbxStatus.SelectedIndexChanged += new System.EventHandler(this.cbxStatus_SelectedIndexChanged);
             // 
             // cbxMonth
             // 
@@ -850,6 +852,7 @@
             this.cbxMonth.Name = "cbxMonth";
             this.cbxMonth.Size = new System.Drawing.Size(174, 28);
             this.cbxMonth.TabIndex = 1;
+            this.cbxMonth.SelectedIndexChanged += new System.EventHandler(this.cbxMonth_SelectedIndexChanged);
             // 
             // txtMonth
             // 

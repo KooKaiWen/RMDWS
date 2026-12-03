@@ -516,5 +516,10 @@ namespace RMDWSDesktop
                 ControlButton(0);
             }
         }
+
+        private void dgView_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }
