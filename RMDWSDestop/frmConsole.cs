@@ -431,5 +431,10 @@ namespace RMDWSDesktop
         {
             OpenChildForm<frmSetting>();
         }
+
+        private void tSDeliveryOrder_Click(object sender, EventArgs e)
+        {
+            OpenChildForm<frmDeliveryOrder>();
+        }
     }
 }

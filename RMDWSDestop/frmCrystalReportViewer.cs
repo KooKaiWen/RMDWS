@@ -30,6 +30,12 @@ namespace RMDWSDesktop
             LoadTicket(reportType, weightTicketList);
         }
 
+        public frmCrystalReportViewer(List<DeliveryOrderReportModel> deliveryOrderRows)
+        {
+            InitializeComponent();
+            LoadDeliveryOrder(deliveryOrderRows);
+        }
+
         public frmCrystalReportViewer(string reportType, List<WeightTicketModel> weightTicketList, string[] param)
         {
             InitializeComponent();
@@ -42,6 +48,15 @@ namespace RMDWSDesktop
         {
 
 
+        }
+
+        private void LoadDeliveryOrder(List<DeliveryOrderReportModel> deliveryOrderRows)
+        {
+            ReportDocument rpt = new Reports.DeliveryOrder();
+            rpt.SetDataSource(deliveryOrderRows);
+
+            crViewer.ReportSource = rpt;
+            crViewer.Refresh();
         }
 
         private void LoadTicket(string reportType, List<WeightTicketModel> weightTicketList)

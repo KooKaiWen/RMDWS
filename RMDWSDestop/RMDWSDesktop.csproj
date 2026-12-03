@@ -280,6 +280,15 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="frmDeliveryOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDeliveryOrderDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDeliveryOrder.Designer.cs">
+      <DependentUpon>frmDeliveryOrder.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmChangePassword.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -475,6 +484,18 @@
     <Compile Include="Models\DeliveryOrderReportModel.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reports\DeliveryOrder.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DeliveryOrder.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\GatePass.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GatePass.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="Reports\PurchaseWeightTicket.cs">
       <DependentUpon>PurchaseWeightTicket.rpt</DependentUpon>
       <AutoGen>True</AutoGen>
@@ -523,6 +544,7 @@
     <Compile Include="Services\SupplierTransporterService.cs" />
     <Compile Include="Services\SupplierService.cs" />
     <Compile Include="Services\DestinationService.cs" />
+    <Compile Include="Services\DeliveryOrderService.cs" />
     <Compile Include="Services\UserService.cs" />
     <EmbeddedResource Include="frmChangePassword.resx">
       <DependentUpon>frmChangePassword.cs</DependentUpon>
@@ -545,6 +567,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmCustomerTransporterVehicle.resx">
       <DependentUpon>frmCustomerTransporterVehicle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDeliveryOrder.resx">
+      <DependentUpon>frmDeliveryOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDeliveryOrderDetail.resx">
+      <DependentUpon>frmDeliveryOrderDetail.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmDeliveryPICList.resx">
       <DependentUpon>frmDeliveryPICList.cs</DependentUpon>
@@ -619,6 +647,14 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="Reports\DeliveryOrder.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DeliveryOrder.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\GatePass.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GatePass.cs</LastGenOutput>
+    </EmbeddedResource>
     <EmbeddedResource Include="Reports\PurchaseWeightTicket.rpt">
       <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
       <LastGenOutput>PurchaseWeightTicket.cs</LastGenOutput>

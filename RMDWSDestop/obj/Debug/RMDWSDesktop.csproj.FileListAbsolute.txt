@@ -627,3 +627,5 @@ C:\Users\DELL\Documents\GitHub\RMDWSDesktop\RMDWS\RMDWSDestop\obj\Debug\RMDWSDes
 C:\Users\DELL\Documents\GitHub\RMDWSDesktop\RMDWS\RMDWSDestop\obj\Debug\RMDWSDes.EFDA1806.Up2Date
 C:\Users\DELL\Documents\GitHub\RMDWSDesktop\RMDWS\RMDWSDestop\obj\Debug\RMDWSDesktop.exe
 C:\Users\DELL\Documents\GitHub\RMDWSDesktop\RMDWS\RMDWSDestop\obj\Debug\RMDWSDesktop.pdb
+C:\Users\DELL\Documents\GitHub\RMDWSDesktop\RMDWS\RMDWSDestop\obj\Debug\RMDWSDesktop.frmDeliveryOrder.resources
+C:\Users\DELL\Documents\GitHub\RMDWSDesktop\RMDWS\RMDWSDestop\obj\Debug\RMDWSDesktop.frmDeliveryOrderDetail.resources

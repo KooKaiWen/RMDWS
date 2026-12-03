@@ -1,7 +1,10 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\RMDWSDestop",
+    "\\RMDWSDestop\\Models",
+    "\\RMDWSDestop\\Reports"
   ],
-  "SelectedNode": "\\RMDWSDesktop.sln",
+  "SelectedNode": "\\RMDWSDestop\\App.config",
   "PreviewInSolutionExplorer": false
 }
