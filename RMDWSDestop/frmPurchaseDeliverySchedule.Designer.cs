@@ -375,7 +375,7 @@
             this.pnlList.Controls.Add(this.txtKeyword);
             this.pnlList.Controls.Add(this.dgViewMaster);
             this.pnlList.Location = new System.Drawing.Point(132, 166);
-            this.pnlList.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pnlList.Margin = new System.Windows.Forms.Padding(2);
             this.pnlList.Name = "pnlList";
             this.pnlList.Size = new System.Drawing.Size(1317, 751);
             this.pnlList.TabIndex = 8;
@@ -436,7 +436,7 @@
             this.colIsInWeighed,
             this.colIsOutWeighed});
             this.dgViewDetail.Location = new System.Drawing.Point(42, 482);
-            this.dgViewDetail.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dgViewDetail.Margin = new System.Windows.Forms.Padding(2);
             this.dgViewDetail.MultiSelect = false;
             this.dgViewDetail.Name = "dgViewDetail";
             this.dgViewDetail.RowHeadersWidth = 62;
@@ -608,7 +608,7 @@
             // txtKeyword
             // 
             this.txtKeyword.Location = new System.Drawing.Point(137, 32);
-            this.txtKeyword.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtKeyword.Margin = new System.Windows.Forms.Padding(2);
             this.txtKeyword.Name = "txtKeyword";
             this.txtKeyword.Size = new System.Drawing.Size(251, 26);
             this.txtKeyword.TabIndex = 1;
@@ -659,7 +659,7 @@
             this.colCancelledOn,
             this.colCancelledBy});
             this.dgViewMaster.Location = new System.Drawing.Point(42, 83);
-            this.dgViewMaster.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dgViewMaster.Margin = new System.Windows.Forms.Padding(2);
             this.dgViewMaster.MultiSelect = false;
             this.dgViewMaster.Name = "dgViewMaster";
             this.dgViewMaster.RowHeadersWidth = 62;
@@ -987,7 +987,7 @@
             this.btnClose.BackColor = System.Drawing.Color.Red;
             this.btnClose.ForeColor = System.Drawing.Color.White;
             this.btnClose.Location = new System.Drawing.Point(1466, 260);
-            this.btnClose.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnClose.Margin = new System.Windows.Forms.Padding(2);
             this.btnClose.Name = "btnClose";
             this.btnClose.Size = new System.Drawing.Size(112, 42);
             this.btnClose.TabIndex = 16;
@@ -1000,7 +1000,7 @@
             this.btnModeList.BackColor = System.Drawing.Color.Blue;
             this.btnModeList.ForeColor = System.Drawing.Color.White;
             this.btnModeList.Location = new System.Drawing.Point(1466, 60);
-            this.btnModeList.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnModeList.Margin = new System.Windows.Forms.Padding(2);
             this.btnModeList.Name = "btnModeList";
             this.btnModeList.Size = new System.Drawing.Size(112, 42);
             this.btnModeList.TabIndex = 12;
@@ -1013,7 +1013,7 @@
             this.btnModeDelete.BackColor = System.Drawing.Color.Blue;
             this.btnModeDelete.ForeColor = System.Drawing.Color.White;
             this.btnModeDelete.Location = new System.Drawing.Point(1466, 210);
-            this.btnModeDelete.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnModeDelete.Margin = new System.Windows.Forms.Padding(2);
             this.btnModeDelete.Name = "btnModeDelete";
             this.btnModeDelete.Size = new System.Drawing.Size(112, 42);
             this.btnModeDelete.TabIndex = 15;
@@ -1026,7 +1026,7 @@
             this.btnModeEdit.BackColor = System.Drawing.Color.Blue;
             this.btnModeEdit.ForeColor = System.Drawing.Color.White;
             this.btnModeEdit.Location = new System.Drawing.Point(1466, 160);
-            this.btnModeEdit.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnModeEdit.Margin = new System.Windows.Forms.Padding(2);
             this.btnModeEdit.Name = "btnModeEdit";
             this.btnModeEdit.Size = new System.Drawing.Size(112, 42);
             this.btnModeEdit.TabIndex = 14;
@@ -1039,7 +1039,7 @@
             this.btnModeAdd.BackColor = System.Drawing.Color.Blue;
             this.btnModeAdd.ForeColor = System.Drawing.Color.White;
             this.btnModeAdd.Location = new System.Drawing.Point(1466, 110);
-            this.btnModeAdd.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnModeAdd.Margin = new System.Windows.Forms.Padding(2);
             this.btnModeAdd.Name = "btnModeAdd";
             this.btnModeAdd.Size = new System.Drawing.Size(112, 42);
             this.btnModeAdd.TabIndex = 13;
@@ -1053,7 +1053,7 @@
             this.pnlAdd.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pnlAdd.Controls.Add(this.gbxAdd);
             this.pnlAdd.Location = new System.Drawing.Point(132, 60);
-            this.pnlAdd.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pnlAdd.Margin = new System.Windows.Forms.Padding(2);
             this.pnlAdd.Name = "pnlAdd";
             this.pnlAdd.Size = new System.Drawing.Size(1317, 859);
             this.pnlAdd.TabIndex = 17;
@@ -1102,9 +1102,9 @@
             this.gbxAdd.Controls.Add(this.pnlAddDeliveryMaterial);
             this.gbxAdd.Controls.Add(this.cbxAddTransporterCode);
             this.gbxAdd.Location = new System.Drawing.Point(42, 17);
-            this.gbxAdd.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbxAdd.Margin = new System.Windows.Forms.Padding(2);
             this.gbxAdd.Name = "gbxAdd";
-            this.gbxAdd.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbxAdd.Padding = new System.Windows.Forms.Padding(2);
             this.gbxAdd.Size = new System.Drawing.Size(1233, 815);
             this.gbxAdd.TabIndex = 1;
             this.gbxAdd.TabStop = false;
@@ -1114,7 +1114,7 @@
             // 
             this.txtAddDeliveryPICContactID2.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddDeliveryPICContactID2.Location = new System.Drawing.Point(1092, 142);
-            this.txtAddDeliveryPICContactID2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDeliveryPICContactID2.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDeliveryPICContactID2.Name = "txtAddDeliveryPICContactID2";
             this.txtAddDeliveryPICContactID2.ReadOnly = true;
             this.txtAddDeliveryPICContactID2.Size = new System.Drawing.Size(26, 26);
@@ -1126,7 +1126,7 @@
             // 
             this.txtAddDeliveryPICContactID1.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddDeliveryPICContactID1.Location = new System.Drawing.Point(1092, 102);
-            this.txtAddDeliveryPICContactID1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDeliveryPICContactID1.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDeliveryPICContactID1.Name = "txtAddDeliveryPICContactID1";
             this.txtAddDeliveryPICContactID1.ReadOnly = true;
             this.txtAddDeliveryPICContactID1.Size = new System.Drawing.Size(26, 26);
@@ -1138,7 +1138,7 @@
             // 
             this.txtAddDeliveryPICContactNo2.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddDeliveryPICContactNo2.Location = new System.Drawing.Point(967, 142);
-            this.txtAddDeliveryPICContactNo2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDeliveryPICContactNo2.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDeliveryPICContactNo2.Name = "txtAddDeliveryPICContactNo2";
             this.txtAddDeliveryPICContactNo2.ReadOnly = true;
             this.txtAddDeliveryPICContactNo2.Size = new System.Drawing.Size(126, 26);
@@ -1149,7 +1149,7 @@
             // 
             this.txtAddDeliveryPICContactNo1.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddDeliveryPICContactNo1.Location = new System.Drawing.Point(967, 102);
-            this.txtAddDeliveryPICContactNo1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDeliveryPICContactNo1.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDeliveryPICContactNo1.Name = "txtAddDeliveryPICContactNo1";
             this.txtAddDeliveryPICContactNo1.ReadOnly = true;
             this.txtAddDeliveryPICContactNo1.Size = new System.Drawing.Size(126, 26);
@@ -1237,7 +1237,7 @@
             this.btnAddCancel.BackColor = System.Drawing.Color.Blue;
             this.btnAddCancel.ForeColor = System.Drawing.Color.White;
             this.btnAddCancel.Location = new System.Drawing.Point(1122, 102);
-            this.btnAddCancel.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnAddCancel.Margin = new System.Windows.Forms.Padding(2);
             this.btnAddCancel.Name = "btnAddCancel";
             this.btnAddCancel.Size = new System.Drawing.Size(95, 42);
             this.btnAddCancel.TabIndex = 21;
@@ -1249,7 +1249,7 @@
             // 
             this.txtAddDriverContactNo.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddDriverContactNo.Location = new System.Drawing.Point(198, 350);
-            this.txtAddDriverContactNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDriverContactNo.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDriverContactNo.Name = "txtAddDriverContactNo";
             this.txtAddDriverContactNo.ReadOnly = true;
             this.txtAddDriverContactNo.Size = new System.Drawing.Size(167, 26);
@@ -1272,7 +1272,7 @@
             this.btnAddSave.BackColor = System.Drawing.Color.Blue;
             this.btnAddSave.ForeColor = System.Drawing.Color.White;
             this.btnAddSave.Location = new System.Drawing.Point(1122, 52);
-            this.btnAddSave.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnAddSave.Margin = new System.Windows.Forms.Padding(2);
             this.btnAddSave.Name = "btnAddSave";
             this.btnAddSave.Size = new System.Drawing.Size(95, 42);
             this.btnAddSave.TabIndex = 20;
@@ -1373,7 +1373,7 @@
             // 
             this.txtAddDriverStatus.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddDriverStatus.Location = new System.Drawing.Point(675, 350);
-            this.txtAddDriverStatus.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDriverStatus.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDriverStatus.Name = "txtAddDriverStatus";
             this.txtAddDriverStatus.ReadOnly = true;
             this.txtAddDriverStatus.Size = new System.Drawing.Size(167, 26);
@@ -1395,7 +1395,7 @@
             // 
             this.txtAddDeliveryDateRemarks.BackColor = System.Drawing.SystemColors.Window;
             this.txtAddDeliveryDateRemarks.Location = new System.Drawing.Point(212, 142);
-            this.txtAddDeliveryDateRemarks.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDeliveryDateRemarks.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDeliveryDateRemarks.Name = "txtAddDeliveryDateRemarks";
             this.txtAddDeliveryDateRemarks.Size = new System.Drawing.Size(417, 26);
             this.txtAddDeliveryDateRemarks.TabIndex = 7;
@@ -1436,7 +1436,7 @@
             // 
             this.txtAddCreatedOn.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddCreatedOn.Location = new System.Drawing.Point(675, 58);
-            this.txtAddCreatedOn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddCreatedOn.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddCreatedOn.Name = "txtAddCreatedOn";
             this.txtAddCreatedOn.ReadOnly = true;
             this.txtAddCreatedOn.Size = new System.Drawing.Size(167, 26);
@@ -1448,7 +1448,7 @@
             // 
             this.txtAddDeliveryScheduleMasterID.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddDeliveryScheduleMasterID.Location = new System.Drawing.Point(198, 58);
-            this.txtAddDeliveryScheduleMasterID.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDeliveryScheduleMasterID.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDeliveryScheduleMasterID.Name = "txtAddDeliveryScheduleMasterID";
             this.txtAddDeliveryScheduleMasterID.ReadOnly = true;
             this.txtAddDeliveryScheduleMasterID.Size = new System.Drawing.Size(167, 26);
@@ -1482,7 +1482,7 @@
             // 
             this.txtAddTransporterName.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddTransporterName.Location = new System.Drawing.Point(675, 227);
-            this.txtAddTransporterName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddTransporterName.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddTransporterName.Name = "txtAddTransporterName";
             this.txtAddTransporterName.ReadOnly = true;
             this.txtAddTransporterName.Size = new System.Drawing.Size(417, 26);
@@ -1504,7 +1504,7 @@
             // 
             this.txtAddSupplierName.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddSupplierName.Location = new System.Drawing.Point(675, 185);
-            this.txtAddSupplierName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddSupplierName.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddSupplierName.Name = "txtAddSupplierName";
             this.txtAddSupplierName.ReadOnly = true;
             this.txtAddSupplierName.Size = new System.Drawing.Size(417, 26);
@@ -1547,7 +1547,7 @@
             // txtAddRemarks
             // 
             this.txtAddRemarks.Location = new System.Drawing.Point(198, 392);
-            this.txtAddRemarks.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddRemarks.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddRemarks.Name = "txtAddRemarks";
             this.txtAddRemarks.Size = new System.Drawing.Size(417, 26);
             this.txtAddRemarks.TabIndex = 12;
@@ -1589,7 +1589,7 @@
             // 
             this.txtAddDriverName.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddDriverName.Location = new System.Drawing.Point(675, 308);
-            this.txtAddDriverName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDriverName.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDriverName.Name = "txtAddDriverName";
             this.txtAddDriverName.ReadOnly = true;
             this.txtAddDriverName.Size = new System.Drawing.Size(417, 26);
@@ -1639,7 +1639,7 @@
             this.btnAddDeliveryMaterialList.BackColor = System.Drawing.Color.Blue;
             this.btnAddDeliveryMaterialList.ForeColor = System.Drawing.Color.White;
             this.btnAddDeliveryMaterialList.Location = new System.Drawing.Point(392, 12);
-            this.btnAddDeliveryMaterialList.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnAddDeliveryMaterialList.Margin = new System.Windows.Forms.Padding(2);
             this.btnAddDeliveryMaterialList.Name = "btnAddDeliveryMaterialList";
             this.btnAddDeliveryMaterialList.Size = new System.Drawing.Size(88, 42);
             this.btnAddDeliveryMaterialList.TabIndex = 13;
@@ -1669,7 +1669,7 @@
             this.btnAddDeliveryMaterialAdd.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAddDeliveryMaterialAdd.ForeColor = System.Drawing.Color.White;
             this.btnAddDeliveryMaterialAdd.Location = new System.Drawing.Point(488, 12);
-            this.btnAddDeliveryMaterialAdd.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnAddDeliveryMaterialAdd.Margin = new System.Windows.Forms.Padding(2);
             this.btnAddDeliveryMaterialAdd.Name = "btnAddDeliveryMaterialAdd";
             this.btnAddDeliveryMaterialAdd.Size = new System.Drawing.Size(88, 42);
             this.btnAddDeliveryMaterialAdd.TabIndex = 14;
@@ -1714,7 +1714,7 @@
             this.colAddIsInWeighed,
             this.colAddIsOutWeighed});
             this.dgViewAddDeliveryMaterial.Location = new System.Drawing.Point(17, 12);
-            this.dgViewAddDeliveryMaterial.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dgViewAddDeliveryMaterial.Margin = new System.Windows.Forms.Padding(2);
             this.dgViewAddDeliveryMaterial.MultiSelect = false;
             this.dgViewAddDeliveryMaterial.Name = "dgViewAddDeliveryMaterial";
             this.dgViewAddDeliveryMaterial.RowHeadersWidth = 62;
@@ -1885,7 +1885,7 @@
             this.btnAddDeliveryMaterialSave.BackColor = System.Drawing.Color.Blue;
             this.btnAddDeliveryMaterialSave.ForeColor = System.Drawing.Color.White;
             this.btnAddDeliveryMaterialSave.Location = new System.Drawing.Point(202, 145);
-            this.btnAddDeliveryMaterialSave.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnAddDeliveryMaterialSave.Margin = new System.Windows.Forms.Padding(2);
             this.btnAddDeliveryMaterialSave.Name = "btnAddDeliveryMaterialSave";
             this.btnAddDeliveryMaterialSave.Size = new System.Drawing.Size(95, 42);
             this.btnAddDeliveryMaterialSave.TabIndex = 19;
@@ -1949,7 +1949,7 @@
             // 
             this.txtAddDestinationName.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddDestinationName.Location = new System.Drawing.Point(675, 98);
-            this.txtAddDestinationName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDestinationName.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDestinationName.Name = "txtAddDestinationName";
             this.txtAddDestinationName.ReadOnly = true;
             this.txtAddDestinationName.Size = new System.Drawing.Size(417, 26);
@@ -1960,7 +1960,7 @@
             // 
             this.txtAddMaterialName.BackColor = System.Drawing.SystemColors.Info;
             this.txtAddMaterialName.Location = new System.Drawing.Point(675, 57);
-            this.txtAddMaterialName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddMaterialName.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddMaterialName.Name = "txtAddMaterialName";
             this.txtAddMaterialName.ReadOnly = true;
             this.txtAddMaterialName.Size = new System.Drawing.Size(417, 26);
@@ -2014,7 +2014,7 @@
             // txtAddDeliveryOrderNo
             // 
             this.txtAddDeliveryOrderNo.Location = new System.Drawing.Point(675, 15);
-            this.txtAddDeliveryOrderNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddDeliveryOrderNo.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddDeliveryOrderNo.Name = "txtAddDeliveryOrderNo";
             this.txtAddDeliveryOrderNo.Size = new System.Drawing.Size(167, 26);
             this.txtAddDeliveryOrderNo.TabIndex = 16;
@@ -2034,7 +2034,7 @@
             // txtAddPurchaseOrderNo
             // 
             this.txtAddPurchaseOrderNo.Location = new System.Drawing.Point(202, 15);
-            this.txtAddPurchaseOrderNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAddPurchaseOrderNo.Margin = new System.Windows.Forms.Padding(2);
             this.txtAddPurchaseOrderNo.Name = "txtAddPurchaseOrderNo";
             this.txtAddPurchaseOrderNo.Size = new System.Drawing.Size(167, 26);
             this.txtAddPurchaseOrderNo.TabIndex = 15;
@@ -2087,7 +2087,7 @@
             this.pnlDelete.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pnlDelete.Controls.Add(this.gbxDelete);
             this.pnlDelete.Location = new System.Drawing.Point(132, 60);
-            this.pnlDelete.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pnlDelete.Margin = new System.Windows.Forms.Padding(2);
             this.pnlDelete.Name = "pnlDelete";
             this.pnlDelete.Size = new System.Drawing.Size(1317, 857);
             this.pnlDelete.TabIndex = 18;
@@ -2138,9 +2138,9 @@
             this.gbxDelete.Controls.Add(this.lblDeleteCaption20);
             this.gbxDelete.Controls.Add(this.pnlDeleteDeliveryMaterial);
             this.gbxDelete.Location = new System.Drawing.Point(42, 17);
-            this.gbxDelete.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbxDelete.Margin = new System.Windows.Forms.Padding(2);
             this.gbxDelete.Name = "gbxDelete";
-            this.gbxDelete.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbxDelete.Padding = new System.Windows.Forms.Padding(2);
             this.gbxDelete.Size = new System.Drawing.Size(1233, 815);
             this.gbxDelete.TabIndex = 1;
             this.gbxDelete.TabStop = false;
@@ -2149,7 +2149,7 @@
             // 
             this.txtDeleteDeliveryPICContactID2.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDeliveryPICContactID2.Location = new System.Drawing.Point(1092, 142);
-            this.txtDeleteDeliveryPICContactID2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDeliveryPICContactID2.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDeliveryPICContactID2.Name = "txtDeleteDeliveryPICContactID2";
             this.txtDeleteDeliveryPICContactID2.ReadOnly = true;
             this.txtDeleteDeliveryPICContactID2.Size = new System.Drawing.Size(26, 26);
@@ -2161,7 +2161,7 @@
             // 
             this.txtDeleteDeliveryPICContactID1.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDeliveryPICContactID1.Location = new System.Drawing.Point(1092, 101);
-            this.txtDeleteDeliveryPICContactID1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDeliveryPICContactID1.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDeliveryPICContactID1.Name = "txtDeleteDeliveryPICContactID1";
             this.txtDeleteDeliveryPICContactID1.ReadOnly = true;
             this.txtDeleteDeliveryPICContactID1.Size = new System.Drawing.Size(26, 26);
@@ -2173,7 +2173,7 @@
             // 
             this.txtDeleteDeliveryPICContactNo2.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDeliveryPICContactNo2.Location = new System.Drawing.Point(967, 142);
-            this.txtDeleteDeliveryPICContactNo2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDeliveryPICContactNo2.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDeliveryPICContactNo2.Name = "txtDeleteDeliveryPICContactNo2";
             this.txtDeleteDeliveryPICContactNo2.ReadOnly = true;
             this.txtDeleteDeliveryPICContactNo2.Size = new System.Drawing.Size(126, 26);
@@ -2184,7 +2184,7 @@
             // 
             this.txtDeleteDeliveryPICContactNo1.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDeliveryPICContactNo1.Location = new System.Drawing.Point(967, 101);
-            this.txtDeleteDeliveryPICContactNo1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDeliveryPICContactNo1.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDeliveryPICContactNo1.Name = "txtDeleteDeliveryPICContactNo1";
             this.txtDeleteDeliveryPICContactNo1.ReadOnly = true;
             this.txtDeleteDeliveryPICContactNo1.Size = new System.Drawing.Size(126, 26);
@@ -2206,7 +2206,7 @@
             // 
             this.txtDeleteDeliveryPICContactName2.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDeliveryPICContactName2.Location = new System.Drawing.Point(699, 142);
-            this.txtDeleteDeliveryPICContactName2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDeliveryPICContactName2.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDeliveryPICContactName2.Name = "txtDeleteDeliveryPICContactName2";
             this.txtDeleteDeliveryPICContactName2.ReadOnly = true;
             this.txtDeleteDeliveryPICContactName2.Size = new System.Drawing.Size(251, 26);
@@ -2228,7 +2228,7 @@
             // 
             this.txtDeleteCancellationReason.BackColor = System.Drawing.Color.White;
             this.txtDeleteCancellationReason.Location = new System.Drawing.Point(281, 434);
-            this.txtDeleteCancellationReason.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteCancellationReason.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteCancellationReason.Name = "txtDeleteCancellationReason";
             this.txtDeleteCancellationReason.Size = new System.Drawing.Size(417, 26);
             this.txtDeleteCancellationReason.TabIndex = 0;
@@ -2239,7 +2239,7 @@
             this.btnDeleteCancel.BackColor = System.Drawing.Color.Blue;
             this.btnDeleteCancel.ForeColor = System.Drawing.Color.White;
             this.btnDeleteCancel.Location = new System.Drawing.Point(1122, 102);
-            this.btnDeleteCancel.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnDeleteCancel.Margin = new System.Windows.Forms.Padding(2);
             this.btnDeleteCancel.Name = "btnDeleteCancel";
             this.btnDeleteCancel.Size = new System.Drawing.Size(95, 42);
             this.btnDeleteCancel.TabIndex = 2;
@@ -2263,7 +2263,7 @@
             this.btnDeleteConfirm.BackColor = System.Drawing.Color.Red;
             this.btnDeleteConfirm.ForeColor = System.Drawing.Color.White;
             this.btnDeleteConfirm.Location = new System.Drawing.Point(1122, 52);
-            this.btnDeleteConfirm.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnDeleteConfirm.Margin = new System.Windows.Forms.Padding(2);
             this.btnDeleteConfirm.Name = "btnDeleteConfirm";
             this.btnDeleteConfirm.Size = new System.Drawing.Size(95, 42);
             this.btnDeleteConfirm.TabIndex = 1;
@@ -2286,7 +2286,7 @@
             // 
             this.txtDeleteDriverStatus.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDriverStatus.Location = new System.Drawing.Point(675, 350);
-            this.txtDeleteDriverStatus.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDriverStatus.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDriverStatus.Name = "txtDeleteDriverStatus";
             this.txtDeleteDriverStatus.ReadOnly = true;
             this.txtDeleteDriverStatus.Size = new System.Drawing.Size(167, 26);
@@ -2330,7 +2330,7 @@
             // 
             this.txtDeleteCreatedOn.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteCreatedOn.Location = new System.Drawing.Point(675, 58);
-            this.txtDeleteCreatedOn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteCreatedOn.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteCreatedOn.Name = "txtDeleteCreatedOn";
             this.txtDeleteCreatedOn.ReadOnly = true;
             this.txtDeleteCreatedOn.Size = new System.Drawing.Size(167, 26);
@@ -2342,7 +2342,7 @@
             // 
             this.txtDeleteDeliveryScheduleMasterID.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDeliveryScheduleMasterID.Location = new System.Drawing.Point(198, 58);
-            this.txtDeleteDeliveryScheduleMasterID.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDeliveryScheduleMasterID.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDeliveryScheduleMasterID.Name = "txtDeleteDeliveryScheduleMasterID";
             this.txtDeleteDeliveryScheduleMasterID.ReadOnly = true;
             this.txtDeleteDeliveryScheduleMasterID.Size = new System.Drawing.Size(167, 26);
@@ -2376,7 +2376,7 @@
             // 
             this.txtDeleteTransporterName.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteTransporterName.Location = new System.Drawing.Point(675, 227);
-            this.txtDeleteTransporterName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteTransporterName.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteTransporterName.Name = "txtDeleteTransporterName";
             this.txtDeleteTransporterName.ReadOnly = true;
             this.txtDeleteTransporterName.Size = new System.Drawing.Size(417, 26);
@@ -2398,7 +2398,7 @@
             // 
             this.txtDeleteSupplierName.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteSupplierName.Location = new System.Drawing.Point(675, 185);
-            this.txtDeleteSupplierName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteSupplierName.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteSupplierName.Name = "txtDeleteSupplierName";
             this.txtDeleteSupplierName.ReadOnly = true;
             this.txtDeleteSupplierName.Size = new System.Drawing.Size(417, 26);
@@ -2475,7 +2475,7 @@
             // 
             this.txtDeleteDriverName.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDriverName.Location = new System.Drawing.Point(675, 308);
-            this.txtDeleteDriverName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDriverName.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDriverName.Name = "txtDeleteDriverName";
             this.txtDeleteDriverName.ReadOnly = true;
             this.txtDeleteDriverName.Size = new System.Drawing.Size(417, 26);
@@ -2497,7 +2497,7 @@
             // 
             this.txtDeleteDeliveryDate.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDeliveryDate.Location = new System.Drawing.Point(198, 100);
-            this.txtDeleteDeliveryDate.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDeliveryDate.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDeliveryDate.Name = "txtDeleteDeliveryDate";
             this.txtDeleteDeliveryDate.ReadOnly = true;
             this.txtDeleteDeliveryDate.Size = new System.Drawing.Size(167, 26);
@@ -2508,7 +2508,7 @@
             // 
             this.txtDeleteDeliveryPICContactName1.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDeliveryPICContactName1.Location = new System.Drawing.Point(699, 101);
-            this.txtDeleteDeliveryPICContactName1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDeliveryPICContactName1.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDeliveryPICContactName1.Name = "txtDeleteDeliveryPICContactName1";
             this.txtDeleteDeliveryPICContactName1.ReadOnly = true;
             this.txtDeleteDeliveryPICContactName1.Size = new System.Drawing.Size(251, 26);
@@ -2519,7 +2519,7 @@
             // 
             this.txtDeleteDeliveryDateRemarks.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDeliveryDateRemarks.Location = new System.Drawing.Point(212, 142);
-            this.txtDeleteDeliveryDateRemarks.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDeliveryDateRemarks.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDeliveryDateRemarks.Name = "txtDeleteDeliveryDateRemarks";
             this.txtDeleteDeliveryDateRemarks.ReadOnly = true;
             this.txtDeleteDeliveryDateRemarks.Size = new System.Drawing.Size(417, 26);
@@ -2530,7 +2530,7 @@
             // 
             this.txtDeleteDriverNRIC.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDriverNRIC.Location = new System.Drawing.Point(198, 308);
-            this.txtDeleteDriverNRIC.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDriverNRIC.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDriverNRIC.Name = "txtDeleteDriverNRIC";
             this.txtDeleteDriverNRIC.ReadOnly = true;
             this.txtDeleteDriverNRIC.Size = new System.Drawing.Size(167, 26);
@@ -2541,7 +2541,7 @@
             // 
             this.txtDeleteVehicleNo.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteVehicleNo.Location = new System.Drawing.Point(198, 268);
-            this.txtDeleteVehicleNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteVehicleNo.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteVehicleNo.Name = "txtDeleteVehicleNo";
             this.txtDeleteVehicleNo.ReadOnly = true;
             this.txtDeleteVehicleNo.Size = new System.Drawing.Size(167, 26);
@@ -2552,7 +2552,7 @@
             // 
             this.txtDeleteTransporterCode.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteTransporterCode.Location = new System.Drawing.Point(198, 227);
-            this.txtDeleteTransporterCode.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteTransporterCode.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteTransporterCode.Name = "txtDeleteTransporterCode";
             this.txtDeleteTransporterCode.ReadOnly = true;
             this.txtDeleteTransporterCode.Size = new System.Drawing.Size(167, 26);
@@ -2563,7 +2563,7 @@
             // 
             this.txtDeleteSupplierCode.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteSupplierCode.Location = new System.Drawing.Point(198, 185);
-            this.txtDeleteSupplierCode.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteSupplierCode.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteSupplierCode.Name = "txtDeleteSupplierCode";
             this.txtDeleteSupplierCode.ReadOnly = true;
             this.txtDeleteSupplierCode.Size = new System.Drawing.Size(167, 26);
@@ -2574,7 +2574,7 @@
             // 
             this.txtDeleteDriverContactNo.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteDriverContactNo.Location = new System.Drawing.Point(198, 350);
-            this.txtDeleteDriverContactNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteDriverContactNo.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteDriverContactNo.Name = "txtDeleteDriverContactNo";
             this.txtDeleteDriverContactNo.ReadOnly = true;
             this.txtDeleteDriverContactNo.Size = new System.Drawing.Size(167, 26);
@@ -2585,7 +2585,7 @@
             // 
             this.txtDeleteRemarks.BackColor = System.Drawing.SystemColors.Info;
             this.txtDeleteRemarks.Location = new System.Drawing.Point(198, 392);
-            this.txtDeleteRemarks.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDeleteRemarks.Margin = new System.Windows.Forms.Padding(2);
             this.txtDeleteRemarks.Name = "txtDeleteRemarks";
             this.txtDeleteRemarks.ReadOnly = true;
             this.txtDeleteRemarks.Size = new System.Drawing.Size(417, 26);
@@ -2678,7 +2678,7 @@
             this.colDeleteIsInWeighed,
             this.colDeleteIsOutWeighed});
             this.dgViewDeleteDeliveryMaterial.Location = new System.Drawing.Point(17, 12);
-            this.dgViewDeleteDeliveryMaterial.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dgViewDeleteDeliveryMaterial.Margin = new System.Windows.Forms.Padding(2);
             this.dgViewDeleteDeliveryMaterial.MultiSelect = false;
             this.dgViewDeleteDeliveryMaterial.Name = "dgViewDeleteDeliveryMaterial";
             this.dgViewDeleteDeliveryMaterial.RowHeadersWidth = 62;
@@ -2817,7 +2817,7 @@
             this.pnlEdit.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pnlEdit.Controls.Add(this.gbxEdit);
             this.pnlEdit.Location = new System.Drawing.Point(132, 60);
-            this.pnlEdit.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pnlEdit.Margin = new System.Windows.Forms.Padding(2);
             this.pnlEdit.Name = "pnlEdit";
             this.pnlEdit.Size = new System.Drawing.Size(1317, 859);
             this.pnlEdit.TabIndex = 19;
@@ -2873,9 +2873,9 @@
             this.gbxEdit.Controls.Add(this.txtEditDeliveryPICContactName2);
             this.gbxEdit.Controls.Add(this.txtEditDeliveryPICContactName1);
             this.gbxEdit.Location = new System.Drawing.Point(42, 17);
-            this.gbxEdit.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbxEdit.Margin = new System.Windows.Forms.Padding(2);
             this.gbxEdit.Name = "gbxEdit";
-            this.gbxEdit.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbxEdit.Padding = new System.Windows.Forms.Padding(2);
             this.gbxEdit.Size = new System.Drawing.Size(1233, 815);
             this.gbxEdit.TabIndex = 1;
             this.gbxEdit.TabStop = false;
@@ -2885,7 +2885,7 @@
             // 
             this.txtEditDeliveryPICContactID2.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDeliveryPICContactID2.Location = new System.Drawing.Point(1092, 142);
-            this.txtEditDeliveryPICContactID2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDeliveryPICContactID2.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDeliveryPICContactID2.Name = "txtEditDeliveryPICContactID2";
             this.txtEditDeliveryPICContactID2.ReadOnly = true;
             this.txtEditDeliveryPICContactID2.Size = new System.Drawing.Size(26, 26);
@@ -2897,7 +2897,7 @@
             // 
             this.txtEditDeliveryPICContactID1.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDeliveryPICContactID1.Location = new System.Drawing.Point(1092, 101);
-            this.txtEditDeliveryPICContactID1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDeliveryPICContactID1.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDeliveryPICContactID1.Name = "txtEditDeliveryPICContactID1";
             this.txtEditDeliveryPICContactID1.ReadOnly = true;
             this.txtEditDeliveryPICContactID1.Size = new System.Drawing.Size(26, 26);
@@ -2942,7 +2942,7 @@
             this.btnEditCancel.BackColor = System.Drawing.Color.Blue;
             this.btnEditCancel.ForeColor = System.Drawing.Color.White;
             this.btnEditCancel.Location = new System.Drawing.Point(1122, 102);
-            this.btnEditCancel.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnEditCancel.Margin = new System.Windows.Forms.Padding(2);
             this.btnEditCancel.Name = "btnEditCancel";
             this.btnEditCancel.Size = new System.Drawing.Size(95, 42);
             this.btnEditCancel.TabIndex = 57;
@@ -2954,7 +2954,7 @@
             // 
             this.txtEditDriverContactNo.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDriverContactNo.Location = new System.Drawing.Point(198, 350);
-            this.txtEditDriverContactNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDriverContactNo.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDriverContactNo.Name = "txtEditDriverContactNo";
             this.txtEditDriverContactNo.ReadOnly = true;
             this.txtEditDriverContactNo.Size = new System.Drawing.Size(167, 26);
@@ -2977,7 +2977,7 @@
             this.btnEditSave.BackColor = System.Drawing.Color.Blue;
             this.btnEditSave.ForeColor = System.Drawing.Color.White;
             this.btnEditSave.Location = new System.Drawing.Point(1122, 52);
-            this.btnEditSave.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnEditSave.Margin = new System.Windows.Forms.Padding(2);
             this.btnEditSave.Name = "btnEditSave";
             this.btnEditSave.Size = new System.Drawing.Size(95, 42);
             this.btnEditSave.TabIndex = 56;
@@ -3026,7 +3026,7 @@
             // 
             this.txtEditDriverStatus.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDriverStatus.Location = new System.Drawing.Point(675, 350);
-            this.txtEditDriverStatus.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDriverStatus.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDriverStatus.Name = "txtEditDriverStatus";
             this.txtEditDriverStatus.ReadOnly = true;
             this.txtEditDriverStatus.Size = new System.Drawing.Size(167, 26);
@@ -3048,7 +3048,7 @@
             // 
             this.txtEditDeliveryDateRemarks.BackColor = System.Drawing.SystemColors.Window;
             this.txtEditDeliveryDateRemarks.Location = new System.Drawing.Point(212, 142);
-            this.txtEditDeliveryDateRemarks.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDeliveryDateRemarks.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDeliveryDateRemarks.Name = "txtEditDeliveryDateRemarks";
             this.txtEditDeliveryDateRemarks.Size = new System.Drawing.Size(417, 26);
             this.txtEditDeliveryDateRemarks.TabIndex = 44;
@@ -3080,7 +3080,7 @@
             // 
             this.txtEditCreatedOn.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditCreatedOn.Location = new System.Drawing.Point(699, 58);
-            this.txtEditCreatedOn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditCreatedOn.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditCreatedOn.Name = "txtEditCreatedOn";
             this.txtEditCreatedOn.ReadOnly = true;
             this.txtEditCreatedOn.Size = new System.Drawing.Size(167, 26);
@@ -3092,7 +3092,7 @@
             // 
             this.txtEditDeliveryScheduleMasterID.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDeliveryScheduleMasterID.Location = new System.Drawing.Point(198, 58);
-            this.txtEditDeliveryScheduleMasterID.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDeliveryScheduleMasterID.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDeliveryScheduleMasterID.Name = "txtEditDeliveryScheduleMasterID";
             this.txtEditDeliveryScheduleMasterID.ReadOnly = true;
             this.txtEditDeliveryScheduleMasterID.Size = new System.Drawing.Size(167, 26);
@@ -3153,7 +3153,7 @@
             // 
             this.txtEditTransporterName.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditTransporterName.Location = new System.Drawing.Point(675, 227);
-            this.txtEditTransporterName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditTransporterName.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditTransporterName.Name = "txtEditTransporterName";
             this.txtEditTransporterName.ReadOnly = true;
             this.txtEditTransporterName.Size = new System.Drawing.Size(417, 26);
@@ -3175,7 +3175,7 @@
             // 
             this.txtEditSupplierName.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditSupplierName.Location = new System.Drawing.Point(675, 185);
-            this.txtEditSupplierName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditSupplierName.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditSupplierName.Name = "txtEditSupplierName";
             this.txtEditSupplierName.ReadOnly = true;
             this.txtEditSupplierName.Size = new System.Drawing.Size(417, 26);
@@ -3218,7 +3218,7 @@
             // txtEditRemarks
             // 
             this.txtEditRemarks.Location = new System.Drawing.Point(198, 392);
-            this.txtEditRemarks.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditRemarks.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditRemarks.Name = "txtEditRemarks";
             this.txtEditRemarks.Size = new System.Drawing.Size(417, 26);
             this.txtEditRemarks.TabIndex = 48;
@@ -3260,7 +3260,7 @@
             // 
             this.txtEditDriverName.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDriverName.Location = new System.Drawing.Point(675, 308);
-            this.txtEditDriverName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDriverName.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDriverName.Name = "txtEditDriverName";
             this.txtEditDriverName.ReadOnly = true;
             this.txtEditDriverName.Size = new System.Drawing.Size(417, 26);
@@ -3282,7 +3282,7 @@
             // 
             this.txtEditSupplierCode.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditSupplierCode.Location = new System.Drawing.Point(198, 185);
-            this.txtEditSupplierCode.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditSupplierCode.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditSupplierCode.Name = "txtEditSupplierCode";
             this.txtEditSupplierCode.ReadOnly = true;
             this.txtEditSupplierCode.Size = new System.Drawing.Size(167, 26);
@@ -3293,7 +3293,7 @@
             // 
             this.txtEditDeliveryDate.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDeliveryDate.Location = new System.Drawing.Point(198, 100);
-            this.txtEditDeliveryDate.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDeliveryDate.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDeliveryDate.Name = "txtEditDeliveryDate";
             this.txtEditDeliveryDate.ReadOnly = true;
             this.txtEditDeliveryDate.Size = new System.Drawing.Size(167, 26);
@@ -3304,7 +3304,7 @@
             // 
             this.txtEditDriverNRIC.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDriverNRIC.Location = new System.Drawing.Point(198, 308);
-            this.txtEditDriverNRIC.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDriverNRIC.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDriverNRIC.Name = "txtEditDriverNRIC";
             this.txtEditDriverNRIC.ReadOnly = true;
             this.txtEditDriverNRIC.Size = new System.Drawing.Size(167, 26);
@@ -3315,7 +3315,7 @@
             // 
             this.txtEditTransporterCode.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditTransporterCode.Location = new System.Drawing.Point(198, 227);
-            this.txtEditTransporterCode.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditTransporterCode.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditTransporterCode.Name = "txtEditTransporterCode";
             this.txtEditTransporterCode.ReadOnly = true;
             this.txtEditTransporterCode.Size = new System.Drawing.Size(167, 26);
@@ -3352,7 +3352,7 @@
             // 
             this.txtEditVehicleNo.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditVehicleNo.Location = new System.Drawing.Point(198, 268);
-            this.txtEditVehicleNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditVehicleNo.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditVehicleNo.Name = "txtEditVehicleNo";
             this.txtEditVehicleNo.ReadOnly = true;
             this.txtEditVehicleNo.Size = new System.Drawing.Size(167, 26);
@@ -3363,7 +3363,7 @@
             // 
             this.txtEditDeliveryPICContactNo2.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDeliveryPICContactNo2.Location = new System.Drawing.Point(967, 142);
-            this.txtEditDeliveryPICContactNo2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDeliveryPICContactNo2.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDeliveryPICContactNo2.Name = "txtEditDeliveryPICContactNo2";
             this.txtEditDeliveryPICContactNo2.ReadOnly = true;
             this.txtEditDeliveryPICContactNo2.Size = new System.Drawing.Size(126, 26);
@@ -3401,7 +3401,7 @@
             // 
             this.txtEditDeliveryPICContactNo1.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDeliveryPICContactNo1.Location = new System.Drawing.Point(967, 101);
-            this.txtEditDeliveryPICContactNo1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDeliveryPICContactNo1.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDeliveryPICContactNo1.Name = "txtEditDeliveryPICContactNo1";
             this.txtEditDeliveryPICContactNo1.ReadOnly = true;
             this.txtEditDeliveryPICContactNo1.Size = new System.Drawing.Size(126, 26);
@@ -3466,7 +3466,7 @@
             this.btnEditDeliveryMaterialList.BackColor = System.Drawing.Color.Blue;
             this.btnEditDeliveryMaterialList.ForeColor = System.Drawing.Color.White;
             this.btnEditDeliveryMaterialList.Location = new System.Drawing.Point(392, 12);
-            this.btnEditDeliveryMaterialList.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnEditDeliveryMaterialList.Margin = new System.Windows.Forms.Padding(2);
             this.btnEditDeliveryMaterialList.Name = "btnEditDeliveryMaterialList";
             this.btnEditDeliveryMaterialList.Size = new System.Drawing.Size(88, 42);
             this.btnEditDeliveryMaterialList.TabIndex = 49;
@@ -3496,7 +3496,7 @@
             this.btnEditDeliveryMaterialAdd.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEditDeliveryMaterialAdd.ForeColor = System.Drawing.Color.White;
             this.btnEditDeliveryMaterialAdd.Location = new System.Drawing.Point(488, 12);
-            this.btnEditDeliveryMaterialAdd.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnEditDeliveryMaterialAdd.Margin = new System.Windows.Forms.Padding(2);
             this.btnEditDeliveryMaterialAdd.Name = "btnEditDeliveryMaterialAdd";
             this.btnEditDeliveryMaterialAdd.Size = new System.Drawing.Size(88, 42);
             this.btnEditDeliveryMaterialAdd.TabIndex = 50;
@@ -3541,7 +3541,7 @@
             this.colEditIsInWeighed,
             this.colEditIsOutWeighed});
             this.dgViewEditDeliveryMaterial.Location = new System.Drawing.Point(17, 12);
-            this.dgViewEditDeliveryMaterial.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dgViewEditDeliveryMaterial.Margin = new System.Windows.Forms.Padding(2);
             this.dgViewEditDeliveryMaterial.MultiSelect = false;
             this.dgViewEditDeliveryMaterial.Name = "dgViewEditDeliveryMaterial";
             this.dgViewEditDeliveryMaterial.RowHeadersWidth = 62;
@@ -3712,7 +3712,7 @@
             this.btnEditDeliveryMaterialSave.BackColor = System.Drawing.Color.Blue;
             this.btnEditDeliveryMaterialSave.ForeColor = System.Drawing.Color.White;
             this.btnEditDeliveryMaterialSave.Location = new System.Drawing.Point(202, 145);
-            this.btnEditDeliveryMaterialSave.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnEditDeliveryMaterialSave.Margin = new System.Windows.Forms.Padding(2);
             this.btnEditDeliveryMaterialSave.Name = "btnEditDeliveryMaterialSave";
             this.btnEditDeliveryMaterialSave.Size = new System.Drawing.Size(95, 42);
             this.btnEditDeliveryMaterialSave.TabIndex = 55;
@@ -3776,7 +3776,7 @@
             // 
             this.txtEditDestinationName.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDestinationName.Location = new System.Drawing.Point(675, 98);
-            this.txtEditDestinationName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDestinationName.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDestinationName.Name = "txtEditDestinationName";
             this.txtEditDestinationName.ReadOnly = true;
             this.txtEditDestinationName.Size = new System.Drawing.Size(417, 26);
@@ -3787,7 +3787,7 @@
             // 
             this.txtEditMaterialName.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditMaterialName.Location = new System.Drawing.Point(675, 57);
-            this.txtEditMaterialName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditMaterialName.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditMaterialName.Name = "txtEditMaterialName";
             this.txtEditMaterialName.ReadOnly = true;
             this.txtEditMaterialName.Size = new System.Drawing.Size(417, 26);
@@ -3841,7 +3841,7 @@
             // txtEditDeliveryOrderNo
             // 
             this.txtEditDeliveryOrderNo.Location = new System.Drawing.Point(675, 15);
-            this.txtEditDeliveryOrderNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDeliveryOrderNo.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDeliveryOrderNo.Name = "txtEditDeliveryOrderNo";
             this.txtEditDeliveryOrderNo.Size = new System.Drawing.Size(167, 26);
             this.txtEditDeliveryOrderNo.TabIndex = 52;
@@ -3863,7 +3863,7 @@
             // txtEditPurchaseOrderNo
             // 
             this.txtEditPurchaseOrderNo.Location = new System.Drawing.Point(202, 15);
-            this.txtEditPurchaseOrderNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditPurchaseOrderNo.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditPurchaseOrderNo.Name = "txtEditPurchaseOrderNo";
             this.txtEditPurchaseOrderNo.Size = new System.Drawing.Size(167, 26);
             this.txtEditPurchaseOrderNo.TabIndex = 51;
@@ -3884,7 +3884,7 @@
             // 
             this.txtEditDeliveryPICContactName2.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDeliveryPICContactName2.Location = new System.Drawing.Point(699, 142);
-            this.txtEditDeliveryPICContactName2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDeliveryPICContactName2.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDeliveryPICContactName2.Name = "txtEditDeliveryPICContactName2";
             this.txtEditDeliveryPICContactName2.ReadOnly = true;
             this.txtEditDeliveryPICContactName2.Size = new System.Drawing.Size(251, 26);
@@ -3895,7 +3895,7 @@
             // 
             this.txtEditDeliveryPICContactName1.BackColor = System.Drawing.SystemColors.Info;
             this.txtEditDeliveryPICContactName1.Location = new System.Drawing.Point(699, 101);
-            this.txtEditDeliveryPICContactName1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEditDeliveryPICContactName1.Margin = new System.Windows.Forms.Padding(2);
             this.txtEditDeliveryPICContactName1.Name = "txtEditDeliveryPICContactName1";
             this.txtEditDeliveryPICContactName1.ReadOnly = true;
             this.txtEditDeliveryPICContactName1.Size = new System.Drawing.Size(251, 26);
@@ -3926,7 +3926,7 @@
             this.btnNext.BackColor = System.Drawing.Color.Blue;
             this.btnNext.ForeColor = System.Drawing.Color.White;
             this.btnNext.Location = new System.Drawing.Point(1107, 28);
-            this.btnNext.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnNext.Margin = new System.Windows.Forms.Padding(2);
             this.btnNext.Name = "btnNext";
             this.btnNext.Size = new System.Drawing.Size(95, 42);
             this.btnNext.TabIndex = 60;
@@ -3963,7 +3963,7 @@
             this.btnSelect.BackColor = System.Drawing.Color.Blue;
             this.btnSelect.ForeColor = System.Drawing.Color.White;
             this.btnSelect.Location = new System.Drawing.Point(982, 27);
-            this.btnSelect.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnSelect.Margin = new System.Windows.Forms.Padding(2);
             this.btnSelect.Name = "btnSelect";
             this.btnSelect.Size = new System.Drawing.Size(95, 42);
             this.btnSelect.TabIndex = 3;
@@ -4017,7 +4017,7 @@
             // 
             this.txtMonth.BackColor = System.Drawing.SystemColors.Info;
             this.txtMonth.Location = new System.Drawing.Point(452, 33);
-            this.txtMonth.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtMonth.Margin = new System.Windows.Forms.Padding(2);
             this.txtMonth.Name = "txtMonth";
             this.txtMonth.ReadOnly = true;
             this.txtMonth.Size = new System.Drawing.Size(167, 26);
@@ -4037,7 +4037,7 @@
             // 
             this.txtYear.BackColor = System.Drawing.SystemColors.Info;
             this.txtYear.Location = new System.Drawing.Point(142, 33);
-            this.txtYear.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtYear.Margin = new System.Windows.Forms.Padding(2);
             this.txtYear.Name = "txtYear";
             this.txtYear.ReadOnly = true;
             this.txtYear.Size = new System.Drawing.Size(167, 26);
@@ -4048,7 +4048,7 @@
             // 
             this.txtStatus.BackColor = System.Drawing.SystemColors.Info;
             this.txtStatus.Location = new System.Drawing.Point(762, 34);
-            this.txtStatus.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtStatus.Margin = new System.Windows.Forms.Padding(2);
             this.txtStatus.Name = "txtStatus";
             this.txtStatus.ReadOnly = true;
             this.txtStatus.Size = new System.Drawing.Size(167, 26);

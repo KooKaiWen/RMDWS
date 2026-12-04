@@ -209,7 +209,7 @@ namespace RMDWSDesktop.Services
                     conn.Open();
 
                     string sql = $"SELECT DSD.DeliveryScheduleDetailID, DSD.DeliveryScheduleMasterID, ";
-                    sql += " " + $"DSD.PurchaseOrderNo, DSD.DeliveryOrderNo,";
+                    sql += " " + $"DSD.PurchaseOrderNo, DOList.DeliveryOrderNo,";
                     sql += " " + $"DSD.MaterialCode, SM.MaterialName,";
                     sql += " " + $"DSD.DestinationCode, D.DestinationName, SWT.TicketNo, IIF(SWT.IsInWeighed=1 AND SWT.IsOutWeighed=1, 1,0) IsCompleted";
                     sql += " " + $"FROM [SaleDeliveryScheduleDetail] DSD";
@@ -218,6 +218,10 @@ namespace RMDWSDesktop.Services
                     sql += " " + $"LEFT JOIN [SaleWeightTicket] SWT ON (SWT.DeliveryScheduleDetailID=DSD.DeliveryScheduleDetailID";
                     sql += " " + $"AND SWT.DeliveryScheduleMasterID=DSD.DeliveryScheduleMasterID";
                     sql += " " + $"AND SWT.IsCancelled=0)";
+                    sql += " " + $"OUTER APPLY (SELECT STUFF((SELECT DISTINCT ', ' + DOItem.DeliveryOrderNo";
+                    sql += " " + $"FROM dbo.DeliveryOrderDetail DOItem WHERE DOItem.DeliveryScheduleMasterID=DSD.DeliveryScheduleMasterID";
+                    sql += " " + $"AND DOItem.DeliveryScheduleDetailID=DSD.DeliveryScheduleDetailID";
+                    sql += " " + $"FOR XML PATH(''), TYPE).value('.', 'NVARCHAR(MAX)'), 1, 2, '') AS DeliveryOrderNo) DOList";
                     sql += " " + $"ORDER BY DSD.PurchaseOrderNo, DSD.MaterialCode, DSD.DestinationCode";
 
                     SqlCommand cmd = new SqlCommand(sql, conn);
@@ -268,7 +272,7 @@ namespace RMDWSDesktop.Services
                     conn.Open();
 
                     string sql = $"SELECT DSD.DeliveryScheduleDetailID, DSD.DeliveryScheduleMasterID, ";
-                    sql += " " + $"DSD.PurchaseOrderNo, DSD.DeliveryOrderNo,";
+                    sql += " " + $"DSD.PurchaseOrderNo, DOList.DeliveryOrderNo,";
                     sql += " " + $"DSD.MaterialCode, SM.MaterialName,";
                     sql += " " + $"DSD.DestinationCode, D.DestinationName, SWT.TicketNo,";
                     sql += " " + $"IIF(SWT.IsInWeighed=1 AND SWT.IsOutWeighed=1, 'COMPLETED', 'OPEN') AS Status,";
@@ -279,6 +283,10 @@ namespace RMDWSDesktop.Services
                     sql += " " + $"LEFT JOIN [SaleWeightTicket] SWT ON (SWT.DeliveryScheduleDetailID=DSD.DeliveryScheduleDetailID";
                     sql += " " + $"AND SWT.DeliveryScheduleMasterID=DSD.DeliveryScheduleMasterID";
                     sql += " " + $"AND SWT.IsCancelled=0)";
+                    sql += " " + $"OUTER APPLY (SELECT STUFF((SELECT DISTINCT ', ' + DOItem.DeliveryOrderNo";
+                    sql += " " + $"FROM dbo.DeliveryOrderDetail DOItem WHERE DOItem.DeliveryScheduleMasterID=DSD.DeliveryScheduleMasterID";
+                    sql += " " + $"AND DOItem.DeliveryScheduleDetailID=DSD.DeliveryScheduleDetailID";
+                    sql += " " + $"FOR XML PATH(''), TYPE).value('.', 'NVARCHAR(MAX)'), 1, 2, '') AS DeliveryOrderNo) DOList";
                     sql += " " + $"WHERE DSD.DeliveryScheduleMasterID='{deliveryScheduleMasterID}'";
                     sql += " " + $"ORDER BY DSD.PurchaseOrderNo, DSD.MaterialCode, DSD.DestinationCode";
 
@@ -860,7 +868,7 @@ namespace RMDWSDesktop.Services
                                 destinationCode = dr["DestinationCode"].ToString();
                             }
 
-                            rowFilter = $"PurchaseOrderNo='{purchaseOrderNo}' AND DeliveryOrderNo='{deliveryOrderNo}'";
+                            rowFilter = $"PurchaseOrderNo='{purchaseOrderNo}'";
                             rowFilter += " " + $"AND MaterialCode='{materialCode}' AND DestinationCode='{destinationCode}'";
 
                             dvClone.RowFilter = rowFilter;
@@ -925,7 +933,7 @@ namespace RMDWSDesktop.Services
                                 destinationCode = dr["DestinationCode"].ToString();
                             }
 
-                            rowFilter = $"PurchaseOrderNo='{purchaseOrderNo}' AND DeliveryOrderNo='{deliveryOrderNo}'";
+                            rowFilter = $"PurchaseOrderNo='{purchaseOrderNo}'";
                             rowFilter += " " + $"AND MaterialCode='{materialCode}' AND DestinationCode='{destinationCode}'";
 
                             dv.RowFilter = rowFilter;

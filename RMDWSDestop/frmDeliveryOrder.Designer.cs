@@ -1,4 +1,4 @@
-﻿namespace RMDWSDesktop
+namespace RMDWSDesktop
 {
     partial class frmDeliveryOrder
     {
@@ -28,21 +28,28 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle19 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle20 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle21 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle22 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle23 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle24 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle25 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle26 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle27 = new System.Windows.Forms.DataGridViewCellStyle();
             this.lblFunction = new System.Windows.Forms.Label();
             this.pnlList = new System.Windows.Forms.Panel();
-            this.btnPrint = new System.Windows.Forms.Button();
             this.lblRowCount = new System.Windows.Forms.Label();
             this.lblListCaption01 = new System.Windows.Forms.Label();
             this.txtKeyword = new System.Windows.Forms.TextBox();
             this.dgView = new System.Windows.Forms.DataGridView();
             this.colViewItems = new System.Windows.Forms.DataGridViewButtonColumn();
+            this.pnlDetail = new System.Windows.Forms.Panel();
+            this.lblDetailCaption = new System.Windows.Forms.Label();
+            this.lblDetailRowCount = new System.Windows.Forms.Label();
+            this.dgViewDetail = new System.Windows.Forms.DataGridView();
+            this.btnAddItem = new System.Windows.Forms.Button();
+            this.btnPrint = new System.Windows.Forms.Button();
             this.colReprint = new System.Windows.Forms.DataGridViewButtonColumn();
             this.colStatus = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colTicketNo = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -89,7 +96,6 @@
             this.colCancellationReason = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pnlCriterion = new System.Windows.Forms.Panel();
             this.lblCriterionCaption03 = new System.Windows.Forms.Label();
-            this.btnClose = new System.Windows.Forms.Button();
             this.btnNext = new System.Windows.Forms.Button();
             this.btnSelect = new System.Windows.Forms.Button();
             this.lblCriterionCaption02 = new System.Windows.Forms.Label();
@@ -100,8 +106,11 @@
             this.cbxMonth = new System.Windows.Forms.ComboBox();
             this.txtMonth = new System.Windows.Forms.TextBox();
             this.txtStatus = new System.Windows.Forms.TextBox();
+            this.btnClose = new System.Windows.Forms.Button();
             this.pnlList.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgView)).BeginInit();
+            this.pnlDetail.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgViewDetail)).BeginInit();
             this.pnlCriterion.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -124,9 +133,10 @@
             // 
             // pnlList
             // 
+            this.pnlList.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.pnlList.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.pnlList.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlList.Controls.Add(this.btnPrint);
             this.pnlList.Controls.Add(this.lblRowCount);
             this.pnlList.Controls.Add(this.lblListCaption01);
             this.pnlList.Controls.Add(this.txtKeyword);
@@ -134,22 +144,8 @@
             this.pnlList.Location = new System.Drawing.Point(137, 195);
             this.pnlList.Margin = new System.Windows.Forms.Padding(2);
             this.pnlList.Name = "pnlList";
-            this.pnlList.Size = new System.Drawing.Size(1334, 620);
+            this.pnlList.Size = new System.Drawing.Size(1334, 300);
             this.pnlList.TabIndex = 8;
-            // 
-            // btnPrint
-            // 
-            this.btnPrint.BackColor = System.Drawing.Color.Blue;
-            this.btnPrint.Enabled = false;
-            this.btnPrint.ForeColor = System.Drawing.Color.White;
-            this.btnPrint.Location = new System.Drawing.Point(973, 23);
-            this.btnPrint.Margin = new System.Windows.Forms.Padding(2);
-            this.btnPrint.Name = "btnPrint";
-            this.btnPrint.Size = new System.Drawing.Size(103, 42);
-            this.btnPrint.TabIndex = 7;
-            this.btnPrint.Text = "View Items";
-            this.btnPrint.UseVisualStyleBackColor = false;
-            this.btnPrint.Click += new System.EventHandler(this.btnPrint_Click);
             // 
             // lblRowCount
             // 
@@ -189,11 +185,14 @@
             this.dgView.AllowUserToAddRows = false;
             this.dgView.AllowUserToDeleteRows = false;
             this.dgView.AllowUserToOrderColumns = true;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.Black;
-            this.dgView.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle19.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle19.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle19.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle19.SelectionForeColor = System.Drawing.Color.Black;
+            this.dgView.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle19;
+            this.dgView.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.dgView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.AllCells;
             this.dgView.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
             this.dgView.ColumnHeadersHeight = 34;
@@ -207,10 +206,11 @@
             this.dgView.RowHeadersWidth = 62;
             this.dgView.RowTemplate.Height = 28;
             this.dgView.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgView.Size = new System.Drawing.Size(1267, 497);
+            this.dgView.Size = new System.Drawing.Size(1267, 200);
             this.dgView.TabIndex = 6;
             this.dgView.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgView_CellContentClick);
             this.dgView.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgView_CellDoubleClick);
+            this.dgView.SelectionChanged += new System.EventHandler(this.dgView_SelectionChanged);
             // 
             // colViewItems
             // 
@@ -222,6 +222,106 @@
             this.colViewItems.Text = "View";
             this.colViewItems.UseColumnTextForButtonValue = true;
             this.colViewItems.Width = 6;
+            // 
+            // pnlDetail
+            // 
+            this.pnlDetail.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pnlDetail.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.pnlDetail.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlDetail.Controls.Add(this.lblDetailCaption);
+            this.pnlDetail.Controls.Add(this.lblDetailRowCount);
+            this.pnlDetail.Controls.Add(this.dgViewDetail);
+            this.pnlDetail.Location = new System.Drawing.Point(137, 510);
+            this.pnlDetail.Name = "pnlDetail";
+            this.pnlDetail.Size = new System.Drawing.Size(1334, 305);
+            this.pnlDetail.TabIndex = 11;
+            // 
+            // lblDetailCaption
+            // 
+            this.lblDetailCaption.AutoSize = true;
+            this.lblDetailCaption.ForeColor = System.Drawing.Color.White;
+            this.lblDetailCaption.Location = new System.Drawing.Point(42, 20);
+            this.lblDetailCaption.Name = "lblDetailCaption";
+            this.lblDetailCaption.Size = new System.Drawing.Size(164, 20);
+            this.lblDetailCaption.TabIndex = 0;
+            this.lblDetailCaption.Text = "Delivery Order Items";
+            // 
+            // lblDetailRowCount
+            // 
+            this.lblDetailRowCount.AutoSize = true;
+            this.lblDetailRowCount.ForeColor = System.Drawing.Color.White;
+            this.lblDetailRowCount.Location = new System.Drawing.Point(1197, 20);
+            this.lblDetailRowCount.Name = "lblDetailRowCount";
+            this.lblDetailRowCount.Size = new System.Drawing.Size(112, 20);
+            this.lblDetailRowCount.TabIndex = 1;
+            this.lblDetailRowCount.Text = "Row Count : -";
+            this.lblDetailRowCount.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // dgViewDetail
+            // 
+            this.dgViewDetail.AllowUserToAddRows = false;
+            this.dgViewDetail.AllowUserToDeleteRows = false;
+            dataGridViewCellStyle20.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle20.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle20.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle20.SelectionForeColor = System.Drawing.Color.Black;
+            this.dgViewDetail.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle20;
+            this.dgViewDetail.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.dgViewDetail.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridViewCellStyle21.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle21.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle21.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle21.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle21.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle21.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle21.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgViewDetail.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle21;
+            this.dgViewDetail.ColumnHeadersHeight = 34;
+            this.dgViewDetail.EnableHeadersVisualStyles = false;
+            this.dgViewDetail.Location = new System.Drawing.Point(42, 53);
+            this.dgViewDetail.MultiSelect = false;
+            this.dgViewDetail.Name = "dgViewDetail";
+            this.dgViewDetail.ReadOnly = true;
+            this.dgViewDetail.RowHeadersVisible = false;
+            this.dgViewDetail.RowHeadersWidth = 51;
+            this.dgViewDetail.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgViewDetail.Size = new System.Drawing.Size(1267, 232);
+            this.dgViewDetail.TabIndex = 2;
+            this.dgViewDetail.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgViewDetail_CellContentClick);
+            // 
+            // btnAddItem
+            // 
+            this.btnAddItem.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnAddItem.BackColor = System.Drawing.Color.Green;
+            this.btnAddItem.Enabled = false;
+            this.btnAddItem.ForeColor = System.Drawing.Color.White;
+            this.btnAddItem.Location = new System.Drawing.Point(1483, 220);
+            this.btnAddItem.Margin = new System.Windows.Forms.Padding(2);
+            this.btnAddItem.Name = "btnAddItem";
+            this.btnAddItem.Size = new System.Drawing.Size(103, 42);
+            this.btnAddItem.TabIndex = 8;
+            this.btnAddItem.Text = "Create DO";
+            this.btnAddItem.UseVisualStyleBackColor = false;
+            this.btnAddItem.Click += new System.EventHandler(this.btnAddItem_Click);
+            // 
+            // btnPrint
+            // 
+            this.btnPrint.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnPrint.BackColor = System.Drawing.Color.Blue;
+            this.btnPrint.Enabled = false;
+            this.btnPrint.ForeColor = System.Drawing.Color.White;
+            this.btnPrint.Location = new System.Drawing.Point(1483, 274);
+            this.btnPrint.Margin = new System.Windows.Forms.Padding(2);
+            this.btnPrint.Name = "btnPrint";
+            this.btnPrint.Size = new System.Drawing.Size(103, 42);
+            this.btnPrint.TabIndex = 7;
+            this.btnPrint.Text = "Edit Items";
+            this.btnPrint.UseVisualStyleBackColor = false;
+            this.btnPrint.Click += new System.EventHandler(this.btnPrint_Click);
             // 
             // colReprint
             // 
@@ -259,9 +359,9 @@
             // 
             this.colTicketDate.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colTicketDate.DataPropertyName = "TicketDate";
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.TopCenter;
-            dataGridViewCellStyle2.Format = "dd/MM/yyyy";
-            this.colTicketDate.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle22.Alignment = System.Windows.Forms.DataGridViewContentAlignment.TopCenter;
+            dataGridViewCellStyle22.Format = "dd/MM/yyyy";
+            this.colTicketDate.DefaultCellStyle = dataGridViewCellStyle22;
             this.colTicketDate.Frozen = true;
             this.colTicketDate.HeaderText = "Ticket Date";
             this.colTicketDate.MinimumWidth = 8;
@@ -565,8 +665,8 @@
             // 
             this.colINWeight.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colINWeight.DataPropertyName = "InWeight";
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            this.colINWeight.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle23.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            this.colINWeight.DefaultCellStyle = dataGridViewCellStyle23;
             this.colINWeight.HeaderText = "IN Weight (KG)";
             this.colINWeight.MinimumWidth = 8;
             this.colINWeight.Name = "colINWeight";
@@ -577,10 +677,10 @@
             // 
             this.colINTime.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colINTime.DataPropertyName = "InTime";
-            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle4.Format = "HH:mm";
-            dataGridViewCellStyle4.NullValue = null;
-            this.colINTime.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle24.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle24.Format = "HH:mm";
+            dataGridViewCellStyle24.NullValue = null;
+            this.colINTime.DefaultCellStyle = dataGridViewCellStyle24;
             this.colINTime.HeaderText = "IN Time";
             this.colINTime.MinimumWidth = 8;
             this.colINTime.Name = "colINTime";
@@ -602,8 +702,8 @@
             // 
             this.colOUTWeight.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colOUTWeight.DataPropertyName = "OutWeight";
-            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            this.colOUTWeight.DefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle25.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            this.colOUTWeight.DefaultCellStyle = dataGridViewCellStyle25;
             this.colOUTWeight.HeaderText = "OUT Weight (KG)";
             this.colOUTWeight.MinimumWidth = 8;
             this.colOUTWeight.Name = "colOUTWeight";
@@ -614,10 +714,10 @@
             // 
             this.colOUTTime.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colOUTTime.DataPropertyName = "OutTime";
-            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle6.Format = "HH:mm";
-            dataGridViewCellStyle6.NullValue = null;
-            this.colOUTTime.DefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle26.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle26.Format = "HH:mm";
+            dataGridViewCellStyle26.NullValue = null;
+            this.colOUTTime.DefaultCellStyle = dataGridViewCellStyle26;
             this.colOUTTime.HeaderText = "OUT Time";
             this.colOUTTime.MinimumWidth = 8;
             this.colOUTTime.Name = "colOUTTime";
@@ -649,8 +749,8 @@
             // 
             this.colNETWeight.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colNETWeight.DataPropertyName = "NetWeight";
-            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            this.colNETWeight.DefaultCellStyle = dataGridViewCellStyle7;
+            dataGridViewCellStyle27.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            this.colNETWeight.DefaultCellStyle = dataGridViewCellStyle27;
             this.colNETWeight.HeaderText = "Net Weight (KG)";
             this.colNETWeight.MinimumWidth = 8;
             this.colNETWeight.Name = "colNETWeight";
@@ -703,9 +803,10 @@
             // 
             // pnlCriterion
             // 
+            this.pnlCriterion.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.pnlCriterion.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pnlCriterion.Controls.Add(this.lblCriterionCaption03);
-            this.pnlCriterion.Controls.Add(this.btnClose);
             this.pnlCriterion.Controls.Add(this.btnNext);
             this.pnlCriterion.Controls.Add(this.btnSelect);
             this.pnlCriterion.Controls.Add(this.lblCriterionCaption02);
@@ -730,20 +831,6 @@
             this.lblCriterionCaption03.Size = new System.Drawing.Size(67, 20);
             this.lblCriterionCaption03.TabIndex = 59;
             this.lblCriterionCaption03.Text = "Status :";
-            this.lblCriterionCaption03.Visible = false;
-            // 
-            // btnClose
-            // 
-            this.btnClose.BackColor = System.Drawing.Color.Red;
-            this.btnClose.ForeColor = System.Drawing.Color.White;
-            this.btnClose.Location = new System.Drawing.Point(1213, 27);
-            this.btnClose.Margin = new System.Windows.Forms.Padding(2);
-            this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(95, 42);
-            this.btnClose.TabIndex = 4;
-            this.btnClose.Text = "Close";
-            this.btnClose.UseVisualStyleBackColor = false;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
             // btnNext
             // 
@@ -751,12 +838,12 @@
             this.btnNext.BackColor = System.Drawing.Color.Blue;
             this.btnNext.Enabled = false;
             this.btnNext.ForeColor = System.Drawing.Color.White;
-            this.btnNext.Location = new System.Drawing.Point(1093, 27);
+            this.btnNext.Location = new System.Drawing.Point(1084, 27);
             this.btnNext.Margin = new System.Windows.Forms.Padding(2);
             this.btnNext.Name = "btnNext";
             this.btnNext.Size = new System.Drawing.Size(95, 42);
             this.btnNext.TabIndex = 3;
-            this.btnNext.Text = "Change";
+            this.btnNext.Text = "Next";
             this.btnNext.UseVisualStyleBackColor = false;
             this.btnNext.Click += new System.EventHandler(this.btnNext_Click);
             // 
@@ -764,7 +851,7 @@
             // 
             this.btnSelect.BackColor = System.Drawing.Color.Blue;
             this.btnSelect.ForeColor = System.Drawing.Color.White;
-            this.btnSelect.Location = new System.Drawing.Point(973, 27);
+            this.btnSelect.Location = new System.Drawing.Point(962, 27);
             this.btnSelect.Margin = new System.Windows.Forms.Padding(2);
             this.btnSelect.Name = "btnSelect";
             this.btnSelect.Size = new System.Drawing.Size(95, 42);
@@ -828,7 +915,6 @@
             this.cbxStatus.Name = "cbxStatus";
             this.cbxStatus.Size = new System.Drawing.Size(174, 28);
             this.cbxStatus.TabIndex = 58;
-            this.cbxStatus.Visible = false;
             this.cbxStatus.SelectedIndexChanged += new System.EventHandler(this.cbxStatus_SelectedIndexChanged);
             // 
             // cbxMonth
@@ -877,6 +963,20 @@
             this.txtStatus.TabStop = false;
             this.txtStatus.Visible = false;
             // 
+            // btnClose
+            // 
+            this.btnClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnClose.BackColor = System.Drawing.Color.Red;
+            this.btnClose.ForeColor = System.Drawing.Color.White;
+            this.btnClose.Location = new System.Drawing.Point(1483, 328);
+            this.btnClose.Margin = new System.Windows.Forms.Padding(2);
+            this.btnClose.Name = "btnClose";
+            this.btnClose.Size = new System.Drawing.Size(95, 42);
+            this.btnClose.TabIndex = 4;
+            this.btnClose.Text = "Close";
+            this.btnClose.UseVisualStyleBackColor = false;
+            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            // 
             // frmDeliveryOrder
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
@@ -886,6 +986,10 @@
             this.Controls.Add(this.pnlCriterion);
             this.Controls.Add(this.lblFunction);
             this.Controls.Add(this.pnlList);
+            this.Controls.Add(this.pnlDetail);
+            this.Controls.Add(this.btnAddItem);
+            this.Controls.Add(this.btnPrint);
+            this.Controls.Add(this.btnClose);
             this.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Name = "frmDeliveryOrder";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
@@ -895,6 +999,9 @@
             this.pnlList.ResumeLayout(false);
             this.pnlList.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgView)).EndInit();
+            this.pnlDetail.ResumeLayout(false);
+            this.pnlDetail.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgViewDetail)).EndInit();
             this.pnlCriterion.ResumeLayout(false);
             this.pnlCriterion.PerformLayout();
             this.ResumeLayout(false);
@@ -906,6 +1013,10 @@
 
         private System.Windows.Forms.Label lblFunction;
         private System.Windows.Forms.Panel pnlList;
+        private System.Windows.Forms.Panel pnlDetail;
+        private System.Windows.Forms.Label lblDetailCaption;
+        private System.Windows.Forms.Label lblDetailRowCount;
+        private System.Windows.Forms.DataGridView dgViewDetail;
         private System.Windows.Forms.Label lblRowCount;
         private System.Windows.Forms.Label lblListCaption01;
         private System.Windows.Forms.TextBox txtKeyword;
@@ -924,6 +1035,7 @@
         private System.Windows.Forms.ComboBox cbxStatus;
         private System.Windows.Forms.TextBox txtStatus;
         private System.Windows.Forms.Button btnPrint;
+        private System.Windows.Forms.Button btnAddItem;
         private System.Windows.Forms.DataGridViewButtonColumn colReprint;
         private System.Windows.Forms.DataGridViewTextBoxColumn colStatus;
         private System.Windows.Forms.DataGridViewTextBoxColumn colTicketNo;

@@ -8,6 +8,8 @@ namespace RMDWSDesktop.Models
     /// </summary>
     public class DeliveryOrderReportModel
     {
+        public string DeliveryScheduleMasterID { get; set; }
+        public string DeliveryScheduleDetailID { get; set; }
         public string DONo { get; set; }
         public int LineNo { get; set; }
         public DateTime DeliveryDate { get; set; }
@@ -17,7 +19,7 @@ namespace RMDWSDesktop.Models
 
         public string ItemCode { get; set; }
         public string Description { get; set; }
-        public decimal? Quantity { get; set; }
+        public decimal Quantity { get; set; }
         public string Unit { get; set; }
 
         public string LorryNo { get; set; }

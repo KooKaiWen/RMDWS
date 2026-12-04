@@ -781,6 +781,7 @@ namespace RMDWSDesktop
 
         }
 
+
         private void btnAddDeliveryMaterialList_Click(object sender, EventArgs e)
         {
             pnlAddDeliveryMaterialList.Visible = true;
@@ -1228,7 +1229,7 @@ namespace RMDWSDesktop
             bool isValid = true;
 
             purchaseOrderNo = txtAddPurchaseOrderNo.Text.Trim();
-            deliveryOrderNo = txtAddDeliveryOrderNo.Text.Trim();
+            deliveryOrderNo = string.Empty;
 
             materialCode = cbxAddMaterialCode.Text.Trim();
             materialName = txtAddMaterialName.Text.Trim();
@@ -1242,13 +1243,6 @@ namespace RMDWSDesktop
 
                 isValid = false;
             }
-
-            //if (deliveryOrderNo.Length == 0)
-            //{
-            //    errorProvider.SetError(txtAddDeliveryOrderNo, "Please input Delivery Order No");
-
-            //    isValid = false;
-            //}
 
             if (materialCode.Length == 0)
             {
@@ -1268,8 +1262,8 @@ namespace RMDWSDesktop
             {
                 if (dtDetailClone.Rows.Count > 0)
                 {
-                    // Check duplicate based on Purchase Order No, Material Code,Destination Code
-                    DataRow[] foundRows = dtDetailClone.Select($"PurchaseOrderNo = '{purchaseOrderNo}' AND MaterialCode = '{materialCode}' AND DestinationCode = '{destinationCode}'");
+                    // Check duplicate based on Purchase Order No, Delivery Order No, Material Code, and Destination Code.
+                    DataRow[] foundRows = dtDetailClone.Select($"PurchaseOrderNo = '{purchaseOrderNo}' AND DeliveryOrderNo = '{deliveryOrderNo}' AND MaterialCode = '{materialCode}' AND DestinationCode = '{destinationCode}'");
 
                     if (foundRows.Length == 0)
                     {
@@ -1901,7 +1895,12 @@ namespace RMDWSDesktop
                 destinationCode = row.Cells["colEditDestinationCode"].Value?.ToString();
                 ticketNo = row.Cells["colEditTicketNo"].Value?.ToString();
 
-                if (ticketNo.Trim().Length == 0)
+                if (!string.IsNullOrWhiteSpace(deliveryOrderNo))
+                {
+                    MessageBox.Show("This schedule item is linked to a Delivery Order and cannot be removed.",
+                        "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+                else if (ticketNo.Trim().Length == 0)
                 {
                     if (MessageBox.Show($"Remove following : \n\nPurchase Order No : {purchaseOrderNo} \nMaterial Code : {materialCode} \nDestination Code : {destinationCode}", "Question", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                     {
@@ -2031,7 +2030,7 @@ namespace RMDWSDesktop
             bool isValid = true;
 
             purchaseOrderNo = txtEditPurchaseOrderNo.Text.Trim();
-            deliveryOrderNo = txtEditDeliveryOrderNo.Text.Trim();
+            deliveryOrderNo = string.Empty;
 
             materialCode = cbxEditMaterialCode.Text.Trim();
             materialName = txtEditMaterialName.Text.Trim();
@@ -2045,13 +2044,6 @@ namespace RMDWSDesktop
 
                 isValid = false;
             }
-
-            //if (deliveryOrderNo.Length == 0)
-            //{
-            //    errorProvider.SetError(txtEditDeliveryOrderNo, "Please input Delivery Order No");
-
-            //    isValid = false;
-            //}
 
             if (materialCode.Length == 0)
             {
