@@ -283,18 +283,6 @@
     <Compile Include="frmDeliveryOrder.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmDeliveryOrderDetail.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="frmDeliveryOrderDetail.Designer.cs">
-      <DependentUpon>frmDeliveryOrderDetail.cs</DependentUpon>
-    </Compile>
-    <Compile Include="frmDeliveryOrderItemEditor.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="frmDeliveryOrderCreateEditor.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="frmDeliveryOrder.Designer.cs">
       <DependentUpon>frmDeliveryOrder.cs</DependentUpon>
     </Compile>
@@ -491,6 +479,8 @@
     <Compile Include="Models\UserModel.cs" />
     <Compile Include="Models\WeightTicketModel.cs" />
     <Compile Include="Models\DeliveryOrderReportModel.cs" />
+    <Compile Include="Models\DeliveryOrderIssueGroup.cs" />
+    <Compile Include="Models\GatePassReportModel.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Reports\DeliveryOrder.cs">
@@ -579,9 +569,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmDeliveryOrder.resx">
       <DependentUpon>frmDeliveryOrder.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="frmDeliveryOrderDetail.resx">
-      <DependentUpon>frmDeliveryOrderDetail.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmDeliveryPICList.resx">
       <DependentUpon>frmDeliveryPICList.cs</DependentUpon>

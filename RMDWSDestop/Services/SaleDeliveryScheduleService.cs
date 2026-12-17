@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
@@ -219,8 +219,9 @@ namespace RMDWSDesktop.Services
                     sql += " " + $"AND SWT.DeliveryScheduleMasterID=DSD.DeliveryScheduleMasterID";
                     sql += " " + $"AND SWT.IsCancelled=0)";
                     sql += " " + $"OUTER APPLY (SELECT STUFF((SELECT DISTINCT ', ' + DOItem.DeliveryOrderNo";
-                    sql += " " + $"FROM dbo.DeliveryOrderDetail DOItem WHERE DOItem.DeliveryScheduleMasterID=DSD.DeliveryScheduleMasterID";
-                    sql += " " + $"AND DOItem.DeliveryScheduleDetailID=DSD.DeliveryScheduleDetailID";
+                    sql += " " + $"FROM dbo.DeliveryOrderSchedule DOItem";
+                    sql += " " + $"INNER JOIN dbo.DeliveryOrderMaster DOM ON DOM.DeliveryOrderNo=DOItem.DeliveryOrderNo AND DOM.VersionNo=DOItem.VersionNo";
+                    sql += " " + $"WHERE DOItem.DeliveryScheduleMasterID=DSD.DeliveryScheduleMasterID AND DOM.IsCancelled=0";
                     sql += " " + $"FOR XML PATH(''), TYPE).value('.', 'NVARCHAR(MAX)'), 1, 2, '') AS DeliveryOrderNo) DOList";
                     sql += " " + $"ORDER BY DSD.PurchaseOrderNo, DSD.MaterialCode, DSD.DestinationCode";
 
@@ -284,8 +285,9 @@ namespace RMDWSDesktop.Services
                     sql += " " + $"AND SWT.DeliveryScheduleMasterID=DSD.DeliveryScheduleMasterID";
                     sql += " " + $"AND SWT.IsCancelled=0)";
                     sql += " " + $"OUTER APPLY (SELECT STUFF((SELECT DISTINCT ', ' + DOItem.DeliveryOrderNo";
-                    sql += " " + $"FROM dbo.DeliveryOrderDetail DOItem WHERE DOItem.DeliveryScheduleMasterID=DSD.DeliveryScheduleMasterID";
-                    sql += " " + $"AND DOItem.DeliveryScheduleDetailID=DSD.DeliveryScheduleDetailID";
+                    sql += " " + $"FROM dbo.DeliveryOrderSchedule DOItem";
+                    sql += " " + $"INNER JOIN dbo.DeliveryOrderMaster DOM ON DOM.DeliveryOrderNo=DOItem.DeliveryOrderNo AND DOM.VersionNo=DOItem.VersionNo";
+                    sql += " " + $"WHERE DOItem.DeliveryScheduleMasterID=DSD.DeliveryScheduleMasterID AND DOM.IsCancelled=0";
                     sql += " " + $"FOR XML PATH(''), TYPE).value('.', 'NVARCHAR(MAX)'), 1, 2, '') AS DeliveryOrderNo) DOList";
                     sql += " " + $"WHERE DSD.DeliveryScheduleMasterID='{deliveryScheduleMasterID}'";
                     sql += " " + $"ORDER BY DSD.PurchaseOrderNo, DSD.MaterialCode, DSD.DestinationCode";

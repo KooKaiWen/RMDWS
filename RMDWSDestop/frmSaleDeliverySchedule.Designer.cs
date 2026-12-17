@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
@@ -168,7 +169,7 @@
             this.txtAddPurchaseOrderNo = new System.Windows.Forms.TextBox();
             this.lblAddCaption19 = new System.Windows.Forms.Label();
             this.cbxAddTransporterCode = new MTGCComboBox();
-            this.errorProvider = new System.Windows.Forms.ErrorProvider();
+            this.errorProvider = new System.Windows.Forms.ErrorProvider(this.components);
             this.pnlDelete = new System.Windows.Forms.Panel();
             this.gbxDelete = new System.Windows.Forms.GroupBox();
             this.txtDeleteDeliveryPICContactID2 = new System.Windows.Forms.TextBox();
@@ -1672,7 +1673,6 @@
             this.btnAddDeliveryMaterialAdd.Size = new System.Drawing.Size(112, 42);
             this.btnAddDeliveryMaterialAdd.TabIndex = 14;
             this.btnAddDeliveryMaterialAdd.Text = "+";
-            this.btnAddDeliveryMaterialAdd.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.btnAddDeliveryMaterialAdd.UseVisualStyleBackColor = false;
             this.btnAddDeliveryMaterialAdd.Click += new System.EventHandler(this.btnAddDeliveryMaterialAdd_Click);
             // 

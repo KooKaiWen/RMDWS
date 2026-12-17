@@ -22,6 +22,34 @@ namespace RMDWSDesktop
             InitializeComponent();
         }
 
+        protected override void OnShown(EventArgs e)
+        {
+            base.OnShown(e);
+
+            if (WindowState != FormWindowState.Normal)
+            {
+                WindowState = FormWindowState.Normal;
+            }
+
+            if (MdiParent == null)
+            {
+                CenterToScreen();
+                return;
+            }
+
+            MdiClient mdiClient = MdiParent.Controls.OfType<MdiClient>().FirstOrDefault();
+            if (mdiClient == null)
+            {
+                CenterToParent();
+                return;
+            }
+
+            int x = Math.Max(0, (mdiClient.ClientSize.Width - Width) / 2);
+            int y = Math.Max(0, (mdiClient.ClientSize.Height - Height) / 2);
+            Location = new Point(x, y);
+            BringToFront();
+        }
+
         private void btnClose_Click(object sender, EventArgs e)
         {
             Close();

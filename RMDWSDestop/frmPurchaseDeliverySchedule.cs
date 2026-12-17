@@ -5,7 +5,6 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
-using System.Globalization;
 using System.Linq;
 using System.Linq.Expressions;
 using System.Net.Configuration;
@@ -52,7 +51,6 @@ namespace RMDWSDesktop
 
         DateTime createdOn;
         DateTime deliveryDate;
-        string deliveryDateString;
 
         public frmPurchaseDeliverySchedule()
         {
@@ -329,9 +327,7 @@ namespace RMDWSDesktop
                             createdOn = Convert.ToDateTime(dgViewMaster.CurrentRow.Cells["colCreatedOn"].Value);
                             txtEditCreatedOn.Text = createdOn.ToString("dd/MM/yyyy");
 
-                            deliveryDateString = dgViewMaster.CurrentRow.Cells["colDeliveryDate"].Value.ToString();
-
-                            deliveryDate = DateTime.ParseExact(deliveryDateString, "d/M/yyyy hh:mm:ss tt", CultureInfo.InvariantCulture, DateTimeStyles.None);
+                            deliveryDate = Convert.ToDateTime(dgViewMaster.CurrentRow.Cells["colDeliveryDate"].Value);
 
                             if (dtDetail.Rows.Count > 0)
                             {

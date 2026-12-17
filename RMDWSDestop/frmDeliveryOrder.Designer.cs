@@ -28,15 +28,15 @@ namespace RMDWSDesktop
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle19 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle20 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle21 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle22 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle23 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle24 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle25 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle26 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle27 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
             this.lblFunction = new System.Windows.Forms.Label();
             this.pnlList = new System.Windows.Forms.Panel();
             this.lblRowCount = new System.Windows.Forms.Label();
@@ -50,6 +50,30 @@ namespace RMDWSDesktop
             this.dgViewDetail = new System.Windows.Forms.DataGridView();
             this.btnAddItem = new System.Windows.Forms.Button();
             this.btnPrint = new System.Windows.Forms.Button();
+            this.btnPrintDeliveryOrder = new System.Windows.Forms.Button();
+            this.btnPrintGatePass = new System.Windows.Forms.Button();
+            this.btnCancelDeliveryOrder = new System.Windows.Forms.Button();
+            this.pnlCancelDO = new System.Windows.Forms.Panel();
+            this.lblCancelDOTitle = new System.Windows.Forms.Label();
+            this.gbxCancelDOInfo = new System.Windows.Forms.GroupBox();
+            this.lblCancelDONo = new System.Windows.Forms.Label();
+            this.txtCancelDONo = new System.Windows.Forms.TextBox();
+            this.lblCancelDate = new System.Windows.Forms.Label();
+            this.txtCancelDate = new System.Windows.Forms.TextBox();
+            this.lblCancelCustomer = new System.Windows.Forms.Label();
+            this.txtCancelCustomer = new System.Windows.Forms.TextBox();
+            this.lblCancelLorryNo = new System.Windows.Forms.Label();
+            this.txtCancelLorryNo = new System.Windows.Forms.TextBox();
+            this.lblCancelDriver = new System.Windows.Forms.Label();
+            this.txtCancelDriver = new System.Windows.Forms.TextBox();
+            this.lblCancelICNo = new System.Windows.Forms.Label();
+            this.txtCancelICNo = new System.Windows.Forms.TextBox();
+            this.gbxCancelDOItems = new System.Windows.Forms.GroupBox();
+            this.dgvCancelDOItems = new System.Windows.Forms.DataGridView();
+            this.gbxCancelReason = new System.Windows.Forms.GroupBox();
+            this.txtCancelReason = new System.Windows.Forms.TextBox();
+            this.btnCancelDOConfirm = new System.Windows.Forms.Button();
+            this.btnCancelDOBack = new System.Windows.Forms.Button();
             this.colReprint = new System.Windows.Forms.DataGridViewButtonColumn();
             this.colStatus = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colTicketNo = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -95,34 +119,129 @@ namespace RMDWSDesktop
             this.colIsCancelled = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colCancellationReason = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pnlCriterion = new System.Windows.Forms.Panel();
-            this.lblCriterionCaption03 = new System.Windows.Forms.Label();
-            this.btnNext = new System.Windows.Forms.Button();
-            this.btnSelect = new System.Windows.Forms.Button();
-            this.lblCriterionCaption02 = new System.Windows.Forms.Label();
+            this.tlpCriterion = new System.Windows.Forms.TableLayoutPanel();
             this.lblCriterionCaption01 = new System.Windows.Forms.Label();
+            this.pnlYearValue = new System.Windows.Forms.Panel();
             this.cbxYear = new System.Windows.Forms.ComboBox();
             this.txtYear = new System.Windows.Forms.TextBox();
-            this.cbxStatus = new System.Windows.Forms.ComboBox();
+            this.lblCriterionCaption02 = new System.Windows.Forms.Label();
+            this.pnlMonthValue = new System.Windows.Forms.Panel();
             this.cbxMonth = new System.Windows.Forms.ComboBox();
             this.txtMonth = new System.Windows.Forms.TextBox();
+            this.lblCriterionCaption03 = new System.Windows.Forms.Label();
+            this.pnlStatusValue = new System.Windows.Forms.Panel();
+            this.cbxStatus = new System.Windows.Forms.ComboBox();
             this.txtStatus = new System.Windows.Forms.TextBox();
+            this.btnNext = new System.Windows.Forms.Button();
+            this.btnSelect = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
+            this.pnlCreate = new System.Windows.Forms.Panel();
+            this.tlpCreatePage = new System.Windows.Forms.TableLayoutPanel();
+            this.lblCreateTitle = new System.Windows.Forms.Label();
+            this.pnlCreateInput = new System.Windows.Forms.Panel();
+            this.txtCreateDONo = new System.Windows.Forms.TextBox();
+            this.lblCreateDONo = new System.Windows.Forms.Label();
+            this.lblIssueVehicle = new System.Windows.Forms.Label();
+            this.cbxIssueVehicle = new System.Windows.Forms.ComboBox();
+            this.cbxIssueCustomer = new System.Windows.Forms.ComboBox();
+            this.dtpIssueDateFrom = new System.Windows.Forms.DateTimePicker();
+            this.lblIssueDateFrom = new System.Windows.Forms.Label();
+            this.lblIssueCustomer = new System.Windows.Forms.Label();
+            this.btnIssueFilter = new System.Windows.Forms.Button();
+            this.pnlCreateScheduleHost = new System.Windows.Forms.Panel();
+            this.dgvCreateSchedules = new System.Windows.Forms.DataGridView();
+            this.flpCreateButtons = new System.Windows.Forms.FlowLayoutPanel();
+            this.btnCreateBack = new System.Windows.Forms.Button();
+            this.btnCreateSubmit = new System.Windows.Forms.Button();
+            this.pnlOrderDetail = new System.Windows.Forms.Panel();
+            this.tlpOrderDetailPage = new System.Windows.Forms.TableLayoutPanel();
+            this.lblOrderDetailTitle = new System.Windows.Forms.Label();
+            this.gbxOrderInfo = new System.Windows.Forms.GroupBox();
+            this.lblOrderDONo = new System.Windows.Forms.Label();
+            this.txtOrderDONo = new System.Windows.Forms.TextBox();
+            this.lblOrderDate = new System.Windows.Forms.Label();
+            this.txtOrderDate = new System.Windows.Forms.TextBox();
+            this.lblOrderCustomer = new System.Windows.Forms.Label();
+            this.txtOrderCustomer = new System.Windows.Forms.TextBox();
+            this.lblOrderLorryNo = new System.Windows.Forms.Label();
+            this.txtOrderLorryNo = new System.Windows.Forms.TextBox();
+            this.lblOrderDriver = new System.Windows.Forms.Label();
+            this.txtOrderDriver = new System.Windows.Forms.TextBox();
+            this.lblOrderICNo = new System.Windows.Forms.Label();
+            this.txtOrderICNo = new System.Windows.Forms.TextBox();
+            this.dgvOrderItems = new System.Windows.Forms.DataGridView();
+            this.flpOrderDetailButtons = new System.Windows.Forms.FlowLayoutPanel();
+            this.btnOrderDetailBack = new System.Windows.Forms.Button();
+            this.btnOrderItemAdd = new System.Windows.Forms.Button();
+            this.btnOrderItemEdit = new System.Windows.Forms.Button();
+            this.btnOrderItemDelete = new System.Windows.Forms.Button();
+            this.btnOrderPreview = new System.Windows.Forms.Button();
+            this.pnlItemEditor = new System.Windows.Forms.Panel();
+            this.tlpItemPage = new System.Windows.Forms.TableLayoutPanel();
+            this.flpItemButtons = new System.Windows.Forms.FlowLayoutPanel();
+            this.btnItemBack = new System.Windows.Forms.Button();
+            this.btnItemSave = new System.Windows.Forms.Button();
+            this.pnlItemContent = new System.Windows.Forms.Panel();
+            this.gbxExistingItemInfo = new System.Windows.Forms.GroupBox();
+            this.lblExistingDONo = new System.Windows.Forms.Label();
+            this.txtExistingDONo = new System.Windows.Forms.TextBox();
+            this.lblExistingDeliveryDate = new System.Windows.Forms.Label();
+            this.txtExistingDeliveryDate = new System.Windows.Forms.TextBox();
+            this.lblExistingCustomer = new System.Windows.Forms.Label();
+            this.txtExistingCustomer = new System.Windows.Forms.TextBox();
+            this.lblExistingScheduleNo = new System.Windows.Forms.Label();
+            this.txtExistingScheduleNo = new System.Windows.Forms.TextBox();
+            this.lblExistingItemCode = new System.Windows.Forms.Label();
+            this.txtExistingItemCode = new System.Windows.Forms.TextBox();
+            this.lblExistingDescription = new System.Windows.Forms.Label();
+            this.txtExistingDescription = new System.Windows.Forms.TextBox();
+            this.dgvAvailableItems = new System.Windows.Forms.DataGridView();
+            this.pnlItemInput = new System.Windows.Forms.Panel();
+            this.lblActualQuantity = new System.Windows.Forms.Label();
+            this.txtActualQuantity = new System.Windows.Forms.TextBox();
+            this.lblActualUnit = new System.Windows.Forms.Label();
+            this.txtActualUnit = new System.Windows.Forms.TextBox();
+            this.lblItemEditorTitle = new System.Windows.Forms.Label();
             this.pnlList.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgView)).BeginInit();
             this.pnlDetail.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgViewDetail)).BeginInit();
+            this.pnlCancelDO.SuspendLayout();
+            this.gbxCancelDOInfo.SuspendLayout();
+            this.gbxCancelDOItems.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvCancelDOItems)).BeginInit();
+            this.gbxCancelReason.SuspendLayout();
             this.pnlCriterion.SuspendLayout();
+            this.tlpCriterion.SuspendLayout();
+            this.pnlYearValue.SuspendLayout();
+            this.pnlMonthValue.SuspendLayout();
+            this.pnlStatusValue.SuspendLayout();
+            this.pnlCreate.SuspendLayout();
+            this.tlpCreatePage.SuspendLayout();
+            this.pnlCreateInput.SuspendLayout();
+            this.pnlCreateScheduleHost.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvCreateSchedules)).BeginInit();
+            this.flpCreateButtons.SuspendLayout();
+            this.pnlOrderDetail.SuspendLayout();
+            this.tlpOrderDetailPage.SuspendLayout();
+            this.gbxOrderInfo.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvOrderItems)).BeginInit();
+            this.flpOrderDetailButtons.SuspendLayout();
+            this.pnlItemEditor.SuspendLayout();
+            this.tlpItemPage.SuspendLayout();
+            this.flpItemButtons.SuspendLayout();
+            this.pnlItemContent.SuspendLayout();
+            this.gbxExistingItemInfo.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvAvailableItems)).BeginInit();
+            this.pnlItemInput.SuspendLayout();
             this.SuspendLayout();
             // 
             // lblFunction
             // 
-            this.lblFunction.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
             this.lblFunction.AutoSize = true;
             this.lblFunction.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblFunction.ForeColor = System.Drawing.Color.White;
-            this.lblFunction.Location = new System.Drawing.Point(137, 48);
+            this.lblFunction.Location = new System.Drawing.Point(132, 25);
             this.lblFunction.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblFunction.Name = "lblFunction";
             this.lblFunction.Size = new System.Drawing.Size(235, 29);
@@ -133,25 +252,23 @@ namespace RMDWSDesktop
             // 
             // pnlList
             // 
-            this.pnlList.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pnlList.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.pnlList.BackColor = System.Drawing.Color.Black;
             this.pnlList.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pnlList.Controls.Add(this.lblRowCount);
             this.pnlList.Controls.Add(this.lblListCaption01);
             this.pnlList.Controls.Add(this.txtKeyword);
             this.pnlList.Controls.Add(this.dgView);
-            this.pnlList.Location = new System.Drawing.Point(137, 195);
+            this.pnlList.Location = new System.Drawing.Point(132, 166);
             this.pnlList.Margin = new System.Windows.Forms.Padding(2);
             this.pnlList.Name = "pnlList";
-            this.pnlList.Size = new System.Drawing.Size(1334, 300);
+            this.pnlList.Size = new System.Drawing.Size(1317, 300);
             this.pnlList.TabIndex = 8;
             // 
             // lblRowCount
             // 
             this.lblRowCount.AutoSize = true;
             this.lblRowCount.ForeColor = System.Drawing.Color.White;
-            this.lblRowCount.Location = new System.Drawing.Point(1197, 33);
+            this.lblRowCount.Location = new System.Drawing.Point(1179, 33);
             this.lblRowCount.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblRowCount.Name = "lblRowCount";
             this.lblRowCount.Size = new System.Drawing.Size(115, 20);
@@ -185,11 +302,11 @@ namespace RMDWSDesktop
             this.dgView.AllowUserToAddRows = false;
             this.dgView.AllowUserToDeleteRows = false;
             this.dgView.AllowUserToOrderColumns = true;
-            dataGridViewCellStyle19.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle19.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle19.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle19.SelectionForeColor = System.Drawing.Color.Black;
-            this.dgView.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle19;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.Black;
+            this.dgView.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dgView.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
@@ -206,7 +323,7 @@ namespace RMDWSDesktop
             this.dgView.RowHeadersWidth = 62;
             this.dgView.RowTemplate.Height = 28;
             this.dgView.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgView.Size = new System.Drawing.Size(1267, 200);
+            this.dgView.Size = new System.Drawing.Size(1250, 200);
             this.dgView.TabIndex = 6;
             this.dgView.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgView_CellContentClick);
             this.dgView.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgView_CellDoubleClick);
@@ -225,17 +342,16 @@ namespace RMDWSDesktop
             // 
             // pnlDetail
             // 
-            this.pnlDetail.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.pnlDetail.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.pnlDetail.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
+            this.pnlDetail.BackColor = System.Drawing.Color.Black;
             this.pnlDetail.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pnlDetail.Controls.Add(this.lblDetailCaption);
             this.pnlDetail.Controls.Add(this.lblDetailRowCount);
             this.pnlDetail.Controls.Add(this.dgViewDetail);
-            this.pnlDetail.Location = new System.Drawing.Point(137, 510);
+            this.pnlDetail.Location = new System.Drawing.Point(132, 481);
             this.pnlDetail.Name = "pnlDetail";
-            this.pnlDetail.Size = new System.Drawing.Size(1334, 305);
+            this.pnlDetail.Size = new System.Drawing.Size(1317, 352);
             this.pnlDetail.TabIndex = 11;
             // 
             // lblDetailCaption
@@ -252,7 +368,7 @@ namespace RMDWSDesktop
             // 
             this.lblDetailRowCount.AutoSize = true;
             this.lblDetailRowCount.ForeColor = System.Drawing.Color.White;
-            this.lblDetailRowCount.Location = new System.Drawing.Point(1197, 20);
+            this.lblDetailRowCount.Location = new System.Drawing.Point(1179, 20);
             this.lblDetailRowCount.Name = "lblDetailRowCount";
             this.lblDetailRowCount.Size = new System.Drawing.Size(112, 20);
             this.lblDetailRowCount.TabIndex = 1;
@@ -263,23 +379,23 @@ namespace RMDWSDesktop
             // 
             this.dgViewDetail.AllowUserToAddRows = false;
             this.dgViewDetail.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle20.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle20.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle20.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle20.SelectionForeColor = System.Drawing.Color.Black;
-            this.dgViewDetail.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle20;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.Black;
+            this.dgViewDetail.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle2;
             this.dgViewDetail.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.dgViewDetail.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridViewCellStyle21.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle21.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle21.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle21.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle21.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle21.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle21.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgViewDetail.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle21;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgViewDetail.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
             this.dgViewDetail.ColumnHeadersHeight = 34;
             this.dgViewDetail.EnableHeadersVisualStyles = false;
             this.dgViewDetail.Location = new System.Drawing.Point(42, 53);
@@ -289,39 +405,326 @@ namespace RMDWSDesktop
             this.dgViewDetail.RowHeadersVisible = false;
             this.dgViewDetail.RowHeadersWidth = 51;
             this.dgViewDetail.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgViewDetail.Size = new System.Drawing.Size(1267, 232);
+            this.dgViewDetail.Size = new System.Drawing.Size(1250, 279);
             this.dgViewDetail.TabIndex = 2;
             this.dgViewDetail.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgViewDetail_CellContentClick);
             // 
             // btnAddItem
             // 
-            this.btnAddItem.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnAddItem.BackColor = System.Drawing.Color.Green;
+            this.btnAddItem.BackColor = System.Drawing.Color.Blue;
             this.btnAddItem.Enabled = false;
             this.btnAddItem.ForeColor = System.Drawing.Color.White;
-            this.btnAddItem.Location = new System.Drawing.Point(1483, 220);
+            this.btnAddItem.Location = new System.Drawing.Point(1460, 60);
             this.btnAddItem.Margin = new System.Windows.Forms.Padding(2);
             this.btnAddItem.Name = "btnAddItem";
-            this.btnAddItem.Size = new System.Drawing.Size(103, 42);
+            this.btnAddItem.Size = new System.Drawing.Size(112, 42);
             this.btnAddItem.TabIndex = 8;
-            this.btnAddItem.Text = "Create DO";
+            this.btnAddItem.Text = "Issue";
             this.btnAddItem.UseVisualStyleBackColor = false;
             this.btnAddItem.Click += new System.EventHandler(this.btnAddItem_Click);
             // 
             // btnPrint
             // 
-            this.btnPrint.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnPrint.BackColor = System.Drawing.Color.Blue;
             this.btnPrint.Enabled = false;
             this.btnPrint.ForeColor = System.Drawing.Color.White;
-            this.btnPrint.Location = new System.Drawing.Point(1483, 274);
+            this.btnPrint.Location = new System.Drawing.Point(1460, 160);
             this.btnPrint.Margin = new System.Windows.Forms.Padding(2);
             this.btnPrint.Name = "btnPrint";
-            this.btnPrint.Size = new System.Drawing.Size(103, 42);
+            this.btnPrint.Size = new System.Drawing.Size(112, 42);
             this.btnPrint.TabIndex = 7;
-            this.btnPrint.Text = "Edit Items";
+            this.btnPrint.Text = "Edit";
             this.btnPrint.UseVisualStyleBackColor = false;
             this.btnPrint.Click += new System.EventHandler(this.btnPrint_Click);
+            // 
+            // btnPrintDeliveryOrder
+            // 
+            this.btnPrintDeliveryOrder.BackColor = System.Drawing.Color.Blue;
+            this.btnPrintDeliveryOrder.Enabled = false;
+            this.btnPrintDeliveryOrder.ForeColor = System.Drawing.Color.White;
+            this.btnPrintDeliveryOrder.Location = new System.Drawing.Point(1460, 210);
+            this.btnPrintDeliveryOrder.Margin = new System.Windows.Forms.Padding(2);
+            this.btnPrintDeliveryOrder.Name = "btnPrintDeliveryOrder";
+            this.btnPrintDeliveryOrder.Size = new System.Drawing.Size(112, 70);
+            this.btnPrintDeliveryOrder.TabIndex = 9;
+            this.btnPrintDeliveryOrder.Text = "Print Delivery Order";
+            this.btnPrintDeliveryOrder.UseVisualStyleBackColor = false;
+            this.btnPrintDeliveryOrder.Click += new System.EventHandler(this.btnPrintDeliveryOrder_Click);
+            // 
+            // btnPrintGatePass
+            // 
+            this.btnPrintGatePass.BackColor = System.Drawing.Color.Blue;
+            this.btnPrintGatePass.Enabled = false;
+            this.btnPrintGatePass.ForeColor = System.Drawing.Color.White;
+            this.btnPrintGatePass.Location = new System.Drawing.Point(1460, 290);
+            this.btnPrintGatePass.Margin = new System.Windows.Forms.Padding(2);
+            this.btnPrintGatePass.Name = "btnPrintGatePass";
+            this.btnPrintGatePass.Size = new System.Drawing.Size(112, 70);
+            this.btnPrintGatePass.TabIndex = 10;
+            this.btnPrintGatePass.Text = "Print Gate Pass";
+            this.btnPrintGatePass.UseVisualStyleBackColor = false;
+            this.btnPrintGatePass.Click += new System.EventHandler(this.btnPrintGatePass_Click);
+            // 
+            // btnCancelDeliveryOrder
+            // 
+            this.btnCancelDeliveryOrder.BackColor = System.Drawing.Color.Blue;
+            this.btnCancelDeliveryOrder.Enabled = false;
+            this.btnCancelDeliveryOrder.ForeColor = System.Drawing.Color.White;
+            this.btnCancelDeliveryOrder.Location = new System.Drawing.Point(1460, 110);
+            this.btnCancelDeliveryOrder.Margin = new System.Windows.Forms.Padding(2);
+            this.btnCancelDeliveryOrder.Name = "btnCancelDeliveryOrder";
+            this.btnCancelDeliveryOrder.Size = new System.Drawing.Size(112, 42);
+            this.btnCancelDeliveryOrder.TabIndex = 11;
+            this.btnCancelDeliveryOrder.Text = "Cancellation";
+            this.btnCancelDeliveryOrder.UseVisualStyleBackColor = false;
+            this.btnCancelDeliveryOrder.Click += new System.EventHandler(this.btnCancelDeliveryOrder_Click);
+            // 
+            // pnlCancelDO
+            // 
+            this.pnlCancelDO.BackColor = System.Drawing.Color.Black;
+            this.pnlCancelDO.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlCancelDO.Controls.Add(this.lblCancelDOTitle);
+            this.pnlCancelDO.Controls.Add(this.gbxCancelDOInfo);
+            this.pnlCancelDO.Controls.Add(this.gbxCancelDOItems);
+            this.pnlCancelDO.Controls.Add(this.gbxCancelReason);
+            this.pnlCancelDO.Controls.Add(this.btnCancelDOConfirm);
+            this.pnlCancelDO.Controls.Add(this.btnCancelDOBack);
+            this.pnlCancelDO.Location = new System.Drawing.Point(132, 166);
+            this.pnlCancelDO.Name = "pnlCancelDO";
+            this.pnlCancelDO.Size = new System.Drawing.Size(1317, 751);
+            this.pnlCancelDO.TabIndex = 15;
+            this.pnlCancelDO.Visible = false;
+            // 
+            // lblCancelDOTitle
+            // 
+            this.lblCancelDOTitle.AutoSize = true;
+            this.lblCancelDOTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCancelDOTitle.ForeColor = System.Drawing.Color.White;
+            this.lblCancelDOTitle.Location = new System.Drawing.Point(35, 25);
+            this.lblCancelDOTitle.Name = "lblCancelDOTitle";
+            this.lblCancelDOTitle.Size = new System.Drawing.Size(394, 31);
+            this.lblCancelDOTitle.TabIndex = 0;
+            this.lblCancelDOTitle.Text = "CANCEL DELIVERY ORDER";
+            // 
+            // gbxCancelDOInfo
+            // 
+            this.gbxCancelDOInfo.BackColor = System.Drawing.Color.Black;
+            this.gbxCancelDOInfo.Controls.Add(this.lblCancelDONo);
+            this.gbxCancelDOInfo.Controls.Add(this.txtCancelDONo);
+            this.gbxCancelDOInfo.Controls.Add(this.lblCancelDate);
+            this.gbxCancelDOInfo.Controls.Add(this.txtCancelDate);
+            this.gbxCancelDOInfo.Controls.Add(this.lblCancelCustomer);
+            this.gbxCancelDOInfo.Controls.Add(this.txtCancelCustomer);
+            this.gbxCancelDOInfo.Controls.Add(this.lblCancelLorryNo);
+            this.gbxCancelDOInfo.Controls.Add(this.txtCancelLorryNo);
+            this.gbxCancelDOInfo.Controls.Add(this.lblCancelDriver);
+            this.gbxCancelDOInfo.Controls.Add(this.txtCancelDriver);
+            this.gbxCancelDOInfo.Controls.Add(this.lblCancelICNo);
+            this.gbxCancelDOInfo.Controls.Add(this.txtCancelICNo);
+            this.gbxCancelDOInfo.ForeColor = System.Drawing.Color.White;
+            this.gbxCancelDOInfo.Location = new System.Drawing.Point(36, 70);
+            this.gbxCancelDOInfo.Name = "gbxCancelDOInfo";
+            this.gbxCancelDOInfo.Size = new System.Drawing.Size(1240, 142);
+            this.gbxCancelDOInfo.TabIndex = 1;
+            this.gbxCancelDOInfo.TabStop = false;
+            this.gbxCancelDOInfo.Text = "Delivery Order Information";
+            // 
+            // lblCancelDONo
+            // 
+            this.lblCancelDONo.AutoSize = true;
+            this.lblCancelDONo.ForeColor = System.Drawing.Color.White;
+            this.lblCancelDONo.Location = new System.Drawing.Point(18, 37);
+            this.lblCancelDONo.Name = "lblCancelDONo";
+            this.lblCancelDONo.Size = new System.Drawing.Size(153, 20);
+            this.lblCancelDONo.TabIndex = 0;
+            this.lblCancelDONo.Text = "Delivery Order No.:";
+            // 
+            // txtCancelDONo
+            // 
+            this.txtCancelDONo.BackColor = System.Drawing.SystemColors.Info;
+            this.txtCancelDONo.Location = new System.Drawing.Point(188, 31);
+            this.txtCancelDONo.Name = "txtCancelDONo";
+            this.txtCancelDONo.ReadOnly = true;
+            this.txtCancelDONo.Size = new System.Drawing.Size(245, 26);
+            this.txtCancelDONo.TabIndex = 1;
+            this.txtCancelDONo.TabStop = false;
+            // 
+            // lblCancelDate
+            // 
+            this.lblCancelDate.AutoSize = true;
+            this.lblCancelDate.ForeColor = System.Drawing.Color.White;
+            this.lblCancelDate.Location = new System.Drawing.Point(442, 37);
+            this.lblCancelDate.Name = "lblCancelDate";
+            this.lblCancelDate.Size = new System.Drawing.Size(124, 20);
+            this.lblCancelDate.TabIndex = 2;
+            this.lblCancelDate.Text = "Schedule Date:";
+            // 
+            // txtCancelDate
+            // 
+            this.txtCancelDate.BackColor = System.Drawing.SystemColors.Info;
+            this.txtCancelDate.Location = new System.Drawing.Point(578, 31);
+            this.txtCancelDate.Name = "txtCancelDate";
+            this.txtCancelDate.ReadOnly = true;
+            this.txtCancelDate.Size = new System.Drawing.Size(180, 26);
+            this.txtCancelDate.TabIndex = 3;
+            this.txtCancelDate.TabStop = false;
+            // 
+            // lblCancelCustomer
+            // 
+            this.lblCancelCustomer.AutoSize = true;
+            this.lblCancelCustomer.ForeColor = System.Drawing.Color.White;
+            this.lblCancelCustomer.Location = new System.Drawing.Point(774, 37);
+            this.lblCancelCustomer.Name = "lblCancelCustomer";
+            this.lblCancelCustomer.Size = new System.Drawing.Size(87, 20);
+            this.lblCancelCustomer.TabIndex = 4;
+            this.lblCancelCustomer.Text = "Customer:";
+            // 
+            // txtCancelCustomer
+            // 
+            this.txtCancelCustomer.BackColor = System.Drawing.SystemColors.Info;
+            this.txtCancelCustomer.Location = new System.Drawing.Point(876, 33);
+            this.txtCancelCustomer.Name = "txtCancelCustomer";
+            this.txtCancelCustomer.ReadOnly = true;
+            this.txtCancelCustomer.Size = new System.Drawing.Size(336, 26);
+            this.txtCancelCustomer.TabIndex = 5;
+            this.txtCancelCustomer.TabStop = false;
+            // 
+            // lblCancelLorryNo
+            // 
+            this.lblCancelLorryNo.AutoSize = true;
+            this.lblCancelLorryNo.ForeColor = System.Drawing.Color.White;
+            this.lblCancelLorryNo.Location = new System.Drawing.Point(18, 87);
+            this.lblCancelLorryNo.Name = "lblCancelLorryNo";
+            this.lblCancelLorryNo.Size = new System.Drawing.Size(83, 20);
+            this.lblCancelLorryNo.TabIndex = 6;
+            this.lblCancelLorryNo.Text = "Lorry No.:";
+            // 
+            // txtCancelLorryNo
+            // 
+            this.txtCancelLorryNo.BackColor = System.Drawing.SystemColors.Info;
+            this.txtCancelLorryNo.Location = new System.Drawing.Point(188, 80);
+            this.txtCancelLorryNo.Name = "txtCancelLorryNo";
+            this.txtCancelLorryNo.ReadOnly = true;
+            this.txtCancelLorryNo.Size = new System.Drawing.Size(245, 26);
+            this.txtCancelLorryNo.TabIndex = 7;
+            this.txtCancelLorryNo.TabStop = false;
+            // 
+            // lblCancelDriver
+            // 
+            this.lblCancelDriver.AutoSize = true;
+            this.lblCancelDriver.ForeColor = System.Drawing.Color.White;
+            this.lblCancelDriver.Location = new System.Drawing.Point(506, 83);
+            this.lblCancelDriver.Name = "lblCancelDriver";
+            this.lblCancelDriver.Size = new System.Drawing.Size(60, 20);
+            this.lblCancelDriver.TabIndex = 8;
+            this.lblCancelDriver.Text = "Driver:";
+            // 
+            // txtCancelDriver
+            // 
+            this.txtCancelDriver.BackColor = System.Drawing.SystemColors.Info;
+            this.txtCancelDriver.Location = new System.Drawing.Point(578, 83);
+            this.txtCancelDriver.Name = "txtCancelDriver";
+            this.txtCancelDriver.ReadOnly = true;
+            this.txtCancelDriver.Size = new System.Drawing.Size(280, 26);
+            this.txtCancelDriver.TabIndex = 9;
+            this.txtCancelDriver.TabStop = false;
+            // 
+            // lblCancelICNo
+            // 
+            this.lblCancelICNo.AutoSize = true;
+            this.lblCancelICNo.ForeColor = System.Drawing.Color.White;
+            this.lblCancelICNo.Location = new System.Drawing.Point(867, 87);
+            this.lblCancelICNo.Name = "lblCancelICNo";
+            this.lblCancelICNo.Size = new System.Drawing.Size(65, 20);
+            this.lblCancelICNo.TabIndex = 10;
+            this.lblCancelICNo.Text = "I/C No.:";
+            // 
+            // txtCancelICNo
+            // 
+            this.txtCancelICNo.BackColor = System.Drawing.SystemColors.Info;
+            this.txtCancelICNo.Location = new System.Drawing.Point(947, 83);
+            this.txtCancelICNo.Name = "txtCancelICNo";
+            this.txtCancelICNo.ReadOnly = true;
+            this.txtCancelICNo.Size = new System.Drawing.Size(265, 26);
+            this.txtCancelICNo.TabIndex = 11;
+            this.txtCancelICNo.TabStop = false;
+            // 
+            // gbxCancelDOItems
+            // 
+            this.gbxCancelDOItems.BackColor = System.Drawing.Color.Black;
+            this.gbxCancelDOItems.Controls.Add(this.dgvCancelDOItems);
+            this.gbxCancelDOItems.ForeColor = System.Drawing.Color.White;
+            this.gbxCancelDOItems.Location = new System.Drawing.Point(36, 220);
+            this.gbxCancelDOItems.Name = "gbxCancelDOItems";
+            this.gbxCancelDOItems.Size = new System.Drawing.Size(1240, 340);
+            this.gbxCancelDOItems.TabIndex = 2;
+            this.gbxCancelDOItems.TabStop = false;
+            this.gbxCancelDOItems.Text = "Delivery Order Items";
+            // 
+            // dgvCancelDOItems
+            // 
+            this.dgvCancelDOItems.AllowUserToAddRows = false;
+            this.dgvCancelDOItems.AllowUserToDeleteRows = false;
+            this.dgvCancelDOItems.AllowUserToResizeRows = false;
+            this.dgvCancelDOItems.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.dgvCancelDOItems.ColumnHeadersHeight = 29;
+            this.dgvCancelDOItems.Location = new System.Drawing.Point(14, 28);
+            this.dgvCancelDOItems.MultiSelect = false;
+            this.dgvCancelDOItems.Name = "dgvCancelDOItems";
+            this.dgvCancelDOItems.ReadOnly = true;
+            this.dgvCancelDOItems.RowHeadersVisible = false;
+            this.dgvCancelDOItems.RowHeadersWidth = 51;
+            this.dgvCancelDOItems.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvCancelDOItems.Size = new System.Drawing.Size(2250, 535);
+            this.dgvCancelDOItems.TabIndex = 0;
+            // 
+            // gbxCancelReason
+            // 
+            this.gbxCancelReason.BackColor = System.Drawing.Color.Black;
+            this.gbxCancelReason.Controls.Add(this.txtCancelReason);
+            this.gbxCancelReason.ForeColor = System.Drawing.Color.White;
+            this.gbxCancelReason.Location = new System.Drawing.Point(36, 570);
+            this.gbxCancelReason.Name = "gbxCancelReason";
+            this.gbxCancelReason.Size = new System.Drawing.Size(1240, 71);
+            this.gbxCancelReason.TabIndex = 3;
+            this.gbxCancelReason.TabStop = false;
+            this.gbxCancelReason.Text = "Cancellation Reason *";
+            // 
+            // txtCancelReason
+            // 
+            this.txtCancelReason.Location = new System.Drawing.Point(14, 25);
+            this.txtCancelReason.MaxLength = 500;
+            this.txtCancelReason.Multiline = true;
+            this.txtCancelReason.Name = "txtCancelReason";
+            this.txtCancelReason.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtCancelReason.Size = new System.Drawing.Size(566, 33);
+            this.txtCancelReason.TabIndex = 1;
+            // 
+            // btnCancelDOConfirm
+            // 
+            this.btnCancelDOConfirm.BackColor = System.Drawing.Color.Red;
+            this.btnCancelDOConfirm.ForeColor = System.Drawing.Color.White;
+            this.btnCancelDOConfirm.Location = new System.Drawing.Point(1066, 20);
+            this.btnCancelDOConfirm.Name = "btnCancelDOConfirm";
+            this.btnCancelDOConfirm.Size = new System.Drawing.Size(105, 40);
+            this.btnCancelDOConfirm.TabIndex = 4;
+            this.btnCancelDOConfirm.Text = "Confirm";
+            this.btnCancelDOConfirm.UseVisualStyleBackColor = false;
+            this.btnCancelDOConfirm.Click += new System.EventHandler(this.btnCancelDOConfirm_Click);
+            // 
+            // btnCancelDOBack
+            // 
+            this.btnCancelDOBack.BackColor = System.Drawing.Color.Blue;
+            this.btnCancelDOBack.ForeColor = System.Drawing.Color.White;
+            this.btnCancelDOBack.Location = new System.Drawing.Point(1177, 20);
+            this.btnCancelDOBack.Name = "btnCancelDOBack";
+            this.btnCancelDOBack.Size = new System.Drawing.Size(99, 40);
+            this.btnCancelDOBack.TabIndex = 5;
+            this.btnCancelDOBack.Text = "Cancel";
+            this.btnCancelDOBack.UseVisualStyleBackColor = false;
+            this.btnCancelDOBack.Click += new System.EventHandler(this.btnCancelDOBack_Click);
             // 
             // colReprint
             // 
@@ -359,9 +762,9 @@ namespace RMDWSDesktop
             // 
             this.colTicketDate.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colTicketDate.DataPropertyName = "TicketDate";
-            dataGridViewCellStyle22.Alignment = System.Windows.Forms.DataGridViewContentAlignment.TopCenter;
-            dataGridViewCellStyle22.Format = "dd/MM/yyyy";
-            this.colTicketDate.DefaultCellStyle = dataGridViewCellStyle22;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.TopCenter;
+            dataGridViewCellStyle4.Format = "dd/MM/yyyy";
+            this.colTicketDate.DefaultCellStyle = dataGridViewCellStyle4;
             this.colTicketDate.Frozen = true;
             this.colTicketDate.HeaderText = "Ticket Date";
             this.colTicketDate.MinimumWidth = 8;
@@ -665,8 +1068,8 @@ namespace RMDWSDesktop
             // 
             this.colINWeight.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colINWeight.DataPropertyName = "InWeight";
-            dataGridViewCellStyle23.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            this.colINWeight.DefaultCellStyle = dataGridViewCellStyle23;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            this.colINWeight.DefaultCellStyle = dataGridViewCellStyle5;
             this.colINWeight.HeaderText = "IN Weight (KG)";
             this.colINWeight.MinimumWidth = 8;
             this.colINWeight.Name = "colINWeight";
@@ -677,10 +1080,10 @@ namespace RMDWSDesktop
             // 
             this.colINTime.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colINTime.DataPropertyName = "InTime";
-            dataGridViewCellStyle24.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle24.Format = "HH:mm";
-            dataGridViewCellStyle24.NullValue = null;
-            this.colINTime.DefaultCellStyle = dataGridViewCellStyle24;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle6.Format = "HH:mm";
+            dataGridViewCellStyle6.NullValue = null;
+            this.colINTime.DefaultCellStyle = dataGridViewCellStyle6;
             this.colINTime.HeaderText = "IN Time";
             this.colINTime.MinimumWidth = 8;
             this.colINTime.Name = "colINTime";
@@ -702,8 +1105,8 @@ namespace RMDWSDesktop
             // 
             this.colOUTWeight.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colOUTWeight.DataPropertyName = "OutWeight";
-            dataGridViewCellStyle25.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            this.colOUTWeight.DefaultCellStyle = dataGridViewCellStyle25;
+            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            this.colOUTWeight.DefaultCellStyle = dataGridViewCellStyle7;
             this.colOUTWeight.HeaderText = "OUT Weight (KG)";
             this.colOUTWeight.MinimumWidth = 8;
             this.colOUTWeight.Name = "colOUTWeight";
@@ -714,10 +1117,10 @@ namespace RMDWSDesktop
             // 
             this.colOUTTime.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colOUTTime.DataPropertyName = "OutTime";
-            dataGridViewCellStyle26.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle26.Format = "HH:mm";
-            dataGridViewCellStyle26.NullValue = null;
-            this.colOUTTime.DefaultCellStyle = dataGridViewCellStyle26;
+            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle8.Format = "HH:mm";
+            dataGridViewCellStyle8.NullValue = null;
+            this.colOUTTime.DefaultCellStyle = dataGridViewCellStyle8;
             this.colOUTTime.HeaderText = "OUT Time";
             this.colOUTTime.MinimumWidth = 8;
             this.colOUTTime.Name = "colOUTTime";
@@ -749,8 +1152,8 @@ namespace RMDWSDesktop
             // 
             this.colNETWeight.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             this.colNETWeight.DataPropertyName = "NetWeight";
-            dataGridViewCellStyle27.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            this.colNETWeight.DefaultCellStyle = dataGridViewCellStyle27;
+            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            this.colNETWeight.DefaultCellStyle = dataGridViewCellStyle9;
             this.colNETWeight.HeaderText = "Net Weight (KG)";
             this.colNETWeight.MinimumWidth = 8;
             this.colNETWeight.Name = "colNETWeight";
@@ -803,123 +1206,124 @@ namespace RMDWSDesktop
             // 
             // pnlCriterion
             // 
-            this.pnlCriterion.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
             this.pnlCriterion.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlCriterion.Controls.Add(this.lblCriterionCaption03);
-            this.pnlCriterion.Controls.Add(this.btnNext);
-            this.pnlCriterion.Controls.Add(this.btnSelect);
-            this.pnlCriterion.Controls.Add(this.lblCriterionCaption02);
-            this.pnlCriterion.Controls.Add(this.lblCriterionCaption01);
-            this.pnlCriterion.Controls.Add(this.cbxYear);
-            this.pnlCriterion.Controls.Add(this.txtYear);
-            this.pnlCriterion.Controls.Add(this.cbxStatus);
-            this.pnlCriterion.Controls.Add(this.cbxMonth);
-            this.pnlCriterion.Controls.Add(this.txtMonth);
-            this.pnlCriterion.Controls.Add(this.txtStatus);
-            this.pnlCriterion.Location = new System.Drawing.Point(137, 82);
+            this.pnlCriterion.Controls.Add(this.tlpCriterion);
+            this.pnlCriterion.Location = new System.Drawing.Point(132, 60);
             this.pnlCriterion.Name = "pnlCriterion";
-            this.pnlCriterion.Size = new System.Drawing.Size(1334, 100);
+            this.pnlCriterion.Size = new System.Drawing.Size(1317, 100);
             this.pnlCriterion.TabIndex = 10;
             // 
-            // lblCriterionCaption03
+            // tlpCriterion
             // 
-            this.lblCriterionCaption03.AutoSize = true;
-            this.lblCriterionCaption03.ForeColor = System.Drawing.Color.White;
-            this.lblCriterionCaption03.Location = new System.Drawing.Point(653, 37);
-            this.lblCriterionCaption03.Name = "lblCriterionCaption03";
-            this.lblCriterionCaption03.Size = new System.Drawing.Size(67, 20);
-            this.lblCriterionCaption03.TabIndex = 59;
-            this.lblCriterionCaption03.Text = "Status :";
-            // 
-            // btnNext
-            // 
-            this.btnNext.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnNext.BackColor = System.Drawing.Color.Blue;
-            this.btnNext.Enabled = false;
-            this.btnNext.ForeColor = System.Drawing.Color.White;
-            this.btnNext.Location = new System.Drawing.Point(1084, 27);
-            this.btnNext.Margin = new System.Windows.Forms.Padding(2);
-            this.btnNext.Name = "btnNext";
-            this.btnNext.Size = new System.Drawing.Size(95, 42);
-            this.btnNext.TabIndex = 3;
-            this.btnNext.Text = "Next";
-            this.btnNext.UseVisualStyleBackColor = false;
-            this.btnNext.Click += new System.EventHandler(this.btnNext_Click);
-            // 
-            // btnSelect
-            // 
-            this.btnSelect.BackColor = System.Drawing.Color.Blue;
-            this.btnSelect.ForeColor = System.Drawing.Color.White;
-            this.btnSelect.Location = new System.Drawing.Point(962, 27);
-            this.btnSelect.Margin = new System.Windows.Forms.Padding(2);
-            this.btnSelect.Name = "btnSelect";
-            this.btnSelect.Size = new System.Drawing.Size(95, 42);
-            this.btnSelect.TabIndex = 2;
-            this.btnSelect.Text = "Load";
-            this.btnSelect.UseVisualStyleBackColor = false;
-            this.btnSelect.Click += new System.EventHandler(this.btnSelect_Click);
-            // 
-            // lblCriterionCaption02
-            // 
-            this.lblCriterionCaption02.AutoSize = true;
-            this.lblCriterionCaption02.ForeColor = System.Drawing.Color.White;
-            this.lblCriterionCaption02.Location = new System.Drawing.Point(352, 38);
-            this.lblCriterionCaption02.Name = "lblCriterionCaption02";
-            this.lblCriterionCaption02.Size = new System.Drawing.Size(65, 20);
-            this.lblCriterionCaption02.TabIndex = 6;
-            this.lblCriterionCaption02.Text = "Month :";
+            this.tlpCriterion.ColumnCount = 9;
+            this.tlpCriterion.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 78F));
+            this.tlpCriterion.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 174F));
+            this.tlpCriterion.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 88F));
+            this.tlpCriterion.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 174F));
+            this.tlpCriterion.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 78F));
+            this.tlpCriterion.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 174F));
+            this.tlpCriterion.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpCriterion.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 195F));
+            this.tlpCriterion.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 159F));
+            this.tlpCriterion.Controls.Add(this.lblCriterionCaption01, 0, 0);
+            this.tlpCriterion.Controls.Add(this.pnlYearValue, 1, 0);
+            this.tlpCriterion.Controls.Add(this.lblCriterionCaption02, 2, 0);
+            this.tlpCriterion.Controls.Add(this.pnlMonthValue, 3, 0);
+            this.tlpCriterion.Controls.Add(this.lblCriterionCaption03, 4, 0);
+            this.tlpCriterion.Controls.Add(this.pnlStatusValue, 5, 0);
+            this.tlpCriterion.Controls.Add(this.btnNext, 8, 0);
+            this.tlpCriterion.Controls.Add(this.btnSelect, 7, 0);
+            this.tlpCriterion.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tlpCriterion.Location = new System.Drawing.Point(0, 0);
+            this.tlpCriterion.Name = "tlpCriterion";
+            this.tlpCriterion.Padding = new System.Windows.Forms.Padding(10, 12, 10, 12);
+            this.tlpCriterion.RowCount = 1;
+            this.tlpCriterion.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpCriterion.Size = new System.Drawing.Size(1315, 98);
+            this.tlpCriterion.TabIndex = 0;
             // 
             // lblCriterionCaption01
             // 
-            this.lblCriterionCaption01.AutoSize = true;
+            this.lblCriterionCaption01.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblCriterionCaption01.ForeColor = System.Drawing.Color.White;
-            this.lblCriterionCaption01.Location = new System.Drawing.Point(42, 38);
+            this.lblCriterionCaption01.Location = new System.Drawing.Point(10, 12);
+            this.lblCriterionCaption01.Margin = new System.Windows.Forms.Padding(0);
             this.lblCriterionCaption01.Name = "lblCriterionCaption01";
-            this.lblCriterionCaption01.Size = new System.Drawing.Size(53, 20);
+            this.lblCriterionCaption01.Size = new System.Drawing.Size(78, 74);
             this.lblCriterionCaption01.TabIndex = 0;
             this.lblCriterionCaption01.Text = "Year :";
+            this.lblCriterionCaption01.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblCriterionCaption01.Click += new System.EventHandler(this.lblCriterionCaption01_Click);
+            // 
+            // pnlYearValue
+            // 
+            this.pnlYearValue.BackColor = System.Drawing.Color.Black;
+            this.pnlYearValue.Controls.Add(this.cbxYear);
+            this.pnlYearValue.Controls.Add(this.txtYear);
+            this.pnlYearValue.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlYearValue.Location = new System.Drawing.Point(88, 12);
+            this.pnlYearValue.Margin = new System.Windows.Forms.Padding(0);
+            this.pnlYearValue.Name = "pnlYearValue";
+            this.pnlYearValue.Size = new System.Drawing.Size(174, 74);
+            this.pnlYearValue.TabIndex = 1;
             // 
             // cbxYear
             // 
+            this.cbxYear.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.cbxYear.BackColor = System.Drawing.Color.White;
             this.cbxYear.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbxYear.ForeColor = System.Drawing.Color.Black;
             this.cbxYear.FormattingEnabled = true;
-            this.cbxYear.Location = new System.Drawing.Point(142, 33);
+            this.cbxYear.Location = new System.Drawing.Point(12, 22);
+            this.cbxYear.Margin = new System.Windows.Forms.Padding(0);
             this.cbxYear.Name = "cbxYear";
-            this.cbxYear.Size = new System.Drawing.Size(174, 28);
+            this.cbxYear.Size = new System.Drawing.Size(162, 28);
             this.cbxYear.TabIndex = 0;
             this.cbxYear.SelectedIndexChanged += new System.EventHandler(this.cbxYear_SelectedIndexChanged);
             // 
             // txtYear
             // 
+            this.txtYear.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtYear.BackColor = System.Drawing.SystemColors.Info;
-            this.txtYear.Location = new System.Drawing.Point(142, 33);
+            this.txtYear.ForeColor = System.Drawing.Color.Black;
+            this.txtYear.Location = new System.Drawing.Point(12, 24);
             this.txtYear.Margin = new System.Windows.Forms.Padding(2);
             this.txtYear.Name = "txtYear";
             this.txtYear.ReadOnly = true;
-            this.txtYear.Size = new System.Drawing.Size(174, 26);
+            this.txtYear.Size = new System.Drawing.Size(162, 26);
             this.txtYear.TabIndex = 56;
             this.txtYear.TabStop = false;
             // 
-            // cbxStatus
+            // lblCriterionCaption02
             // 
-            this.cbxStatus.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbxStatus.FormattingEnabled = true;
-            this.cbxStatus.Items.AddRange(new object[] {
-            "All",
-            "Open",
-            "Completed",
-            "Cancelled"});
-            this.cbxStatus.Location = new System.Drawing.Point(753, 33);
-            this.cbxStatus.Name = "cbxStatus";
-            this.cbxStatus.Size = new System.Drawing.Size(174, 28);
-            this.cbxStatus.TabIndex = 58;
-            this.cbxStatus.SelectedIndexChanged += new System.EventHandler(this.cbxStatus_SelectedIndexChanged);
+            this.lblCriterionCaption02.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblCriterionCaption02.ForeColor = System.Drawing.Color.White;
+            this.lblCriterionCaption02.Location = new System.Drawing.Point(262, 12);
+            this.lblCriterionCaption02.Margin = new System.Windows.Forms.Padding(0);
+            this.lblCriterionCaption02.Name = "lblCriterionCaption02";
+            this.lblCriterionCaption02.Size = new System.Drawing.Size(88, 74);
+            this.lblCriterionCaption02.TabIndex = 6;
+            this.lblCriterionCaption02.Text = "Month :";
+            this.lblCriterionCaption02.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // pnlMonthValue
+            // 
+            this.pnlMonthValue.BackColor = System.Drawing.Color.Black;
+            this.pnlMonthValue.Controls.Add(this.cbxMonth);
+            this.pnlMonthValue.Controls.Add(this.txtMonth);
+            this.pnlMonthValue.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlMonthValue.Location = new System.Drawing.Point(350, 12);
+            this.pnlMonthValue.Margin = new System.Windows.Forms.Padding(0);
+            this.pnlMonthValue.Name = "pnlMonthValue";
+            this.pnlMonthValue.Size = new System.Drawing.Size(174, 74);
+            this.pnlMonthValue.TabIndex = 7;
             // 
             // cbxMonth
             // 
+            this.cbxMonth.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.cbxMonth.BackColor = System.Drawing.Color.White;
             this.cbxMonth.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbxMonth.ForeColor = System.Drawing.Color.Black;
             this.cbxMonth.FormattingEnabled = true;
             this.cbxMonth.Items.AddRange(new object[] {
             "01",
@@ -934,61 +1338,932 @@ namespace RMDWSDesktop
             "10",
             "11",
             "12"});
-            this.cbxMonth.Location = new System.Drawing.Point(452, 33);
+            this.cbxMonth.Location = new System.Drawing.Point(12, 22);
+            this.cbxMonth.Margin = new System.Windows.Forms.Padding(0);
             this.cbxMonth.Name = "cbxMonth";
-            this.cbxMonth.Size = new System.Drawing.Size(174, 28);
+            this.cbxMonth.Size = new System.Drawing.Size(162, 28);
             this.cbxMonth.TabIndex = 1;
             this.cbxMonth.SelectedIndexChanged += new System.EventHandler(this.cbxMonth_SelectedIndexChanged);
             // 
             // txtMonth
             // 
+            this.txtMonth.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtMonth.BackColor = System.Drawing.SystemColors.Info;
-            this.txtMonth.Location = new System.Drawing.Point(452, 33);
+            this.txtMonth.ForeColor = System.Drawing.Color.Black;
+            this.txtMonth.Location = new System.Drawing.Point(12, 24);
             this.txtMonth.Margin = new System.Windows.Forms.Padding(2);
             this.txtMonth.Name = "txtMonth";
             this.txtMonth.ReadOnly = true;
-            this.txtMonth.Size = new System.Drawing.Size(174, 26);
+            this.txtMonth.Size = new System.Drawing.Size(162, 26);
             this.txtMonth.TabIndex = 57;
             this.txtMonth.TabStop = false;
             // 
+            // lblCriterionCaption03
+            // 
+            this.lblCriterionCaption03.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblCriterionCaption03.ForeColor = System.Drawing.Color.White;
+            this.lblCriterionCaption03.Location = new System.Drawing.Point(524, 12);
+            this.lblCriterionCaption03.Margin = new System.Windows.Forms.Padding(0);
+            this.lblCriterionCaption03.Name = "lblCriterionCaption03";
+            this.lblCriterionCaption03.Size = new System.Drawing.Size(78, 74);
+            this.lblCriterionCaption03.TabIndex = 59;
+            this.lblCriterionCaption03.Text = "Status :";
+            this.lblCriterionCaption03.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // pnlStatusValue
+            // 
+            this.pnlStatusValue.BackColor = System.Drawing.Color.Black;
+            this.pnlStatusValue.Controls.Add(this.cbxStatus);
+            this.pnlStatusValue.Controls.Add(this.txtStatus);
+            this.pnlStatusValue.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlStatusValue.Location = new System.Drawing.Point(602, 12);
+            this.pnlStatusValue.Margin = new System.Windows.Forms.Padding(0);
+            this.pnlStatusValue.Name = "pnlStatusValue";
+            this.pnlStatusValue.Size = new System.Drawing.Size(174, 74);
+            this.pnlStatusValue.TabIndex = 60;
+            // 
+            // cbxStatus
+            // 
+            this.cbxStatus.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.cbxStatus.BackColor = System.Drawing.Color.White;
+            this.cbxStatus.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbxStatus.ForeColor = System.Drawing.Color.Black;
+            this.cbxStatus.FormattingEnabled = true;
+            this.cbxStatus.Items.AddRange(new object[] {
+            "All",
+            "Open",
+            "Completed",
+            "Cancelled"});
+            this.cbxStatus.Location = new System.Drawing.Point(12, 22);
+            this.cbxStatus.Margin = new System.Windows.Forms.Padding(0);
+            this.cbxStatus.Name = "cbxStatus";
+            this.cbxStatus.Size = new System.Drawing.Size(162, 28);
+            this.cbxStatus.TabIndex = 58;
+            this.cbxStatus.SelectedIndexChanged += new System.EventHandler(this.cbxStatus_SelectedIndexChanged);
+            // 
             // txtStatus
             // 
+            this.txtStatus.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.txtStatus.BackColor = System.Drawing.SystemColors.Info;
-            this.txtStatus.Location = new System.Drawing.Point(753, 34);
+            this.txtStatus.ForeColor = System.Drawing.Color.Black;
+            this.txtStatus.Location = new System.Drawing.Point(12, 24);
             this.txtStatus.Margin = new System.Windows.Forms.Padding(2);
             this.txtStatus.Name = "txtStatus";
             this.txtStatus.ReadOnly = true;
-            this.txtStatus.Size = new System.Drawing.Size(167, 26);
+            this.txtStatus.Size = new System.Drawing.Size(162, 26);
             this.txtStatus.TabIndex = 60;
             this.txtStatus.TabStop = false;
             this.txtStatus.Visible = false;
             // 
+            // btnNext
+            // 
+            this.btnNext.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.btnNext.BackColor = System.Drawing.Color.Blue;
+            this.btnNext.Enabled = false;
+            this.btnNext.ForeColor = System.Drawing.Color.White;
+            this.btnNext.Location = new System.Drawing.Point(1178, 28);
+            this.btnNext.Margin = new System.Windows.Forms.Padding(2);
+            this.btnNext.Name = "btnNext";
+            this.btnNext.Size = new System.Drawing.Size(95, 42);
+            this.btnNext.TabIndex = 3;
+            this.btnNext.Text = "Next";
+            this.btnNext.UseVisualStyleBackColor = false;
+            this.btnNext.Click += new System.EventHandler(this.btnNext_Click);
+            // 
+            // btnSelect
+            // 
+            this.btnSelect.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.btnSelect.BackColor = System.Drawing.Color.Blue;
+            this.btnSelect.ForeColor = System.Drawing.Color.White;
+            this.btnSelect.Location = new System.Drawing.Point(1001, 28);
+            this.btnSelect.Margin = new System.Windows.Forms.Padding(2);
+            this.btnSelect.Name = "btnSelect";
+            this.btnSelect.Size = new System.Drawing.Size(95, 42);
+            this.btnSelect.TabIndex = 2;
+            this.btnSelect.Text = "Select";
+            this.btnSelect.UseVisualStyleBackColor = false;
+            this.btnSelect.Click += new System.EventHandler(this.btnSelect_Click);
+            // 
             // btnClose
             // 
-            this.btnClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnClose.BackColor = System.Drawing.Color.Red;
             this.btnClose.ForeColor = System.Drawing.Color.White;
-            this.btnClose.Location = new System.Drawing.Point(1483, 328);
+            this.btnClose.Location = new System.Drawing.Point(1460, 370);
             this.btnClose.Margin = new System.Windows.Forms.Padding(2);
             this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(95, 42);
+            this.btnClose.Size = new System.Drawing.Size(112, 42);
             this.btnClose.TabIndex = 4;
             this.btnClose.Text = "Close";
             this.btnClose.UseVisualStyleBackColor = false;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            // 
+            // pnlCreate
+            // 
+            this.pnlCreate.BackColor = System.Drawing.Color.Black;
+            this.pnlCreate.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlCreate.Controls.Add(this.tlpCreatePage);
+            this.pnlCreate.Location = new System.Drawing.Point(132, 166);
+            this.pnlCreate.Name = "pnlCreate";
+            this.pnlCreate.Size = new System.Drawing.Size(1317, 751);
+            this.pnlCreate.TabIndex = 12;
+            this.pnlCreate.Visible = false;
+            // 
+            // tlpCreatePage
+            // 
+            this.tlpCreatePage.ColumnCount = 1;
+            this.tlpCreatePage.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpCreatePage.Controls.Add(this.lblCreateTitle, 0, 0);
+            this.tlpCreatePage.Controls.Add(this.pnlCreateInput, 0, 1);
+            this.tlpCreatePage.Controls.Add(this.pnlCreateScheduleHost, 0, 2);
+            this.tlpCreatePage.Controls.Add(this.flpCreateButtons, 0, 3);
+            this.tlpCreatePage.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tlpCreatePage.Location = new System.Drawing.Point(0, 0);
+            this.tlpCreatePage.Name = "tlpCreatePage";
+            this.tlpCreatePage.Padding = new System.Windows.Forms.Padding(16);
+            this.tlpCreatePage.RowCount = 4;
+            this.tlpCreatePage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40F));
+            this.tlpCreatePage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 96F));
+            this.tlpCreatePage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpCreatePage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 46F));
+            this.tlpCreatePage.Size = new System.Drawing.Size(1315, 749);
+            this.tlpCreatePage.TabIndex = 0;
+            // 
+            // lblCreateTitle
+            // 
+            this.lblCreateTitle.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblCreateTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.lblCreateTitle.ForeColor = System.Drawing.Color.White;
+            this.lblCreateTitle.Location = new System.Drawing.Point(19, 16);
+            this.lblCreateTitle.Name = "lblCreateTitle";
+            this.lblCreateTitle.Size = new System.Drawing.Size(1277, 40);
+            this.lblCreateTitle.TabIndex = 0;
+            this.lblCreateTitle.Text = "ISSUE DELIVERY ORDER";
+            // 
+            // pnlCreateInput
+            // 
+            this.pnlCreateInput.Controls.Add(this.txtCreateDONo);
+            this.pnlCreateInput.Controls.Add(this.lblCreateDONo);
+            this.pnlCreateInput.Controls.Add(this.lblIssueVehicle);
+            this.pnlCreateInput.Controls.Add(this.cbxIssueVehicle);
+            this.pnlCreateInput.Controls.Add(this.cbxIssueCustomer);
+            this.pnlCreateInput.Controls.Add(this.dtpIssueDateFrom);
+            this.pnlCreateInput.Controls.Add(this.lblIssueDateFrom);
+            this.pnlCreateInput.Controls.Add(this.lblIssueCustomer);
+            this.pnlCreateInput.Controls.Add(this.btnIssueFilter);
+            this.pnlCreateInput.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlCreateInput.Location = new System.Drawing.Point(19, 59);
+            this.pnlCreateInput.Name = "pnlCreateInput";
+            this.pnlCreateInput.Size = new System.Drawing.Size(1277, 90);
+            this.pnlCreateInput.TabIndex = 2;
+            // 
+            // txtCreateDONo
+            // 
+            this.txtCreateDONo.BackColor = System.Drawing.SystemColors.Info;
+            this.txtCreateDONo.Location = new System.Drawing.Point(884, 50);
+            this.txtCreateDONo.MaxLength = 20;
+            this.txtCreateDONo.Name = "txtCreateDONo";
+            this.txtCreateDONo.ReadOnly = true;
+            this.txtCreateDONo.Size = new System.Drawing.Size(200, 26);
+            this.txtCreateDONo.TabIndex = 4;
+            this.txtCreateDONo.TabStop = false;
+            // 
+            // lblCreateDONo
+            // 
+            this.lblCreateDONo.ForeColor = System.Drawing.Color.White;
+            this.lblCreateDONo.Location = new System.Drawing.Point(747, 50);
+            this.lblCreateDONo.Name = "lblCreateDONo";
+            this.lblCreateDONo.Size = new System.Drawing.Size(157, 32);
+            this.lblCreateDONo.TabIndex = 0;
+            this.lblCreateDONo.Text = "Next DO No.:";
+            this.lblCreateDONo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblIssueVehicle
+            // 
+            this.lblIssueVehicle.ForeColor = System.Drawing.Color.White;
+            this.lblIssueVehicle.Location = new System.Drawing.Point(365, 50);
+            this.lblIssueVehicle.Name = "lblIssueVehicle";
+            this.lblIssueVehicle.Size = new System.Drawing.Size(106, 32);
+            this.lblIssueVehicle.TabIndex = 13;
+            this.lblIssueVehicle.Text = "Vehicle:";
+            this.lblIssueVehicle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // cbxIssueVehicle
+            // 
+            this.cbxIssueVehicle.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbxIssueVehicle.FormattingEnabled = true;
+            this.cbxIssueVehicle.Location = new System.Drawing.Point(477, 50);
+            this.cbxIssueVehicle.Name = "cbxIssueVehicle";
+            this.cbxIssueVehicle.Size = new System.Drawing.Size(240, 28);
+            this.cbxIssueVehicle.TabIndex = 12;
+            this.cbxIssueVehicle.SelectedIndexChanged += new System.EventHandler(this.cbxIssueVehicle_SelectedIndexChanged);
+            // 
+            // cbxIssueCustomer
+            // 
+            this.cbxIssueCustomer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbxIssueCustomer.FormattingEnabled = true;
+            this.cbxIssueCustomer.Location = new System.Drawing.Point(105, 50);
+            this.cbxIssueCustomer.Name = "cbxIssueCustomer";
+            this.cbxIssueCustomer.Size = new System.Drawing.Size(240, 28);
+            this.cbxIssueCustomer.TabIndex = 10;
+            this.cbxIssueCustomer.SelectedIndexChanged += new System.EventHandler(this.cbxIssueCustomer_SelectedIndexChanged);
+            // 
+            // dtpIssueDateFrom
+            // 
+            this.dtpIssueDateFrom.CustomFormat = "dd\'/\'MM\'/\'yyyy";
+            this.dtpIssueDateFrom.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.dtpIssueDateFrom.Location = new System.Drawing.Point(105, 9);
+            this.dtpIssueDateFrom.Name = "dtpIssueDateFrom";
+            this.dtpIssueDateFrom.Size = new System.Drawing.Size(150, 26);
+            this.dtpIssueDateFrom.TabIndex = 6;
+            // 
+            // lblIssueDateFrom
+            // 
+            this.lblIssueDateFrom.ForeColor = System.Drawing.Color.White;
+            this.lblIssueDateFrom.Location = new System.Drawing.Point(20, 6);
+            this.lblIssueDateFrom.Name = "lblIssueDateFrom";
+            this.lblIssueDateFrom.Size = new System.Drawing.Size(74, 32);
+            this.lblIssueDateFrom.TabIndex = 5;
+            this.lblIssueDateFrom.Text = "Date:";
+            this.lblIssueDateFrom.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblIssueDateFrom.Click += new System.EventHandler(this.lblIssueDateFrom_Click);
+            // 
+            // lblIssueCustomer
+            // 
+            this.lblIssueCustomer.ForeColor = System.Drawing.Color.White;
+            this.lblIssueCustomer.Location = new System.Drawing.Point(13, 50);
+            this.lblIssueCustomer.Name = "lblIssueCustomer";
+            this.lblIssueCustomer.Size = new System.Drawing.Size(115, 32);
+            this.lblIssueCustomer.TabIndex = 9;
+            this.lblIssueCustomer.Text = "Customer:";
+            this.lblIssueCustomer.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // btnIssueFilter
+            // 
+            this.btnIssueFilter.BackColor = System.Drawing.Color.Blue;
+            this.btnIssueFilter.ForeColor = System.Drawing.Color.White;
+            this.btnIssueFilter.Location = new System.Drawing.Point(270, 3);
+            this.btnIssueFilter.Name = "btnIssueFilter";
+            this.btnIssueFilter.Size = new System.Drawing.Size(95, 42);
+            this.btnIssueFilter.TabIndex = 11;
+            this.btnIssueFilter.Text = "Filter";
+            this.btnIssueFilter.UseVisualStyleBackColor = false;
+            this.btnIssueFilter.Click += new System.EventHandler(this.btnIssueFilter_Click);
+            // 
+            // pnlCreateScheduleHost
+            // 
+            this.pnlCreateScheduleHost.Controls.Add(this.dgvCreateSchedules);
+            this.pnlCreateScheduleHost.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlCreateScheduleHost.Location = new System.Drawing.Point(19, 155);
+            this.pnlCreateScheduleHost.Name = "pnlCreateScheduleHost";
+            this.pnlCreateScheduleHost.Size = new System.Drawing.Size(1277, 529);
+            this.pnlCreateScheduleHost.TabIndex = 1;
+            // 
+            // dgvCreateSchedules
+            // 
+            this.dgvCreateSchedules.ColumnHeadersHeight = 29;
+            this.dgvCreateSchedules.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgvCreateSchedules.Location = new System.Drawing.Point(0, 0);
+            this.dgvCreateSchedules.Name = "dgvCreateSchedules";
+            this.dgvCreateSchedules.ReadOnly = true;
+            this.dgvCreateSchedules.RowHeadersWidth = 51;
+            this.dgvCreateSchedules.Size = new System.Drawing.Size(1277, 529);
+            this.dgvCreateSchedules.TabIndex = 0;
+            // 
+            // flpCreateButtons
+            // 
+            this.flpCreateButtons.Controls.Add(this.btnCreateBack);
+            this.flpCreateButtons.Controls.Add(this.btnCreateSubmit);
+            this.flpCreateButtons.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpCreateButtons.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft;
+            this.flpCreateButtons.Location = new System.Drawing.Point(19, 690);
+            this.flpCreateButtons.Name = "flpCreateButtons";
+            this.flpCreateButtons.Size = new System.Drawing.Size(1277, 40);
+            this.flpCreateButtons.TabIndex = 3;
+            this.flpCreateButtons.WrapContents = false;
+            // 
+            // btnCreateBack
+            // 
+            this.btnCreateBack.BackColor = System.Drawing.Color.Blue;
+            this.btnCreateBack.ForeColor = System.Drawing.Color.White;
+            this.btnCreateBack.Location = new System.Drawing.Point(1167, 3);
+            this.btnCreateBack.Margin = new System.Windows.Forms.Padding(6, 3, 0, 3);
+            this.btnCreateBack.Name = "btnCreateBack";
+            this.btnCreateBack.Size = new System.Drawing.Size(110, 40);
+            this.btnCreateBack.TabIndex = 0;
+            this.btnCreateBack.Text = "Back to List";
+            this.btnCreateBack.UseVisualStyleBackColor = false;
+            this.btnCreateBack.Click += new System.EventHandler(this.btnCreateBack_Click);
+            // 
+            // btnCreateSubmit
+            // 
+            this.btnCreateSubmit.BackColor = System.Drawing.Color.Green;
+            this.btnCreateSubmit.ForeColor = System.Drawing.Color.White;
+            this.btnCreateSubmit.Location = new System.Drawing.Point(1051, 3);
+            this.btnCreateSubmit.Margin = new System.Windows.Forms.Padding(6, 3, 0, 3);
+            this.btnCreateSubmit.Name = "btnCreateSubmit";
+            this.btnCreateSubmit.Size = new System.Drawing.Size(110, 40);
+            this.btnCreateSubmit.TabIndex = 1;
+            this.btnCreateSubmit.Text = "Issue";
+            this.btnCreateSubmit.UseVisualStyleBackColor = false;
+            this.btnCreateSubmit.Click += new System.EventHandler(this.btnCreateSubmit_Click);
+            // 
+            // pnlOrderDetail
+            // 
+            this.pnlOrderDetail.BackColor = System.Drawing.Color.Black;
+            this.pnlOrderDetail.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlOrderDetail.Controls.Add(this.tlpOrderDetailPage);
+            this.pnlOrderDetail.Location = new System.Drawing.Point(132, 166);
+            this.pnlOrderDetail.Name = "pnlOrderDetail";
+            this.pnlOrderDetail.Size = new System.Drawing.Size(1317, 751);
+            this.pnlOrderDetail.TabIndex = 13;
+            this.pnlOrderDetail.Visible = false;
+            // 
+            // tlpOrderDetailPage
+            // 
+            this.tlpOrderDetailPage.ColumnCount = 1;
+            this.tlpOrderDetailPage.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpOrderDetailPage.Controls.Add(this.lblOrderDetailTitle, 0, 0);
+            this.tlpOrderDetailPage.Controls.Add(this.gbxOrderInfo, 0, 1);
+            this.tlpOrderDetailPage.Controls.Add(this.dgvOrderItems, 0, 2);
+            this.tlpOrderDetailPage.Controls.Add(this.flpOrderDetailButtons, 0, 3);
+            this.tlpOrderDetailPage.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tlpOrderDetailPage.Location = new System.Drawing.Point(0, 0);
+            this.tlpOrderDetailPage.Name = "tlpOrderDetailPage";
+            this.tlpOrderDetailPage.Padding = new System.Windows.Forms.Padding(16);
+            this.tlpOrderDetailPage.RowCount = 4;
+            this.tlpOrderDetailPage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40F));
+            this.tlpOrderDetailPage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 148F));
+            this.tlpOrderDetailPage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpOrderDetailPage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 46F));
+            this.tlpOrderDetailPage.Size = new System.Drawing.Size(1315, 749);
+            this.tlpOrderDetailPage.TabIndex = 0;
+            // 
+            // lblOrderDetailTitle
+            // 
+            this.lblOrderDetailTitle.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblOrderDetailTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.lblOrderDetailTitle.ForeColor = System.Drawing.Color.White;
+            this.lblOrderDetailTitle.Location = new System.Drawing.Point(19, 16);
+            this.lblOrderDetailTitle.Name = "lblOrderDetailTitle";
+            this.lblOrderDetailTitle.Size = new System.Drawing.Size(1277, 40);
+            this.lblOrderDetailTitle.TabIndex = 0;
+            this.lblOrderDetailTitle.Text = "DELIVERY ORDER DETAILS";
+            // 
+            // gbxOrderInfo
+            // 
+            this.gbxOrderInfo.BackColor = System.Drawing.Color.Black;
+            this.gbxOrderInfo.Controls.Add(this.lblOrderDONo);
+            this.gbxOrderInfo.Controls.Add(this.txtOrderDONo);
+            this.gbxOrderInfo.Controls.Add(this.lblOrderDate);
+            this.gbxOrderInfo.Controls.Add(this.txtOrderDate);
+            this.gbxOrderInfo.Controls.Add(this.lblOrderCustomer);
+            this.gbxOrderInfo.Controls.Add(this.txtOrderCustomer);
+            this.gbxOrderInfo.Controls.Add(this.lblOrderLorryNo);
+            this.gbxOrderInfo.Controls.Add(this.txtOrderLorryNo);
+            this.gbxOrderInfo.Controls.Add(this.lblOrderDriver);
+            this.gbxOrderInfo.Controls.Add(this.txtOrderDriver);
+            this.gbxOrderInfo.Controls.Add(this.lblOrderICNo);
+            this.gbxOrderInfo.Controls.Add(this.txtOrderICNo);
+            this.gbxOrderInfo.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.gbxOrderInfo.ForeColor = System.Drawing.Color.White;
+            this.gbxOrderInfo.Location = new System.Drawing.Point(19, 59);
+            this.gbxOrderInfo.Name = "gbxOrderInfo";
+            this.gbxOrderInfo.Size = new System.Drawing.Size(1277, 142);
+            this.gbxOrderInfo.TabIndex = 1;
+            this.gbxOrderInfo.TabStop = false;
+            this.gbxOrderInfo.Text = "Delivery Order Information";
+            // 
+            // lblOrderDONo
+            // 
+            this.lblOrderDONo.AutoSize = true;
+            this.lblOrderDONo.ForeColor = System.Drawing.Color.White;
+            this.lblOrderDONo.Location = new System.Drawing.Point(18, 37);
+            this.lblOrderDONo.Name = "lblOrderDONo";
+            this.lblOrderDONo.Size = new System.Drawing.Size(158, 20);
+            this.lblOrderDONo.TabIndex = 0;
+            this.lblOrderDONo.Text = "Delivery Order No. :";
+            // 
+            // txtOrderDONo
+            // 
+            this.txtOrderDONo.BackColor = System.Drawing.SystemColors.Info;
+            this.txtOrderDONo.Location = new System.Drawing.Point(183, 34);
+            this.txtOrderDONo.Name = "txtOrderDONo";
+            this.txtOrderDONo.ReadOnly = true;
+            this.txtOrderDONo.Size = new System.Drawing.Size(245, 26);
+            this.txtOrderDONo.TabIndex = 1;
+            this.txtOrderDONo.TabStop = false;
+            // 
+            // lblOrderDate
+            // 
+            this.lblOrderDate.AutoSize = true;
+            this.lblOrderDate.ForeColor = System.Drawing.Color.White;
+            this.lblOrderDate.Location = new System.Drawing.Point(434, 37);
+            this.lblOrderDate.Name = "lblOrderDate";
+            this.lblOrderDate.Size = new System.Drawing.Size(121, 20);
+            this.lblOrderDate.TabIndex = 2;
+            this.lblOrderDate.Text = "Delivery Date :";
+            // 
+            // txtOrderDate
+            // 
+            this.txtOrderDate.BackColor = System.Drawing.SystemColors.Info;
+            this.txtOrderDate.Location = new System.Drawing.Point(561, 34);
+            this.txtOrderDate.Name = "txtOrderDate";
+            this.txtOrderDate.ReadOnly = true;
+            this.txtOrderDate.Size = new System.Drawing.Size(180, 26);
+            this.txtOrderDate.TabIndex = 3;
+            this.txtOrderDate.TabStop = false;
+            // 
+            // lblOrderCustomer
+            // 
+            this.lblOrderCustomer.AutoSize = true;
+            this.lblOrderCustomer.ForeColor = System.Drawing.Color.White;
+            this.lblOrderCustomer.Location = new System.Drawing.Point(772, 38);
+            this.lblOrderCustomer.Name = "lblOrderCustomer";
+            this.lblOrderCustomer.Size = new System.Drawing.Size(92, 20);
+            this.lblOrderCustomer.TabIndex = 4;
+            this.lblOrderCustomer.Text = "Customer :";
+            // 
+            // txtOrderCustomer
+            // 
+            this.txtOrderCustomer.BackColor = System.Drawing.SystemColors.Info;
+            this.txtOrderCustomer.Location = new System.Drawing.Point(870, 34);
+            this.txtOrderCustomer.Name = "txtOrderCustomer";
+            this.txtOrderCustomer.ReadOnly = true;
+            this.txtOrderCustomer.Size = new System.Drawing.Size(363, 26);
+            this.txtOrderCustomer.TabIndex = 5;
+            this.txtOrderCustomer.TabStop = false;
+            // 
+            // lblOrderLorryNo
+            // 
+            this.lblOrderLorryNo.AutoSize = true;
+            this.lblOrderLorryNo.ForeColor = System.Drawing.Color.White;
+            this.lblOrderLorryNo.Location = new System.Drawing.Point(18, 87);
+            this.lblOrderLorryNo.Name = "lblOrderLorryNo";
+            this.lblOrderLorryNo.Size = new System.Drawing.Size(88, 20);
+            this.lblOrderLorryNo.TabIndex = 6;
+            this.lblOrderLorryNo.Text = "Lorry No. :";
+            // 
+            // txtOrderLorryNo
+            // 
+            this.txtOrderLorryNo.BackColor = System.Drawing.SystemColors.Info;
+            this.txtOrderLorryNo.Location = new System.Drawing.Point(183, 83);
+            this.txtOrderLorryNo.Name = "txtOrderLorryNo";
+            this.txtOrderLorryNo.ReadOnly = true;
+            this.txtOrderLorryNo.Size = new System.Drawing.Size(245, 26);
+            this.txtOrderLorryNo.TabIndex = 7;
+            this.txtOrderLorryNo.TabStop = false;
+            // 
+            // lblOrderDriver
+            // 
+            this.lblOrderDriver.AutoSize = true;
+            this.lblOrderDriver.ForeColor = System.Drawing.Color.White;
+            this.lblOrderDriver.Location = new System.Drawing.Point(488, 86);
+            this.lblOrderDriver.Name = "lblOrderDriver";
+            this.lblOrderDriver.Size = new System.Drawing.Size(65, 20);
+            this.lblOrderDriver.TabIndex = 8;
+            this.lblOrderDriver.Text = "Driver :";
+            // 
+            // txtOrderDriver
+            // 
+            this.txtOrderDriver.BackColor = System.Drawing.SystemColors.Info;
+            this.txtOrderDriver.Location = new System.Drawing.Point(559, 83);
+            this.txtOrderDriver.Name = "txtOrderDriver";
+            this.txtOrderDriver.ReadOnly = true;
+            this.txtOrderDriver.Size = new System.Drawing.Size(280, 26);
+            this.txtOrderDriver.TabIndex = 9;
+            this.txtOrderDriver.TabStop = false;
+            // 
+            // lblOrderICNo
+            // 
+            this.lblOrderICNo.AutoSize = true;
+            this.lblOrderICNo.ForeColor = System.Drawing.Color.White;
+            this.lblOrderICNo.Location = new System.Drawing.Point(866, 87);
+            this.lblOrderICNo.Name = "lblOrderICNo";
+            this.lblOrderICNo.Size = new System.Drawing.Size(70, 20);
+            this.lblOrderICNo.TabIndex = 10;
+            this.lblOrderICNo.Text = "I/C No. :";
+            // 
+            // txtOrderICNo
+            // 
+            this.txtOrderICNo.BackColor = System.Drawing.SystemColors.Info;
+            this.txtOrderICNo.Location = new System.Drawing.Point(955, 84);
+            this.txtOrderICNo.Name = "txtOrderICNo";
+            this.txtOrderICNo.ReadOnly = true;
+            this.txtOrderICNo.Size = new System.Drawing.Size(276, 26);
+            this.txtOrderICNo.TabIndex = 11;
+            this.txtOrderICNo.TabStop = false;
+            // 
+            // dgvOrderItems
+            // 
+            this.dgvOrderItems.ColumnHeadersHeight = 29;
+            this.dgvOrderItems.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgvOrderItems.Location = new System.Drawing.Point(19, 207);
+            this.dgvOrderItems.Name = "dgvOrderItems";
+            this.dgvOrderItems.ReadOnly = true;
+            this.dgvOrderItems.RowHeadersWidth = 51;
+            this.dgvOrderItems.Size = new System.Drawing.Size(1277, 477);
+            this.dgvOrderItems.TabIndex = 2;
+            // 
+            // flpOrderDetailButtons
+            // 
+            this.flpOrderDetailButtons.Controls.Add(this.btnOrderDetailBack);
+            this.flpOrderDetailButtons.Controls.Add(this.btnOrderItemAdd);
+            this.flpOrderDetailButtons.Controls.Add(this.btnOrderItemEdit);
+            this.flpOrderDetailButtons.Controls.Add(this.btnOrderItemDelete);
+            this.flpOrderDetailButtons.Controls.Add(this.btnOrderPreview);
+            this.flpOrderDetailButtons.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpOrderDetailButtons.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft;
+            this.flpOrderDetailButtons.Location = new System.Drawing.Point(19, 690);
+            this.flpOrderDetailButtons.Name = "flpOrderDetailButtons";
+            this.flpOrderDetailButtons.Size = new System.Drawing.Size(1277, 40);
+            this.flpOrderDetailButtons.TabIndex = 3;
+            this.flpOrderDetailButtons.WrapContents = false;
+            // 
+            // btnOrderDetailBack
+            // 
+            this.btnOrderDetailBack.BackColor = System.Drawing.Color.Blue;
+            this.btnOrderDetailBack.ForeColor = System.Drawing.Color.White;
+            this.btnOrderDetailBack.Location = new System.Drawing.Point(1167, 3);
+            this.btnOrderDetailBack.Margin = new System.Windows.Forms.Padding(6, 3, 0, 3);
+            this.btnOrderDetailBack.Name = "btnOrderDetailBack";
+            this.btnOrderDetailBack.Size = new System.Drawing.Size(110, 40);
+            this.btnOrderDetailBack.TabIndex = 0;
+            this.btnOrderDetailBack.Text = "Back to List";
+            this.btnOrderDetailBack.UseVisualStyleBackColor = false;
+            this.btnOrderDetailBack.Click += new System.EventHandler(this.btnOrderDetailBack_Click);
+            // 
+            // btnOrderItemAdd
+            // 
+            this.btnOrderItemAdd.BackColor = System.Drawing.Color.Green;
+            this.btnOrderItemAdd.ForeColor = System.Drawing.Color.White;
+            this.btnOrderItemAdd.Location = new System.Drawing.Point(1061, 3);
+            this.btnOrderItemAdd.Margin = new System.Windows.Forms.Padding(6, 3, 0, 3);
+            this.btnOrderItemAdd.Name = "btnOrderItemAdd";
+            this.btnOrderItemAdd.Size = new System.Drawing.Size(100, 40);
+            this.btnOrderItemAdd.TabIndex = 1;
+            this.btnOrderItemAdd.Text = "Add Item";
+            this.btnOrderItemAdd.UseVisualStyleBackColor = false;
+            this.btnOrderItemAdd.Click += new System.EventHandler(this.btnOrderItemAdd_Click);
+            // 
+            // btnOrderItemEdit
+            // 
+            this.btnOrderItemEdit.BackColor = System.Drawing.Color.Blue;
+            this.btnOrderItemEdit.ForeColor = System.Drawing.Color.White;
+            this.btnOrderItemEdit.Location = new System.Drawing.Point(955, 3);
+            this.btnOrderItemEdit.Margin = new System.Windows.Forms.Padding(6, 3, 0, 3);
+            this.btnOrderItemEdit.Name = "btnOrderItemEdit";
+            this.btnOrderItemEdit.Size = new System.Drawing.Size(100, 40);
+            this.btnOrderItemEdit.TabIndex = 2;
+            this.btnOrderItemEdit.Text = "Edit Item";
+            this.btnOrderItemEdit.UseVisualStyleBackColor = false;
+            this.btnOrderItemEdit.Click += new System.EventHandler(this.btnOrderItemEdit_Click);
+            // 
+            // btnOrderItemDelete
+            // 
+            this.btnOrderItemDelete.BackColor = System.Drawing.Color.Red;
+            this.btnOrderItemDelete.ForeColor = System.Drawing.Color.White;
+            this.btnOrderItemDelete.Location = new System.Drawing.Point(849, 3);
+            this.btnOrderItemDelete.Margin = new System.Windows.Forms.Padding(6, 3, 0, 3);
+            this.btnOrderItemDelete.Name = "btnOrderItemDelete";
+            this.btnOrderItemDelete.Size = new System.Drawing.Size(100, 40);
+            this.btnOrderItemDelete.TabIndex = 3;
+            this.btnOrderItemDelete.Text = "Delete";
+            this.btnOrderItemDelete.UseVisualStyleBackColor = false;
+            this.btnOrderItemDelete.Click += new System.EventHandler(this.btnOrderItemDelete_Click);
+            // 
+            // btnOrderPreview
+            // 
+            this.btnOrderPreview.BackColor = System.Drawing.Color.Blue;
+            this.btnOrderPreview.ForeColor = System.Drawing.Color.White;
+            this.btnOrderPreview.Location = new System.Drawing.Point(743, 3);
+            this.btnOrderPreview.Margin = new System.Windows.Forms.Padding(6, 3, 0, 3);
+            this.btnOrderPreview.Name = "btnOrderPreview";
+            this.btnOrderPreview.Size = new System.Drawing.Size(100, 40);
+            this.btnOrderPreview.TabIndex = 4;
+            this.btnOrderPreview.Text = "Preview";
+            this.btnOrderPreview.UseVisualStyleBackColor = false;
+            this.btnOrderPreview.Click += new System.EventHandler(this.btnOrderPreview_Click);
+            // 
+            // pnlItemEditor
+            // 
+            this.pnlItemEditor.BackColor = System.Drawing.Color.Black;
+            this.pnlItemEditor.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlItemEditor.Controls.Add(this.tlpItemPage);
+            this.pnlItemEditor.Location = new System.Drawing.Point(132, 166);
+            this.pnlItemEditor.Name = "pnlItemEditor";
+            this.pnlItemEditor.Size = new System.Drawing.Size(1317, 751);
+            this.pnlItemEditor.TabIndex = 14;
+            this.pnlItemEditor.Visible = false;
+            // 
+            // tlpItemPage
+            // 
+            this.tlpItemPage.ColumnCount = 1;
+            this.tlpItemPage.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpItemPage.Controls.Add(this.flpItemButtons, 0, 3);
+            this.tlpItemPage.Controls.Add(this.pnlItemContent, 0, 1);
+            this.tlpItemPage.Controls.Add(this.pnlItemInput, 0, 2);
+            this.tlpItemPage.Controls.Add(this.lblItemEditorTitle, 0, 0);
+            this.tlpItemPage.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tlpItemPage.Location = new System.Drawing.Point(0, 0);
+            this.tlpItemPage.Name = "tlpItemPage";
+            this.tlpItemPage.Padding = new System.Windows.Forms.Padding(16);
+            this.tlpItemPage.RowCount = 4;
+            this.tlpItemPage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40F));
+            this.tlpItemPage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpItemPage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 54F));
+            this.tlpItemPage.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 46F));
+            this.tlpItemPage.Size = new System.Drawing.Size(1315, 749);
+            this.tlpItemPage.TabIndex = 0;
+            // 
+            // flpItemButtons
+            // 
+            this.flpItemButtons.Controls.Add(this.btnItemBack);
+            this.flpItemButtons.Controls.Add(this.btnItemSave);
+            this.flpItemButtons.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpItemButtons.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft;
+            this.flpItemButtons.Location = new System.Drawing.Point(19, 690);
+            this.flpItemButtons.Name = "flpItemButtons";
+            this.flpItemButtons.Size = new System.Drawing.Size(1277, 40);
+            this.flpItemButtons.TabIndex = 3;
+            this.flpItemButtons.WrapContents = false;
+            // 
+            // btnItemBack
+            // 
+            this.btnItemBack.BackColor = System.Drawing.Color.Blue;
+            this.btnItemBack.ForeColor = System.Drawing.Color.White;
+            this.btnItemBack.Location = new System.Drawing.Point(1167, 3);
+            this.btnItemBack.Margin = new System.Windows.Forms.Padding(6, 3, 0, 3);
+            this.btnItemBack.Name = "btnItemBack";
+            this.btnItemBack.Size = new System.Drawing.Size(110, 40);
+            this.btnItemBack.TabIndex = 0;
+            this.btnItemBack.Text = "Cancel";
+            this.btnItemBack.UseVisualStyleBackColor = false;
+            this.btnItemBack.Click += new System.EventHandler(this.btnItemBack_Click);
+            // 
+            // btnItemSave
+            // 
+            this.btnItemSave.BackColor = System.Drawing.Color.Green;
+            this.btnItemSave.ForeColor = System.Drawing.Color.White;
+            this.btnItemSave.Location = new System.Drawing.Point(1051, 3);
+            this.btnItemSave.Margin = new System.Windows.Forms.Padding(6, 3, 0, 3);
+            this.btnItemSave.Name = "btnItemSave";
+            this.btnItemSave.Size = new System.Drawing.Size(110, 40);
+            this.btnItemSave.TabIndex = 1;
+            this.btnItemSave.Text = "Add Item";
+            this.btnItemSave.UseVisualStyleBackColor = false;
+            this.btnItemSave.Click += new System.EventHandler(this.btnItemSave_Click);
+            // 
+            // pnlItemContent
+            // 
+            this.pnlItemContent.Controls.Add(this.gbxExistingItemInfo);
+            this.pnlItemContent.Controls.Add(this.dgvAvailableItems);
+            this.pnlItemContent.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlItemContent.Location = new System.Drawing.Point(19, 59);
+            this.pnlItemContent.Name = "pnlItemContent";
+            this.pnlItemContent.Size = new System.Drawing.Size(1277, 571);
+            this.pnlItemContent.TabIndex = 1;
+            // 
+            // gbxExistingItemInfo
+            // 
+            this.gbxExistingItemInfo.BackColor = System.Drawing.Color.Black;
+            this.gbxExistingItemInfo.Controls.Add(this.lblExistingDONo);
+            this.gbxExistingItemInfo.Controls.Add(this.txtExistingDONo);
+            this.gbxExistingItemInfo.Controls.Add(this.lblExistingDeliveryDate);
+            this.gbxExistingItemInfo.Controls.Add(this.txtExistingDeliveryDate);
+            this.gbxExistingItemInfo.Controls.Add(this.lblExistingCustomer);
+            this.gbxExistingItemInfo.Controls.Add(this.txtExistingCustomer);
+            this.gbxExistingItemInfo.Controls.Add(this.lblExistingScheduleNo);
+            this.gbxExistingItemInfo.Controls.Add(this.txtExistingScheduleNo);
+            this.gbxExistingItemInfo.Controls.Add(this.lblExistingItemCode);
+            this.gbxExistingItemInfo.Controls.Add(this.txtExistingItemCode);
+            this.gbxExistingItemInfo.Controls.Add(this.lblExistingDescription);
+            this.gbxExistingItemInfo.Controls.Add(this.txtExistingDescription);
+            this.gbxExistingItemInfo.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.gbxExistingItemInfo.ForeColor = System.Drawing.Color.White;
+            this.gbxExistingItemInfo.Location = new System.Drawing.Point(0, 0);
+            this.gbxExistingItemInfo.Name = "gbxExistingItemInfo";
+            this.gbxExistingItemInfo.Size = new System.Drawing.Size(1277, 571);
+            this.gbxExistingItemInfo.TabIndex = 1;
+            this.gbxExistingItemInfo.TabStop = false;
+            this.gbxExistingItemInfo.Text = "Selected Delivery Order Item";
+            this.gbxExistingItemInfo.Visible = false;
+            // 
+            // lblExistingDONo
+            // 
+            this.lblExistingDONo.AutoSize = true;
+            this.lblExistingDONo.ForeColor = System.Drawing.Color.White;
+            this.lblExistingDONo.Location = new System.Drawing.Point(20, 50);
+            this.lblExistingDONo.Name = "lblExistingDONo";
+            this.lblExistingDONo.Size = new System.Drawing.Size(158, 20);
+            this.lblExistingDONo.TabIndex = 0;
+            this.lblExistingDONo.Text = "Delivery Order No. :";
+            // 
+            // txtExistingDONo
+            // 
+            this.txtExistingDONo.BackColor = System.Drawing.SystemColors.Info;
+            this.txtExistingDONo.Location = new System.Drawing.Point(194, 47);
+            this.txtExistingDONo.Name = "txtExistingDONo";
+            this.txtExistingDONo.ReadOnly = true;
+            this.txtExistingDONo.Size = new System.Drawing.Size(245, 26);
+            this.txtExistingDONo.TabIndex = 1;
+            this.txtExistingDONo.TabStop = false;
+            // 
+            // lblExistingDeliveryDate
+            // 
+            this.lblExistingDeliveryDate.AutoSize = true;
+            this.lblExistingDeliveryDate.ForeColor = System.Drawing.Color.White;
+            this.lblExistingDeliveryDate.Location = new System.Drawing.Point(20, 145);
+            this.lblExistingDeliveryDate.Name = "lblExistingDeliveryDate";
+            this.lblExistingDeliveryDate.Size = new System.Drawing.Size(121, 20);
+            this.lblExistingDeliveryDate.TabIndex = 2;
+            this.lblExistingDeliveryDate.Text = "Delivery Date :";
+            // 
+            // txtExistingDeliveryDate
+            // 
+            this.txtExistingDeliveryDate.BackColor = System.Drawing.SystemColors.Info;
+            this.txtExistingDeliveryDate.Location = new System.Drawing.Point(194, 142);
+            this.txtExistingDeliveryDate.Name = "txtExistingDeliveryDate";
+            this.txtExistingDeliveryDate.ReadOnly = true;
+            this.txtExistingDeliveryDate.Size = new System.Drawing.Size(180, 26);
+            this.txtExistingDeliveryDate.TabIndex = 3;
+            this.txtExistingDeliveryDate.TabStop = false;
+            this.txtExistingDeliveryDate.TextChanged += new System.EventHandler(this.txtExistingDeliveryDate_TextChanged);
+            // 
+            // lblExistingCustomer
+            // 
+            this.lblExistingCustomer.AutoSize = true;
+            this.lblExistingCustomer.ForeColor = System.Drawing.Color.White;
+            this.lblExistingCustomer.Location = new System.Drawing.Point(23, 242);
+            this.lblExistingCustomer.Name = "lblExistingCustomer";
+            this.lblExistingCustomer.Size = new System.Drawing.Size(92, 20);
+            this.lblExistingCustomer.TabIndex = 4;
+            this.lblExistingCustomer.Text = "Customer :";
+            // 
+            // txtExistingCustomer
+            // 
+            this.txtExistingCustomer.BackColor = System.Drawing.SystemColors.Info;
+            this.txtExistingCustomer.Location = new System.Drawing.Point(194, 236);
+            this.txtExistingCustomer.Name = "txtExistingCustomer";
+            this.txtExistingCustomer.ReadOnly = true;
+            this.txtExistingCustomer.Size = new System.Drawing.Size(420, 26);
+            this.txtExistingCustomer.TabIndex = 5;
+            this.txtExistingCustomer.TabStop = false;
+            // 
+            // lblExistingScheduleNo
+            // 
+            this.lblExistingScheduleNo.AutoSize = true;
+            this.lblExistingScheduleNo.ForeColor = System.Drawing.Color.White;
+            this.lblExistingScheduleNo.Location = new System.Drawing.Point(20, 100);
+            this.lblExistingScheduleNo.Name = "lblExistingScheduleNo";
+            this.lblExistingScheduleNo.Size = new System.Drawing.Size(118, 20);
+            this.lblExistingScheduleNo.TabIndex = 6;
+            this.lblExistingScheduleNo.Text = "Schedule No. :";
+            // 
+            // txtExistingScheduleNo
+            // 
+            this.txtExistingScheduleNo.BackColor = System.Drawing.SystemColors.Info;
+            this.txtExistingScheduleNo.Location = new System.Drawing.Point(194, 95);
+            this.txtExistingScheduleNo.Name = "txtExistingScheduleNo";
+            this.txtExistingScheduleNo.ReadOnly = true;
+            this.txtExistingScheduleNo.Size = new System.Drawing.Size(245, 26);
+            this.txtExistingScheduleNo.TabIndex = 7;
+            this.txtExistingScheduleNo.TabStop = false;
+            // 
+            // lblExistingItemCode
+            // 
+            this.lblExistingItemCode.AutoSize = true;
+            this.lblExistingItemCode.ForeColor = System.Drawing.Color.White;
+            this.lblExistingItemCode.Location = new System.Drawing.Point(23, 194);
+            this.lblExistingItemCode.Name = "lblExistingItemCode";
+            this.lblExistingItemCode.Size = new System.Drawing.Size(95, 20);
+            this.lblExistingItemCode.TabIndex = 8;
+            this.lblExistingItemCode.Text = "Item Code :";
+            // 
+            // txtExistingItemCode
+            // 
+            this.txtExistingItemCode.BackColor = System.Drawing.SystemColors.Info;
+            this.txtExistingItemCode.Location = new System.Drawing.Point(194, 188);
+            this.txtExistingItemCode.Name = "txtExistingItemCode";
+            this.txtExistingItemCode.ReadOnly = true;
+            this.txtExistingItemCode.Size = new System.Drawing.Size(180, 26);
+            this.txtExistingItemCode.TabIndex = 9;
+            this.txtExistingItemCode.TabStop = false;
+            // 
+            // lblExistingDescription
+            // 
+            this.lblExistingDescription.AutoSize = true;
+            this.lblExistingDescription.ForeColor = System.Drawing.Color.White;
+            this.lblExistingDescription.Location = new System.Drawing.Point(23, 286);
+            this.lblExistingDescription.Name = "lblExistingDescription";
+            this.lblExistingDescription.Size = new System.Drawing.Size(105, 20);
+            this.lblExistingDescription.TabIndex = 10;
+            this.lblExistingDescription.Text = "Description :";
+            // 
+            // txtExistingDescription
+            // 
+            this.txtExistingDescription.BackColor = System.Drawing.SystemColors.Info;
+            this.txtExistingDescription.Location = new System.Drawing.Point(194, 283);
+            this.txtExistingDescription.Name = "txtExistingDescription";
+            this.txtExistingDescription.ReadOnly = true;
+            this.txtExistingDescription.Size = new System.Drawing.Size(420, 26);
+            this.txtExistingDescription.TabIndex = 11;
+            this.txtExistingDescription.TabStop = false;
+            // 
+            // dgvAvailableItems
+            // 
+            this.dgvAvailableItems.ColumnHeadersHeight = 29;
+            this.dgvAvailableItems.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgvAvailableItems.Location = new System.Drawing.Point(0, 0);
+            this.dgvAvailableItems.Name = "dgvAvailableItems";
+            this.dgvAvailableItems.ReadOnly = true;
+            this.dgvAvailableItems.RowHeadersWidth = 51;
+            this.dgvAvailableItems.Size = new System.Drawing.Size(1277, 571);
+            this.dgvAvailableItems.TabIndex = 0;
+            // 
+            // pnlItemInput
+            // 
+            this.pnlItemInput.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlItemInput.Controls.Add(this.lblActualQuantity);
+            this.pnlItemInput.Controls.Add(this.txtActualQuantity);
+            this.pnlItemInput.Controls.Add(this.lblActualUnit);
+            this.pnlItemInput.Controls.Add(this.txtActualUnit);
+            this.pnlItemInput.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlItemInput.Location = new System.Drawing.Point(19, 636);
+            this.pnlItemInput.Name = "pnlItemInput";
+            this.pnlItemInput.Size = new System.Drawing.Size(1277, 48);
+            this.pnlItemInput.TabIndex = 2;
+            // 
+            // lblActualQuantity
+            // 
+            this.lblActualQuantity.ForeColor = System.Drawing.Color.White;
+            this.lblActualQuantity.Location = new System.Drawing.Point(9, 8);
+            this.lblActualQuantity.Name = "lblActualQuantity";
+            this.lblActualQuantity.Size = new System.Drawing.Size(190, 32);
+            this.lblActualQuantity.TabIndex = 0;
+            this.lblActualQuantity.Text = "Actual shipped quantity:";
+            this.lblActualQuantity.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblActualQuantity.Click += new System.EventHandler(this.lblActualQuantity_Click);
+            // 
+            // txtActualQuantity
+            // 
+            this.txtActualQuantity.BackColor = System.Drawing.SystemColors.Info;
+            this.txtActualQuantity.Location = new System.Drawing.Point(205, 11);
+            this.txtActualQuantity.MaxLength = 20;
+            this.txtActualQuantity.Name = "txtActualQuantity";
+            this.txtActualQuantity.Size = new System.Drawing.Size(220, 26);
+            this.txtActualQuantity.TabIndex = 1;
+            // 
+            // lblActualUnit
+            // 
+            this.lblActualUnit.ForeColor = System.Drawing.Color.White;
+            this.lblActualUnit.Location = new System.Drawing.Point(458, 8);
+            this.lblActualUnit.Name = "lblActualUnit";
+            this.lblActualUnit.Size = new System.Drawing.Size(70, 32);
+            this.lblActualUnit.TabIndex = 2;
+            this.lblActualUnit.Text = "Unit:";
+            this.lblActualUnit.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblActualUnit.Visible = false;
+            // 
+            // txtActualUnit
+            // 
+            this.txtActualUnit.BackColor = System.Drawing.SystemColors.Info;
+            this.txtActualUnit.Location = new System.Drawing.Point(530, 11);
+            this.txtActualUnit.MaxLength = 20;
+            this.txtActualUnit.Name = "txtActualUnit";
+            this.txtActualUnit.Size = new System.Drawing.Size(220, 26);
+            this.txtActualUnit.TabIndex = 3;
+            this.txtActualUnit.Visible = false;
+            // 
+            // lblItemEditorTitle
+            // 
+            this.lblItemEditorTitle.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblItemEditorTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.lblItemEditorTitle.ForeColor = System.Drawing.Color.White;
+            this.lblItemEditorTitle.Location = new System.Drawing.Point(19, 16);
+            this.lblItemEditorTitle.Name = "lblItemEditorTitle";
+            this.lblItemEditorTitle.Size = new System.Drawing.Size(1277, 40);
+            this.lblItemEditorTitle.TabIndex = 0;
+            this.lblItemEditorTitle.Text = "ADD DELIVERY ORDER ITEM";
             // 
             // frmDeliveryOrder
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.Black;
-            this.ClientSize = new System.Drawing.Size(1603, 863);
+            this.ClientSize = new System.Drawing.Size(1645, 926);
+            this.Controls.Add(this.pnlCreate);
+            this.Controls.Add(this.pnlCancelDO);
+            this.Controls.Add(this.pnlItemEditor);
+            this.Controls.Add(this.pnlDetail);
+            this.Controls.Add(this.pnlOrderDetail);
             this.Controls.Add(this.pnlCriterion);
             this.Controls.Add(this.lblFunction);
             this.Controls.Add(this.pnlList);
-            this.Controls.Add(this.pnlDetail);
             this.Controls.Add(this.btnAddItem);
             this.Controls.Add(this.btnPrint);
+            this.Controls.Add(this.btnPrintDeliveryOrder);
+            this.Controls.Add(this.btnPrintGatePass);
+            this.Controls.Add(this.btnCancelDeliveryOrder);
             this.Controls.Add(this.btnClose);
             this.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Name = "frmDeliveryOrder";
@@ -1002,8 +2277,44 @@ namespace RMDWSDesktop
             this.pnlDetail.ResumeLayout(false);
             this.pnlDetail.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgViewDetail)).EndInit();
+            this.pnlCancelDO.ResumeLayout(false);
+            this.pnlCancelDO.PerformLayout();
+            this.gbxCancelDOInfo.ResumeLayout(false);
+            this.gbxCancelDOInfo.PerformLayout();
+            this.gbxCancelDOItems.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvCancelDOItems)).EndInit();
+            this.gbxCancelReason.ResumeLayout(false);
+            this.gbxCancelReason.PerformLayout();
             this.pnlCriterion.ResumeLayout(false);
-            this.pnlCriterion.PerformLayout();
+            this.tlpCriterion.ResumeLayout(false);
+            this.pnlYearValue.ResumeLayout(false);
+            this.pnlYearValue.PerformLayout();
+            this.pnlMonthValue.ResumeLayout(false);
+            this.pnlMonthValue.PerformLayout();
+            this.pnlStatusValue.ResumeLayout(false);
+            this.pnlStatusValue.PerformLayout();
+            this.pnlCreate.ResumeLayout(false);
+            this.tlpCreatePage.ResumeLayout(false);
+            this.pnlCreateInput.ResumeLayout(false);
+            this.pnlCreateInput.PerformLayout();
+            this.pnlCreateScheduleHost.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvCreateSchedules)).EndInit();
+            this.flpCreateButtons.ResumeLayout(false);
+            this.pnlOrderDetail.ResumeLayout(false);
+            this.tlpOrderDetailPage.ResumeLayout(false);
+            this.gbxOrderInfo.ResumeLayout(false);
+            this.gbxOrderInfo.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvOrderItems)).EndInit();
+            this.flpOrderDetailButtons.ResumeLayout(false);
+            this.pnlItemEditor.ResumeLayout(false);
+            this.tlpItemPage.ResumeLayout(false);
+            this.flpItemButtons.ResumeLayout(false);
+            this.pnlItemContent.ResumeLayout(false);
+            this.gbxExistingItemInfo.ResumeLayout(false);
+            this.gbxExistingItemInfo.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvAvailableItems)).EndInit();
+            this.pnlItemInput.ResumeLayout(false);
+            this.pnlItemInput.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -1036,6 +2347,101 @@ namespace RMDWSDesktop
         private System.Windows.Forms.TextBox txtStatus;
         private System.Windows.Forms.Button btnPrint;
         private System.Windows.Forms.Button btnAddItem;
+        private System.Windows.Forms.Button btnPrintDeliveryOrder;
+        private System.Windows.Forms.Button btnPrintGatePass;
+        private System.Windows.Forms.Button btnCancelDeliveryOrder;
+        private System.Windows.Forms.Panel pnlCreate;
+        private System.Windows.Forms.Label lblCreateTitle;
+        private System.Windows.Forms.DataGridView dgvCreateSchedules;
+        private System.Windows.Forms.Label lblCreateDONo;
+        private System.Windows.Forms.TextBox txtCreateDONo;
+        private System.Windows.Forms.Label lblIssueDateFrom;
+        private System.Windows.Forms.DateTimePicker dtpIssueDateFrom;
+        private System.Windows.Forms.Label lblIssueCustomer;
+        private System.Windows.Forms.ComboBox cbxIssueCustomer;
+        private System.Windows.Forms.Label lblIssueVehicle;
+        private System.Windows.Forms.ComboBox cbxIssueVehicle;
+        private System.Windows.Forms.Button btnIssueFilter;
+        private System.Windows.Forms.Button btnCreateBack;
+        private System.Windows.Forms.Button btnCreateSubmit;
+        private System.Windows.Forms.Panel pnlOrderDetail;
+        private System.Windows.Forms.Label lblOrderDetailTitle;
+        private System.Windows.Forms.GroupBox gbxOrderInfo;
+        private System.Windows.Forms.Label lblOrderDONo;
+        private System.Windows.Forms.TextBox txtOrderDONo;
+        private System.Windows.Forms.Label lblOrderDate;
+        private System.Windows.Forms.TextBox txtOrderDate;
+        private System.Windows.Forms.Label lblOrderCustomer;
+        private System.Windows.Forms.TextBox txtOrderCustomer;
+        private System.Windows.Forms.Label lblOrderLorryNo;
+        private System.Windows.Forms.TextBox txtOrderLorryNo;
+        private System.Windows.Forms.Label lblOrderDriver;
+        private System.Windows.Forms.TextBox txtOrderDriver;
+        private System.Windows.Forms.Label lblOrderICNo;
+        private System.Windows.Forms.TextBox txtOrderICNo;
+        private System.Windows.Forms.DataGridView dgvOrderItems;
+        private System.Windows.Forms.Button btnOrderDetailBack;
+        private System.Windows.Forms.Button btnOrderItemAdd;
+        private System.Windows.Forms.Button btnOrderItemEdit;
+        private System.Windows.Forms.Button btnOrderItemDelete;
+        private System.Windows.Forms.Button btnOrderPreview;
+        private System.Windows.Forms.Panel pnlItemEditor;
+        private System.Windows.Forms.Panel pnlCancelDO;
+        private System.Windows.Forms.Label lblCancelDOTitle;
+        private System.Windows.Forms.GroupBox gbxCancelDOInfo;
+        private System.Windows.Forms.Label lblCancelDONo;
+        private System.Windows.Forms.TextBox txtCancelDONo;
+        private System.Windows.Forms.Label lblCancelDate;
+        private System.Windows.Forms.TextBox txtCancelDate;
+        private System.Windows.Forms.Label lblCancelCustomer;
+        private System.Windows.Forms.TextBox txtCancelCustomer;
+        private System.Windows.Forms.Label lblCancelLorryNo;
+        private System.Windows.Forms.TextBox txtCancelLorryNo;
+        private System.Windows.Forms.Label lblCancelDriver;
+        private System.Windows.Forms.TextBox txtCancelDriver;
+        private System.Windows.Forms.Label lblCancelICNo;
+        private System.Windows.Forms.TextBox txtCancelICNo;
+        private System.Windows.Forms.GroupBox gbxCancelDOItems;
+        private System.Windows.Forms.DataGridView dgvCancelDOItems;
+        private System.Windows.Forms.GroupBox gbxCancelReason;
+        private System.Windows.Forms.TextBox txtCancelReason;
+        private System.Windows.Forms.Button btnCancelDOConfirm;
+        private System.Windows.Forms.Button btnCancelDOBack;
+        private System.Windows.Forms.Label lblItemEditorTitle;
+        private System.Windows.Forms.DataGridView dgvAvailableItems;
+        private System.Windows.Forms.GroupBox gbxExistingItemInfo;
+        private System.Windows.Forms.Label lblExistingDONo;
+        private System.Windows.Forms.TextBox txtExistingDONo;
+        private System.Windows.Forms.Label lblExistingDeliveryDate;
+        private System.Windows.Forms.TextBox txtExistingDeliveryDate;
+        private System.Windows.Forms.Label lblExistingCustomer;
+        private System.Windows.Forms.TextBox txtExistingCustomer;
+        private System.Windows.Forms.Label lblExistingScheduleNo;
+        private System.Windows.Forms.TextBox txtExistingScheduleNo;
+        private System.Windows.Forms.Label lblExistingItemCode;
+        private System.Windows.Forms.TextBox txtExistingItemCode;
+        private System.Windows.Forms.Label lblExistingDescription;
+        private System.Windows.Forms.TextBox txtExistingDescription;
+        private System.Windows.Forms.Label lblActualQuantity;
+        private System.Windows.Forms.TextBox txtActualQuantity;
+        private System.Windows.Forms.Label lblActualUnit;
+        private System.Windows.Forms.TextBox txtActualUnit;
+        private System.Windows.Forms.Button btnItemBack;
+        private System.Windows.Forms.Button btnItemSave;
+        private System.Windows.Forms.TableLayoutPanel tlpCreatePage;
+        private System.Windows.Forms.Panel pnlCreateScheduleHost;
+        private System.Windows.Forms.Panel pnlCreateInput;
+        private System.Windows.Forms.FlowLayoutPanel flpCreateButtons;
+        private System.Windows.Forms.TableLayoutPanel tlpItemPage;
+        private System.Windows.Forms.Panel pnlItemContent;
+        private System.Windows.Forms.Panel pnlItemInput;
+        private System.Windows.Forms.FlowLayoutPanel flpItemButtons;
+        private System.Windows.Forms.TableLayoutPanel tlpOrderDetailPage;
+        private System.Windows.Forms.FlowLayoutPanel flpOrderDetailButtons;
+        private System.Windows.Forms.TableLayoutPanel tlpCriterion;
+        private System.Windows.Forms.Panel pnlYearValue;
+        private System.Windows.Forms.Panel pnlMonthValue;
+        private System.Windows.Forms.Panel pnlStatusValue;
         private System.Windows.Forms.DataGridViewButtonColumn colReprint;
         private System.Windows.Forms.DataGridViewTextBoxColumn colStatus;
         private System.Windows.Forms.DataGridViewTextBoxColumn colTicketNo;

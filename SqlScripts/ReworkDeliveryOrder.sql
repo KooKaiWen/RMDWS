@@ -24,6 +24,7 @@ BEGIN TRY
             DeliveryOrderNo NVARCHAR(20) NOT NULL,
             DeliveryScheduleMasterID NVARCHAR(20) NOT NULL,
             CreatedOn DATETIME NOT NULL CONSTRAINT DF_DeliveryOrderMaster_CreatedOn DEFAULT (GETDATE()),
+            CreatedBy NVARCHAR(50) NULL,
             CONSTRAINT PK_DeliveryOrderMaster PRIMARY KEY CLUSTERED (DeliveryOrderNo),
             CONSTRAINT UQ_DeliveryOrderMaster_DeliveryOrderNo_Schedule UNIQUE
                 (DeliveryOrderNo, DeliveryScheduleMasterID),

@@ -751,14 +751,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="RMDWSDesktop.exe" size="1414072">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="RMDWSDesktop.exe" size="1761208">
       <assemblyIdentity name="RMDWSDesktop" version="1.0.0.0" language="neutral" processorArchitecture="amd64" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>ks9aWs14wO/AqCS4OINeR/4l2JSZg3ocHUgUVtu9bnc=</dsig:DigestValue>
+        <dsig:DigestValue>NK0CQGpwpDze9P5oXsjgIoEAvVTqj5rXri2vUcaGEkk=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -987,13 +987,13 @@
       <dsig:DigestValue>Fu+nbyIOIxZqlYc7qu1DiZGRRwwThIyUSmef8r9ayUE=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="RMDWSDesktop.exe.config" size="5141">
+  <file name="RMDWSDesktop.exe.config" size="5239">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>jzsKMN5FEb4YA7tgNJRFOoFW1HZpuSQsQSUxc9+Xkec=</dsig:DigestValue>
+      <dsig:DigestValue>lkL3+/gWPY+kqSNdxH8EILYM0w4Fcq3lo5ErzMRXpw4=</dsig:DigestValue>
     </hash>
   </file>
 </asmv1:assembly>
